@@ -8,6 +8,7 @@ import re
 import subprocess
 from urllib.parse import unquote, urlsplit
 from spectrum_brb.layout import verify_archived_hash
+from scripts.maintenance.publication_policy import private_thesis_path
 
 ROOT=Path(__file__).resolve().parents[2]
 
@@ -31,6 +32,8 @@ def main():
     links_checked=0
     for path in paths:
         relative=path.relative_to(ROOT).as_posix()
+        if private_thesis_path(relative):
+            issues.append([relative,'thesis content must remain local'])
         if path.stat().st_size>50*1024**2:
             issues.append([relative,'file exceeds 50 MiB'])
         if (path.suffix.lower() in {'.docx','.pem','.key'} or any(x in relative.lower() for x in
@@ -56,6 +59,8 @@ def main():
                     if not target.exists():issues.append([relative,'missing link: '+value])
     manifest=json.loads((ROOT/'docs/source_manifest.json').read_text(encoding='utf-8'))
     for entry in manifest:
+        if private_thesis_path(entry['destination']):
+            continue
         try:
             verify_archived_hash(ROOT,entry['destination'],entry['published_sha256'])
         except ValueError:

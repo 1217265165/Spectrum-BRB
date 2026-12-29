@@ -16,7 +16,7 @@
 | 第四章新版 | 图4-6，采样与历史选定配置 | `paper-figures --figure 4-6` |
 | 第四章新版 | 图4-7，第三章原图风格的Top-1/Top-3双面板 | `paper-figures --figure 4-7` |
 
-以上命令均以 `spectrum-brb` 开头，省略 `--output`时自动写入对应章节的 `runs/<时间>/`，不覆盖原图。第四章其余冻结图及源数据见 `outputs/chapters/chapter4/` 和[第四章原稿快照](../outputs/chapters/chapter4/chapter4_revised.md)。流程示意图不属于实验绘图命令。
+以上命令均以 `spectrum-brb` 开头，省略 `--output`时自动写入对应章节的 `runs/<时间>/`，不覆盖原图。第四章其余冻结图及源数据见 `outputs/chapters/chapter4/`。论文正文与附录仅存本机，不公开上传。流程示意图不属于实验绘图命令。
 
 输出SVG、PDF、600 dpi PNG，不插值补造曲线、不平滑替换原记录。`.source.json` 说明来源；同组面板尺寸检查在 `.alignment.json`。仅健康图依赖私有实测基准。
 

@@ -6,6 +6,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from spectrum_brb.io import digest, read_json, write_json
 from spectrum_brb.layout import repository_root, OUTPUT_CATEGORIES
+from scripts.maintenance.publication_policy import private_thesis_path
 
 
 class Links(HTMLParser):
@@ -18,9 +19,14 @@ class Links(HTMLParser):
 def verify(root, local=False):
     manifest=root/('outputs/archive/maintenance/layout_before.json' if local else 'docs/layout_file_manifest.json')
     rows=read_json(manifest)
+    excluded=[r for r in rows if private_thesis_path(r['new'])]
+    if not local:
+        rows=[r for r in rows if not private_thesis_path(r['new'])]
     rewrites=root/'outputs/archive/maintenance/reference_rewrites.json'
     edited=set(read_json(rewrites)['files']) if local and rewrites.exists() else set()
     frozen=read_json(root/'archive/layout_20261229/frozen_manifest.json')
+    if not local:
+        frozen=[r for r in frozen if not private_thesis_path(r['file'])]
     snapshots={r['logical_path']:r for r in frozen}
     issues=[]; unchanged=0; updated_text=[]
     for row in rows:
@@ -66,6 +72,7 @@ def verify(root, local=False):
     extra=[p.name for p in (root/'outputs').iterdir() if p.is_dir() and p.name not in allowed]
     if extra:issues.append(dict(error='uncategorized output directories',files=extra))
     return dict(status='passed' if not issues else 'failed',files_checked=len(rows),
+                private_manifest_entries=len(excluded),
                 unchanged_files=unchanged,updated_text=updated_text,frozen_source_files=len(frozen),
                 display_copies=copies,navigation_links=checked_links,
                 retained_open_originals=retained,issues=issues)

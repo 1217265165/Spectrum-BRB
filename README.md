@@ -73,7 +73,7 @@ spectrum-brb optimize --mode pool
 
 [支持修正研究](outputs/validation/support_gap/report.html)采用训练规则选定配置，开发 Top-1 为 **65.42%**、Top-3 为 **86.25%**；第三章为 64.58%、83.33%。两项分别净增2条、7条，未达到90%。默认正式模型仍保留第三章版本。
 
-后续灵敏度及可靠性调整没有新增可采用收益，保存在[历史试验索引](outputs/archive/README.md)，不与上述结果混写。[第四章 HTML 快照](outputs/chapters/chapter4/chapter4_revised.html)保留原日期语境，不冒称本机最新 Word。
+后续灵敏度及可靠性调整没有新增可采用收益，保存在[历史试验索引](outputs/archive/README.md)，不与上述结果混写。论文的Word、整篇PDF、章节HTML/Markdown正文、附录及含正文段落的Word编辑脚本仅保留在本机，不纳入公开仓库。公开的PDF仅为实验图件。
 
 ## 文档与验证
 
@@ -82,7 +82,10 @@ spectrum-brb optimize --mode pool
 ```powershell
 python -m unittest discover -s tests -v
 python -m scripts.maintenance.check_repository
+python -m scripts.maintenance.check_publication
 python -m scripts.maintenance.build_result_index
 ```
 
 本次仅整理代码入口、路径与输出，不训练、不重新生成实验数据、不重画论文图、不修改 Word 内容、不读取预留测试集。原始健康测量、预留测试、Word、账号信息和缓存不公开。公开可见不代表已授予再分发许可；本仓库尚未指定许可证。
+
+[公开范围与论文防误上传检查](docs/publication.md)。本地论文和私有历史备份不上传GitHub。

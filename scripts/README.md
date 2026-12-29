@@ -6,8 +6,8 @@
 |---|---|---|
 | `simulation/` | 仿真生成核的信息检查 | `python -m scripts.simulation.check_simulation_information --help` |
 | `validation/` | 支持修正研究、复核、归因与报告 | `python -m scripts.validation.verify_gap_study --help` |
-| `figures/` | 将既有图件接入 Word 的补丁生成 | `python -m scripts.figures.prepare_response_figure --help` |
-| `thesis/` | 论文补丁、提取、Word 渲染及检查 | `python -m scripts.thesis.inspect_thesis --help` |
+| 本机 `figures/` | Word图件替换补丁，不公开上传 | 科学绘图使用 `spectrum-brb paper-figures` |
+| 本机 `thesis/` | 论文补丁、提取、渲染及检查，不公开上传 | 不包含在公开仓库中 |
 | `maintenance/` | 仓库检查、结果导航、目录迁移 | `python -m scripts.maintenance.check_repository` |
 
 Python 专用脚本统一用 `python -m scripts.分类.文件名`，在仓库根目录运行。PowerShell 工具使用完整相对路径，例如 `./scripts/thesis/render_word.ps1`。

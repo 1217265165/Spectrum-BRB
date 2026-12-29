@@ -18,3 +18,24 @@ data/generated/
 *.log
 Thumbs.db
 .DS_Store
+
+# Personal thesis files and Word-editing templates must never be published.
+*.doc
+*.docx
+*.docm
+*.odt
+**/chapter*_revised.*
+**/chapter4/appendix.*
+**/chapter4/acceptance.*
+**/chapter4/changes.*
+**/thesis/
+**/*thesis*.pdf
+**/*dissertation*.pdf
+**/prepare_*thesis*.py
+**/inspect_thesis.py
+**/extract_docx.ps1
+**/render_word.ps1
+**/revise_docx.ps1
+**/prepare_figure_revision.py
+**/prepare_localization_figure.py
+**/prepare_response_figure.py
