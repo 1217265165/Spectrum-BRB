@@ -1,0 +1,174 @@
+{
+  "status": "passed",
+  "training_rows": 480,
+  "archived_runs": 6,
+  "new_searches": 0,
+  "new_development_predictions": 0,
+  "test_read": false,
+  "performance": [
+    {
+      "scope": "TrainingOOF",
+      "group": "Baseline",
+      "seed": 0,
+      "n": 480,
+      "Top1_percent": 57.916666666666664,
+      "Top3_percent": 82.29166666666667,
+      "MRR": 0.71921626984127
+    },
+    {
+      "scope": "TrainingOOF",
+      "group": "PoolOnly",
+      "seed": 20261103,
+      "n": 480,
+      "Top1_percent": 59.791666666666664,
+      "Top3_percent": 84.58333333333333,
+      "MRR": 0.7395990410052911
+    },
+    {
+      "scope": "TrainingOOF",
+      "group": "PoolOnly",
+      "seed": 20261104,
+      "n": 480,
+      "Top1_percent": 60.0,
+      "Top3_percent": 84.58333333333333,
+      "MRR": 0.7406407076719577
+    },
+    {
+      "scope": "TrainingOOF",
+      "group": "PoolOnly",
+      "seed": 20261105,
+      "n": 480,
+      "Top1_percent": 59.375,
+      "Top3_percent": 84.58333333333333,
+      "MRR": 0.7368212632275133
+    },
+    {
+      "scope": "TrainingOOF",
+      "group": "PoolSensitivity",
+      "seed": 20261103,
+      "n": 480,
+      "Top1_percent": 60.416666666666664,
+      "Top3_percent": 85.41666666666667,
+      "MRR": 0.744327876984127
+    },
+    {
+      "scope": "TrainingOOF",
+      "group": "PoolSensitivity",
+      "seed": 20261104,
+      "n": 480,
+      "Top1_percent": 60.416666666666664,
+      "Top3_percent": 85.83333333333333,
+      "MRR": 0.745265376984127
+    },
+    {
+      "scope": "TrainingOOF",
+      "group": "PoolSensitivity",
+      "seed": 20261105,
+      "n": 480,
+      "Top1_percent": 60.416666666666664,
+      "Top3_percent": 85.83333333333333,
+      "MRR": 0.745109126984127
+    },
+    {
+      "scope": "Development",
+      "group": "Baseline",
+      "seed": 0,
+      "n": 240,
+      "Top1_percent": 64.58333333333333,
+      "Top3_percent": 83.33333333333333,
+      "MRR": 0.7537549603174601
+    },
+    {
+      "scope": "Development",
+      "group": "PoolOnly",
+      "seed": 20261103,
+      "n": 240,
+      "Top1_percent": 64.16666666666667,
+      "Top3_percent": 85.83333333333333,
+      "MRR": 0.7610515873015873
+    },
+    {
+      "scope": "Development",
+      "group": "PoolOnly",
+      "seed": 20261104,
+      "n": 240,
+      "Top1_percent": 64.16666666666667,
+      "Top3_percent": 85.83333333333333,
+      "MRR": 0.7610515873015873
+    },
+    {
+      "scope": "Development",
+      "group": "PoolOnly",
+      "seed": 20261105,
+      "n": 240,
+      "Top1_percent": 64.16666666666667,
+      "Top3_percent": 85.83333333333333,
+      "MRR": 0.7610515873015873
+    },
+    {
+      "scope": "Development",
+      "group": "PoolSensitivity",
+      "seed": 20261103,
+      "n": 240,
+      "Top1_percent": 63.75,
+      "Top3_percent": 85.0,
+      "MRR": 0.7566369047619048
+    },
+    {
+      "scope": "Development",
+      "group": "PoolSensitivity",
+      "seed": 20261104,
+      "n": 240,
+      "Top1_percent": 64.16666666666667,
+      "Top3_percent": 85.41666666666667,
+      "MRR": 0.7608730158730158
+    },
+    {
+      "scope": "Development",
+      "group": "PoolSensitivity",
+      "seed": 20261105,
+      "n": 240,
+      "Top1_percent": 64.16666666666667,
+      "Top3_percent": 85.41666666666667,
+      "MRR": 0.7608730158730158
+    }
+  ],
+  "selected": [
+    {
+      "mode": "pool",
+      "seed": 20261103,
+      "evaluation": 128,
+      "objective": 0.41106216364251486
+    },
+    {
+      "mode": "pool",
+      "seed": 20261104,
+      "evaluation": 938,
+      "objective": 0.4089926078575491
+    },
+    {
+      "mode": "pool",
+      "seed": 20261105,
+      "evaluation": 893,
+      "objective": 0.41500814435266015
+    },
+    {
+      "mode": "joint",
+      "seed": 20261103,
+      "evaluation": 942,
+      "objective": 0.40506760985719936
+    },
+    {
+      "mode": "joint",
+      "seed": 20261104,
+      "evaluation": 883,
+      "objective": 0.4054639641875395
+    },
+    {
+      "mode": "joint",
+      "seed": 20261105,
+      "evaluation": 438,
+      "objective": 0.4054628267646183
+    }
+  ]
+}

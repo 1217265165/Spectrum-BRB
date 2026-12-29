@@ -1,0 +1,24 @@
+{
+  "selection_scope": "validation limited four candidates; not independent test",
+  "selected_policy": {
+    "name": "CalibratedNoLift",
+    "calibrated": true,
+    "secondary_lift": false
+  },
+  "temperatures": {
+    "amp_error": 0.25,
+    "freq_error": 0.25,
+    "ref_error": 0.25
+  },
+  "frozen_candidate_hash": "e2d767cae3db43d547fd3bc326b87a6c6f50954be01f763f82586b5ae04a81e0",
+  "upstream_config_hash": "4597e05ee8560b014746d3544745c0cbfbbf21837d410398b61de105630bfc8e",
+  "winner": {
+    "name": "CalibratedNoLift",
+    "order": 3,
+    "changed_components": 2,
+    "eligible": true,
+    "Top3": 0.8333333333333334,
+    "Top1": 0.6458333333333334,
+    "MRR": 0.7537549603174603
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "0": {
+    "amp_error": 0.25,
+    "freq_error": 0.25,
+    "ref_error": 0.25
+  },
+  "1": {
+    "amp_error": 0.25,
+    "freq_error": 0.25,
+    "ref_error": 0.25
+  },
+  "2": {
+    "amp_error": 0.25,
+    "freq_error": 0.25,
+    "ref_error": 0.25
+  }
+}

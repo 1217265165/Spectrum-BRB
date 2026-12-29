@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-29",
+  "scope": "Repository organization and migration verification, not a new experiment",
+  "environment": {
+    "platform": "Windows",
+    "python": "3.9",
+    "package": "spectrum-brb 0.1.0",
+    "installation": "Editable install completed in a dedicated virtual environment",
+    "imported_modules": 47
+  },
+  "tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "passed": 43,
+    "failed": 0,
+    "full_entry_training_samples": 480,
+    "full_entry_configurations": 3,
+    "full_entry_predictions_compared": 1440,
+    "ranking_agreement": "Exact",
+    "score_absolute_tolerance": 1e-12,
+    "archived_update_records_checked": 480
+  },
+  "archived_results": {
+    "report": "archive_verification.json",
+    "status": "passed",
+    "performance_rows": 14,
+    "selected_objectives_recomputed": 6,
+    "selected_objective_absolute_tolerance": 1e-12
+  },
+  "figure_reproduction": {
+    "candidate_records": 5760,
+    "generations_per_run": 80,
+    "runs": 6,
+    "source_data_reproduced": true,
+    "source_data_absolute_tolerance": 1e-14,
+    "formats": ["SVG", "PDF", "600 dpi PNG", "CSV"],
+    "pdf_minimum_font_points": 8,
+    "pdf_collision_failures": 0,
+    "pdf_collision_warnings": 0,
+    "visual_preview_inspected": true,
+    "smoothing_or_fabricated_points": false
+  },
+  "publication_checks": {
+    "source_manifest_entries": 208,
+    "original_source_files_unchanged": true,
+    "command": "python scripts/check_repository.py",
+    "checks": [
+      "Python syntax",
+      "Local HTML and Markdown assets",
+      "Publication file hashes",
+      "Private-file exclusion patterns",
+      "Credential-pattern scan",
+      "File size limits"
+    ]
+  },
+  "research_boundaries": {
+    "new_model_training": false,
+    "new_parameter_search": false,
+    "new_development_predictions": false,
+    "reserved_test_read": false,
+    "original_word_modified": false,
+    "formal_model_replaced": false
+  }
+}

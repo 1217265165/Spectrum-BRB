@@ -1,0 +1,16 @@
+{
+  "question": "Does training-selected calibration preserve first localization while extending Top-3 coverage?",
+  "conclusion": "Top-3 improves while Top-1 declines; joint learning does not beat pooling alone.",
+  "backend": "Python/matplotlib",
+  "width_mm": 160,
+  "height_mm": 72,
+  "font_floor_pt": 8,
+  "uncertainty": "None; one frozen train-selected configuration per method.",
+  "excluded": 0,
+  "source": "localization_acceptance.csv",
+  "formats": [
+    "SVG",
+    "PDF",
+    "PNG600"
+  ]
+}

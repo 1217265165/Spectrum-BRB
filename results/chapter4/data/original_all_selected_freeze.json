@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-13T12:00:31.078676+00:00",
+  "selected_seeds": {
+    "PoolOnly": 20261104,
+    "PoolSensitivity": 20261103
+  },
+  "parameters": {
+    "runs\\20261103\\selected.json": "1d9ca48d21bda3bfe8712825832b04526152ca84a78e237d6e3703ad889a8f4c",
+    "runs\\20261104\\selected.json": "07314bcf62c96048e7c85cee4aac3827da5ccd3e59c15501819289c2d1ac5f05",
+    "runs\\20261105\\selected.json": "276e110a219e4215507bcdae9ee481391b246a56c4f85a885ff726cd4a56281b",
+    "controls\\20261103\\selected.json": "20d8a5fabf4fa74595052b84014888f6423ca16ab7bef7c9c8e0fa91bd14a10d",
+    "controls\\20261104\\selected.json": "1756ff565ba84266e154ad251049dd6a7adea1357682df227d73267c47af76c2",
+    "controls\\20261105\\selected.json": "e7c6089a1009dbe371eca50de3bddbfd8880d96c283311da292f9afd9f51c687"
+  },
+  "development_read": false
+}

@@ -1,0 +1,18 @@
+{
+  "candidate_records": 5766,
+  "new_candidate_records": 2883,
+  "reused_candidate_records": 2883,
+  "generation_updates": 480,
+  "max_objective_error": 5.551115123125783e-17,
+  "full_outputs": 5040,
+  "pair_rows": 5040,
+  "priors_frozen": true,
+  "upstream_unchanged": true,
+  "matched_control_verified": true,
+  "full_480_oof": true,
+  "heldout_gate_reused_not_recomputed": true,
+  "sources_unchanged": true,
+  "selection_consistent": true,
+  "test_read": false,
+  "new_search": false
+}

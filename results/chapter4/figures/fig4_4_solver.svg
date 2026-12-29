@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" width="445.752pt" height="313.056pt" viewBox="0 0 445.752 313.056" version="1.1">
+ <metadata>
+  <rdf:RDF>
+   <ns2:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+    <dc:date>2026-11-30T13:20:30.402650</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <ns2:Agent>
+      <dc:title>Matplotlib v3.7.5, https://matplotlib.org/</dc:title>
+     </ns2:Agent>
+    </dc:creator>
+   </ns2:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M -0 313.056  L 445.752 313.056  L 445.752 0  L -0 0  z " style="fill: #ffffff" />
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 73.27872 39.75552  L 363.67344 39.75552  L 363.67344 13.63536  L 73.27872 13.63536  z " clip-path="url(#p348c1bdaeb)" style="fill: #ffffff; stroke: #252525; stroke-width: 0.8; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_3">
+    <path d="M 73.27872 84.31344  L 363.67344 84.31344  L 363.67344 58.19328  L 73.27872 58.19328  z " clip-path="url(#p348c1bdaeb)" style="fill: #ffffff; stroke: #252525; stroke-width: 0.8; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_4">
+    <path d="M 73.27872 128.87136  L 363.67344 128.87136  L 363.67344 102.7512  L 73.27872 102.7512  z " clip-path="url(#p348c1bdaeb)" style="fill: #ffffff; stroke: #252525; stroke-width: 0.8; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_5">
+    <path d="M 73.27872 173.42928  L 363.67344 173.42928  L 363.67344 147.30912  L 73.27872 147.30912  z " clip-path="url(#p348c1bdaeb)" style="fill: #ffffff; stroke: #252525; stroke-width: 0.8; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_6">
+    <path d="M 73.27872 217.9872  L 363.67344 217.9872  L 363.67344 191.86704  L 73.27872 191.86704  z " clip-path="url(#p348c1bdaeb)" style="fill: #ffffff; stroke: #252525; stroke-width: 0.8; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_7">
+    <path d="M 218.47608 228.74256  L 337.27392 242.57088  L 218.47608 256.3992  L 99.67824 242.57088  L 218.47608 228.74256  z " clip-path="url(#p348c1bdaeb)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_8">
+    <path d="M 73.27872 307.10304  L 363.67344 307.10304  L 363.67344 280.98288  L 73.27872 280.98288  z " clip-path="url(#p348c1bdaeb)" style="fill: #ffffff; stroke: #252525; stroke-width: 0.8; stroke-linejoin: miter" />
+   </g>
+   <g id="line2d_1">
+    <path d="M 337.27392 242.57088  L 407.67264 242.57088  L 407.67264 71.099712  " clip-path="url(#p348c1bdaeb)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #444444; stroke-width: 0.8" />
+   </g>
+   <g id="text_1">
+    <text style="font: 9px 'Times New Roman', 'SimSun'; text-anchor: middle" x="218.47608" y="28.953878" transform="rotate(-0 218.47608 28.953878)">初始配置及18维采样分布</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 218.47608 41.758646  Q 218.47608 48.974879 218.47608 55.296684  " style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: round" />
+    <path d="M 220.27608 51.696684  L 218.47608 55.296684  L 216.67608 51.696684  z " style="fill: #333333; stroke: #333333; stroke-width: 0.8; stroke-linecap: round" />
+   </g>
+   <g id="text_2">
+    <text style="font: 9px 'Times New Roman', 'SimSun'; text-anchor: middle" x="218.47608" y="73.494219" transform="rotate(-0 218.47608 73.494219)">P-CMA-ES生成候选坐标</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 218.47608 86.316566  Q 218.47608 93.532799 218.47608 99.854604  " style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: round" />
+    <path d="M 220.27608 96.254604  L 218.47608 99.854604  L 216.67608 96.254604  z " style="fill: #333333; stroke: #333333; stroke-width: 0.8; stroke-linecap: round" />
+   </g>
+   <g id="text_3">
+    <text style="font: 9px 'Times New Roman', 'SimSun'; text-anchor: middle" x="218.47608" y="118.052139" transform="rotate(-0 218.47608 118.052139)">区间投影与19槽位展开</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 218.47608 130.874486  Q 218.47608 138.090719 218.47608 144.412524  " style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: round" />
+    <path d="M 220.27608 140.812524  L 218.47608 144.412524  L 216.67608 140.812524  z " style="fill: #333333; stroke: #333333; stroke-width: 0.8; stroke-linecap: round" />
+   </g>
+   <g id="text_4">
+    <text style="font: 9px 'Times New Roman', 'SimSun'; text-anchor: middle" x="218.47608" y="162.610059" transform="rotate(-0 218.47608 162.610059)">完整模块推理与联合目标计算</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 218.47608 175.432406  Q 218.47608 182.648639 218.47608 188.970444  " style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: round" />
+    <path d="M 220.27608 185.370444  L 218.47608 188.970444  L 216.67608 185.370444  z " style="fill: #333333; stroke: #333333; stroke-width: 0.8; stroke-linecap: round" />
+   </g>
+   <g id="text_5">
+    <text style="font: 9px 'Times New Roman', 'SimSun'; text-anchor: middle" x="218.47608" y="207.150401" transform="rotate(-0 218.47608 207.150401)">原始坐标＋投影后适应度更新</text>
+   </g>
+   <g id="text_6">
+    <text style="font: 9px 'Times New Roman', 'SimSun'; text-anchor: middle" x="218.47608" y="244.846896" transform="rotate(-0 218.47608 244.846896)">达到固定评价预算？</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 218.47608 219.985449  Q 218.47608 223.365574 218.47608 225.851272  " style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: round" />
+    <path d="M 220.27608 222.251272  L 218.47608 225.851272  L 216.67608 222.251272  z " style="fill: #333333; stroke: #333333; stroke-width: 0.8; stroke-linecap: round" />
+   </g>
+   <g id="patch_14">
+    <path d="M 405.671944 71.099712  Q 385.673694 71.099712 366.569871 71.099712  " style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #333333; stroke-width: 0.8; stroke-linecap: round" />
+    <path d="M 370.169871 72.899712  L 366.569871 71.099712  L 370.169871 69.299712  z " style="fill: #333333; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #333333; stroke-width: 0.8; stroke-linecap: round" />
+   </g>
+   <g id="text_7">
+    <text style="font: 9px 'Times New Roman', 'SimSun'; text-anchor: middle" x="416.47248" y="162.67392" transform="rotate(-0 416.47248 162.67392)">否</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 218.47608 258.400825  Q 218.47608 268.692586 218.47608 278.089919  " style="fill: none; stroke: #333333; stroke-width: 0.8; stroke-linecap: round" />
+    <path d="M 220.27608 274.489919  L 218.47608 278.089919  L 216.67608 274.489919  z " style="fill: #333333; stroke: #333333; stroke-width: 0.8; stroke-linecap: round" />
+   </g>
+   <g id="text_8">
+    <text style="font: 9px 'Times New Roman', 'SimSun'; text-anchor: start" x="231.67584" y="269.316669" transform="rotate(-0 231.67584 269.316669)">是</text>
+   </g>
+   <g id="text_9">
+    <text style="font: 9px 'Times New Roman', 'SimSun'; text-anchor: middle" x="218.47608" y="296.283819" transform="rotate(-0 218.47608 296.283819)">包含初值的选参、冻结与完整入口调用</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p348c1bdaeb">
+   <rect x="2.88" y="2.88" width="439.992" height="307.296" />
+  </clipPath>
+ </defs>
+</svg>

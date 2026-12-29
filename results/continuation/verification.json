@@ -1,0 +1,14 @@
+{
+  "new_candidates": 5760,
+  "anchors": 12,
+  "cma_updates": 480,
+  "maximum_objective_difference": 5.551115123125783e-17,
+  "full_entry_rows": 4320,
+  "paired_rows": 6480,
+  "selected_seeds": {
+    "WarmJoint": 20261104,
+    "Alternating": 20261104
+  },
+  "source_hashes_unchanged": true,
+  "test_read": false
+}

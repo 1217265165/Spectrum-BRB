@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.npz binary
+*.pkl binary
+*.png binary
+*.pdf binary
+results/** -text
+data/** -text
+models/** -text
+archive/** -text

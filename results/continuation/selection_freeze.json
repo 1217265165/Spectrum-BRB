@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-14T14:05:30.578128+00:00",
+  "primary": "Alternating",
+  "selected_seeds": {
+    "WarmJoint": 20261104,
+    "Alternating": 20261104
+  },
+  "development_read": false,
+  "parameters": {
+    "runs\\Alternating_20261103\\selected.json": "e8ebeea6e94337946b9d73e0ee2cd566bdba478cef013be4b30eb6e8eed60640",
+    "runs\\Alternating_20261104\\selected.json": "39fa7ef9054840875ec4ac67354a375ef44f7a4fc78560a6c1233cc2fef49286",
+    "runs\\Alternating_20261105\\selected.json": "caed3b2b54ec584b1032addb9fc3b4c2a4e49a7a4c9e29e07cc15c8687018462",
+    "runs\\WarmJoint_20261103\\selected.json": "516a24d2ffc3e3c41a7f82dcf475be6ed17031b0c59eccbaf767844474c2bb36",
+    "runs\\WarmJoint_20261104\\selected.json": "0f34ce2db1a30f3e35887925b166f1f3b826a4334c668e2a20ca2f302120c368",
+    "runs\\WarmJoint_20261105\\selected.json": "e5e99662e614966cee70ea546fff2b6ef344c4a365b81332851a13a03668c8e7"
+  }
+}

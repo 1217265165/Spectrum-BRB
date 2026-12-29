@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" width="434.412pt" height="104.783125pt" viewBox="0 0 434.412 104.783125" version="1.1">
+ <metadata>
+  <rdf:RDF>
+   <ns2:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+    <dc:date>2026-11-30T13:20:31.764551</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <ns2:Agent>
+      <dc:title>Matplotlib v3.7.5, https://matplotlib.org/</dc:title>
+     </ns2:Agent>
+    </dc:creator>
+   </ns2:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 104.783125  L 434.412 104.783125  L 434.412 0  L 0 0  z " style="fill: #ffffff" />
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 2.88 88.56  L 123.287865 88.56  L 123.287865 2.88  L 2.88 2.88  z " style="fill: #ffffff" />
+   </g>
+   <g id="patch_3">
+    <path d="M 8.353085 88.56  L 17.653752 88.56  L 17.653752 71.424  L 8.353085 71.424  z " clip-path="url(#p4bcf704803)" style="fill: #4e7298; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_4">
+    <path d="M 22.661803 88.56  L 31.96247 88.56  L 31.96247 67.14  L 22.661803 67.14  z " clip-path="url(#p4bcf704803)" style="fill: #4e7298; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_5">
+    <path d="M 36.970522 88.56  L 46.271188 88.56  L 46.271188 74.28  L 36.970522 74.28  z " clip-path="url(#p4bcf704803)" style="fill: #4e7298; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_6">
+    <path d="M 51.27924 88.56  L 60.579907 88.56  L 60.579907 75.708  L 51.27924 75.708  z " clip-path="url(#p4bcf704803)" style="fill: #dce6f0; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_7">
+    <path d="M 65.587958 88.56  L 74.888625 88.56  L 74.888625 69.996  L 65.587958 69.996  z " clip-path="url(#p4bcf704803)" style="fill: #dce6f0; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_8">
+    <path d="M 79.896677 88.56  L 89.197344 88.56  L 89.197344 67.14  L 79.896677 67.14  z " clip-path="url(#p4bcf704803)" style="fill: #dce6f0; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_9">
+    <path d="M 94.205395 88.56  L 103.506062 88.56  L 103.506062 65.712  L 94.205395 65.712  z " clip-path="url(#p4bcf704803)" style="fill: #dce6f0; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_10">
+    <path d="M 108.514113 88.56  L 117.81478 88.56  L 117.81478 74.28  L 108.514113 74.28  z " clip-path="url(#p4bcf704803)" style="fill: #dce6f0; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="text_1">
+     <text style="font: 9px 'Times New Roman', 'SimSun'; text-anchor: middle" x="63.083933" y="99.977969" transform="rotate(-0 63.083933 99.977969)">(a) 整体分布：归一化熵</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2" />
+   <g id="patch_11">
+    <path d="M 2.88 88.56  L 2.88 2.88  " style="fill: none; stroke: #000000; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="patch_12">
+    <path d="M 2.88 88.56  L 123.287865 88.56  " style="fill: none; stroke: #000000; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_13">
+    <path d="M 157.002067 88.56  L 277.409933 88.56  L 277.409933 2.88  L 157.002067 2.88  z " style="fill: #ffffff" />
+   </g>
+   <g id="patch_14">
+    <path d="M 162.475152 88.56  L 171.775819 88.56  L 171.775819 10.02  L 162.475152 10.02  z " clip-path="url(#p96f7963013)" style="fill: #4e7298; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_15">
+    <path d="M 176.783871 88.56  L 186.084538 88.56  L 186.084538 69.996  L 176.783871 69.996  z " clip-path="url(#p96f7963013)" style="fill: #dce6f0; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_16">
+    <path d="M 191.092589 88.56  L 200.393256 88.56  L 200.393256 74.28  L 191.092589 74.28  z " clip-path="url(#p96f7963013)" style="fill: #dce6f0; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_17">
+    <path d="M 205.401307 88.56  L 214.701974 88.56  L 214.701974 78.564  L 205.401307 78.564  z " clip-path="url(#p96f7963013)" style="fill: #dce6f0; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_18">
+    <path d="M 219.710026 88.56  L 229.010693 88.56  L 229.010693 81.42  L 219.710026 81.42  z " clip-path="url(#p96f7963013)" style="fill: #dce6f0; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_19">
+    <path d="M 234.018744 88.56  L 243.319411 88.56  L 243.319411 82.848  L 234.018744 82.848  z " clip-path="url(#p96f7963013)" style="fill: #dce6f0; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_20">
+    <path d="M 248.327462 88.56  L 257.628129 88.56  L 257.628129 84.276  L 248.327462 84.276  z " clip-path="url(#p96f7963013)" style="fill: #dce6f0; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_21">
+    <path d="M 262.636181 88.56  L 271.936848 88.56  L 271.936848 84.276  L 262.636181 84.276  z " clip-path="url(#p96f7963013)" style="fill: #dce6f0; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="text_2">
+     <text style="font: 9px 'Times New Roman', 'SimSun'; text-anchor: middle" x="217.206" y="99.977969" transform="rotate(-0 217.206 99.977969)">(b) 首位优势：预测裕度</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4" />
+   <g id="patch_22">
+    <path d="M 157.002067 88.56  L 157.002067 2.88  " style="fill: none; stroke: #000000; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="patch_23">
+    <path d="M 157.002067 88.56  L 277.409933 88.56  " style="fill: none; stroke: #000000; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_24">
+    <path d="M 311.124135 88.56  L 431.532 88.56  L 431.532 2.88  L 311.124135 2.88  z " style="fill: #ffffff" />
+   </g>
+   <g id="patch_25">
+    <path d="M 316.59722 88.56  L 325.897887 88.56  L 325.897887 42.864  L 316.59722 42.864  z " clip-path="url(#pf69dfece17)" style="fill: #4e7298; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_26">
+    <path d="M 330.905938 88.56  L 340.206605 88.56  L 340.206605 47.148  L 330.905938 47.148  z " clip-path="url(#pf69dfece17)" style="fill: #4e7298; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_27">
+    <path d="M 345.214656 88.56  L 354.515323 88.56  L 354.515323 52.86  L 345.214656 52.86  z " clip-path="url(#pf69dfece17)" style="fill: #4e7298; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_28">
+    <path d="M 359.523375 88.56  L 368.824042 88.56  L 368.824042 81.42  L 359.523375 81.42  z " clip-path="url(#pf69dfece17)" style="fill: #dce6f0; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_29">
+    <path d="M 373.832093 88.56  L 383.13276 88.56  L 383.13276 83.562  L 373.832093 83.562  z " clip-path="url(#pf69dfece17)" style="fill: #dce6f0; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_30">
+    <path d="M 388.140812 88.56  L 397.441478 88.56  L 397.441478 84.99  L 388.140812 84.99  z " clip-path="url(#pf69dfece17)" style="fill: #dce6f0; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_31">
+    <path d="M 402.44953 88.56  L 411.750197 88.56  L 411.750197 85.704  L 402.44953 85.704  z " clip-path="url(#pf69dfece17)" style="fill: #dce6f0; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_32">
+    <path d="M 416.758248 88.56  L 426.058915 88.56  L 426.058915 87.132  L 416.758248 87.132  z " clip-path="url(#pf69dfece17)" style="fill: #dce6f0; stroke: #4e7298; stroke-width: 0.6; stroke-linejoin: miter" />
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="text_3">
+     <text style="font: 9px 'Times New Roman', 'SimSun'; text-anchor: middle" x="371.328067" y="99.977969" transform="rotate(-0 371.328067 99.977969)">(c) 前三质量：集中度</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6" />
+   <g id="patch_33">
+    <path d="M 311.124135 88.56  L 311.124135 2.88  " style="fill: none; stroke: #000000; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="patch_34">
+    <path d="M 311.124135 88.56  L 431.532 88.56  " style="fill: none; stroke: #000000; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4bcf704803">
+   <rect x="2.88" y="2.88" width="120.407865" height="85.68" />
+  </clipPath>
+  <clipPath id="p96f7963013">
+   <rect x="157.002067" y="2.88" width="120.407865" height="85.68" />
+  </clipPath>
+  <clipPath id="pf69dfece17">
+   <rect x="311.124135" y="2.88" width="120.407865" height="85.68" />
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,77 @@
+{
+  "x0": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.5,
+    1.5,
+    1.5
+  ],
+  "seeds": [
+    20261103,
+    20261104,
+    20261105
+  ],
+  "sigma0": 0.3,
+  "CMA_diagonal": true,
+  "coefficients": {
+    "Full": {
+      "rank_mu": 0.1,
+      "alpha_lambda": 0.05,
+      "gamma_lambda": 0.001,
+      "margin": 0.1
+    },
+    "w/o-Rank": {
+      "rank_mu": 0.0,
+      "alpha_lambda": 0.05,
+      "gamma_lambda": 0.001,
+      "margin": 0.1
+    },
+    "w/o-Reg": {
+      "rank_mu": 0.1,
+      "alpha_lambda": 0.0,
+      "gamma_lambda": 0.0,
+      "margin": 0.1
+    },
+    "w/o-Proj": {
+      "rank_mu": 0.1,
+      "alpha_lambda": 0.05,
+      "gamma_lambda": 0.001,
+      "margin": 0.1
+    }
+  },
+  "generations": 80,
+  "population": 12,
+  "pool_penalty": 0.001,
+  "pool_stds": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "joint_stds": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "baseline_hits": [
+    278,
+    395
+  ],
+  "source_run": "sa16_pool_sensitivity_fulltrain_20261213_200009"
+}

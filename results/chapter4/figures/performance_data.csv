@@ -1,0 +1,4 @@
+﻿group,seed,n,Top1_hits,Top3_hits,Top1_percent,Top3_percent,MRR,first_preserved,basic_pass,challenge_pass
+Baseline,0,240,155,200,64.58333333333334,83.33333333333334,0.7537549603174601,True,False,False
+PoolOnly,20261104,240,154,206,64.16666666666667,85.83333333333334,0.7610515873015873,False,False,False
+PoolSensitivity,20261103,240,153,204,63.75,85.0,0.7566369047619048,False,False,False

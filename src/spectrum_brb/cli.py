@@ -1,0 +1,66 @@
+"""Explicit entry points: inference, cached training, archived results, simulation."""
+import argparse
+import json
+from pathlib import Path
+from spectrum_brb.io import read_json, read_jsonl, write_json, write_jsonl, digest, load_training_cache
+
+
+def main(argv=None):
+    parser=argparse.ArgumentParser(prog='spectrum-brb')
+    sub=parser.add_subparsers(dest='command',required=True)
+    p=sub.add_parser('infer',help='Run the full frozen feature-to-ranking entry point')
+    p.add_argument('--model',type=Path,default=Path('models/frozen'))
+    p.add_argument('--parameters',type=Path,default=Path('configs/inference_initial.json'))
+    p.add_argument('--input',type=Path,required=True,help='JSON object of observed features')
+    p.add_argument('--output',type=Path,required=True)
+    p=sub.add_parser('optimize',help='Explicitly start the archived training-only P-CMA-ES protocol')
+    p.add_argument('--cache',type=Path,default=Path('data/training_oof'))
+    p.add_argument('--config',type=Path,default=Path('configs/optimization.json'))
+    p.add_argument('--mode',choices=['pool','joint'],required=True)
+    p.add_argument('--output',type=Path,required=True)
+    p=sub.add_parser('verify',help='Recompute metrics and selected objectives without searching')
+    p.add_argument('--root',type=Path,default=Path('.'))
+    p.add_argument('--output',type=Path,default=Path('outputs/verification.json'))
+    p=sub.add_parser('plot',help='Reproduce the archived generation-mean training figure')
+    p.add_argument('--root',type=Path,default=Path('.'))
+    p.add_argument('--output',type=Path,default=Path('outputs/figures'))
+    p=sub.add_parser('simulate',help='Generate one explicit training simulation split from a local healthy baseline')
+    p.add_argument('--baseline',type=Path,required=True)
+    p.add_argument('--protocol',type=Path,default=Path('configs/simulation_source.json'))
+    p.add_argument('--output',type=Path,required=True)
+    p=sub.add_parser('compare',help='Evaluate the five existing comparison adapters on supplied matrices')
+    p.add_argument('--data',type=Path,required=True,help='NPZ: X_train,y_train,X_evaluation,y_evaluation')
+    p.add_argument('--output',type=Path,required=True)
+    args=parser.parse_args(argv)
+    if args.command=='infer':
+        import pickle
+        from spectrum_brb.inference.pooling import PowerPoolRuntime
+        model=args.model
+        # Only use a trusted project-owned pickle; arbitrary pickles execute code.
+        with (model/'rf.pkl').open('rb') as handle:
+            forest=pickle.load(handle)
+        pars=read_json(args.parameters)
+        runtime=PowerPoolRuntime(forest,read_json(model/'upstream.json'),read_json(model/'selected.json'),pars['theta'],pars['rho'])
+        write_json(args.output,runtime.predict(read_json(args.input),trace=True))
+    elif args.command=='optimize':
+        from spectrum_brb.optimization.pcmaes import search
+        inputs={str(p):digest(p) for p in [args.config,*[args.cache/n for n in ['cache.npz','rows.jsonl','temperatures.json']]]}
+        search(load_training_cache(args.cache),read_json(args.config),args.mode,args.output,inputs)
+    elif args.command=='verify':
+        from spectrum_brb.evaluation.verify import verify
+        result=verify(args.root.resolve())
+        write_json(args.output,result)
+        print(json.dumps(result,ensure_ascii=False,indent=2))
+    elif args.command=='plot':
+        from spectrum_brb.visualization.training import render
+        render(args.root.resolve(),args.output.resolve())
+    elif args.command=='simulate':
+        from spectrum_brb.simulation.runner import generate_training
+        generate_training(args.baseline,args.protocol,args.output)
+    else:
+        from spectrum_brb.comparisons.runner import compare
+        compare(args.data,args.output)
+
+
+if __name__=='__main__':main()
+

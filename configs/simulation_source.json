@@ -1,0 +1,693 @@
+{
+  "protocol_version": "sa16_formal_934_v1",
+  "purpose": "formal_parameterized_simulation_not_real_device_validation",
+  "truth_field": "fault_module_id",
+  "parameter_evidence_level": "B",
+  "parameter_basis": "Controlled simulation settings; scale from frozen healthy envelope and frequency grid. Not device fault distributions.",
+  "development_seed": 71626001,
+  "reserved_formal_seeds": [
+    2026102600,
+    2026102601,
+    2026102602,
+    2026102603,
+    2026102604
+  ],
+  "max_attempts": 200,
+  "severity_mapping": {
+    "light": 0.5,
+    "mid": 1.0,
+    "severe": 2.0
+  },
+  "replicate_strength_range": [
+    0.9,
+    1.1
+  ],
+  "scale_definition": "S=max(median((upper-lower)/2),0.01) dB; df=median(diff(frequency)) Hz",
+  "observation": {
+    "amplitude_unit": "dBm",
+    "common_boundary_points_excluded": 2,
+    "measurement_residual_fraction": 0.1,
+    "cw_phase_samples": 128,
+    "normalized_cw_peak": 0.4,
+    "normalized_if_detuning": 0.2,
+    "healthy_video_alpha": 0.1
+  },
+  "gate": {
+    "max_kernel_abs_db_scale": 20.0,
+    "finite_required": true,
+    "minimum_response_filter": false,
+    "clip_or_recenter": false
+  },
+  "modules": [
+    {
+      "fault_module_id": "SA16_01",
+      "module_name": "衰减器",
+      "system_state": "ref_error",
+      "mode_id": "attenuation_setting_error",
+      "kernel_name": "attenuator",
+      "parameter_name": "loss_db",
+      "unit": "dB",
+      "range": [
+        0.45,
+        2.2
+      ],
+      "range_multiplier": "S",
+      "feature_expectation": "negative constant gain error",
+      "candidate_subnet": "ref_error",
+      "parameter_evidence_level": "B",
+      "severity_mapping": {
+        "light": 0.5,
+        "mid": 1.0,
+        "severe": 2.0
+      },
+      "generation_status": "FROZEN_FOR_FORMAL_GENERATION",
+      "resolved_parameter_range": [
+        0.04419127958231663,
+        0.21604625573577022
+      ]
+    },
+    {
+      "fault_module_id": "SA16_02",
+      "module_name": "低频段前置低通滤波器",
+      "system_state": "amp_error",
+      "mode_id": "filter_response_drift",
+      "kernel_name": "lowpass",
+      "parameter_name": "cutoff_reduction",
+      "unit": "fraction",
+      "range": [
+        0.009,
+        0.044
+      ],
+      "range_multiplier": 1,
+      "feature_expectation": "negative loss increasing toward high end; B proxy cutoff, not measured filter",
+      "candidate_subnet": "amp_error",
+      "parameter_evidence_level": "B",
+      "severity_mapping": {
+        "light": 0.5,
+        "mid": 1.0,
+        "severe": 2.0
+      },
+      "generation_status": "FROZEN_FOR_FORMAL_GENERATION",
+      "resolved_parameter_range": [
+        0.009,
+        0.044
+      ]
+    },
+    {
+      "fault_module_id": "SA16_03",
+      "module_name": "低频段第一混频器",
+      "system_state": "amp_error",
+      "mode_id": "mixer_conversion_loss",
+      "kernel_name": "first_mixer",
+      "parameter_name": "power_conversion_compression",
+      "unit": "normalized coefficient",
+      "range": [
+        0.45,
+        2.2
+      ],
+      "range_multiplier": "10^(S/10)-1",
+      "feature_expectation": "input-power-dependent conversion loss",
+      "candidate_subnet": "amp_error",
+      "parameter_evidence_level": "B",
+      "severity_mapping": {
+        "light": 0.5,
+        "mid": 1.0,
+        "severe": 2.0
+      },
+      "generation_status": "FROZEN_FOR_FORMAL_GENERATION",
+      "resolved_parameter_range": [
+        0.010291333690438753,
+        0.050313186931033906
+      ]
+    },
+    {
+      "fault_module_id": "SA16_04",
+      "module_name": "时钟振荡器",
+      "system_state": "freq_error",
+      "mode_id": "reference_fractional_offset",
+      "kernel_name": "reference_clock",
+      "parameter_name": "endpoint_displacement",
+      "unit": "Hz",
+      "range": [
+        0.225,
+        1.1
+      ],
+      "range_multiplier": "df",
+      "feature_expectation": "frequency displacement proportional to frequency; amplitude effect not necessarily monotone",
+      "candidate_subnet": "freq_error",
+      "parameter_evidence_level": "B",
+      "severity_mapping": {
+        "light": 0.5,
+        "mid": 1.0,
+        "severe": 2.0
+      },
+      "generation_status": "FROZEN_FOR_FORMAL_GENERATION",
+      "resolved_parameter_range": [
+        2250000.0,
+        11000000.0
+      ]
+    },
+    {
+      "fault_module_id": "SA16_05",
+      "module_name": "时钟合成与同步网络",
+      "system_state": "freq_error",
+      "mode_id": "reference_distribution_instability",
+      "kernel_name": "clock_distribution",
+      "parameter_name": "max_correlated_displacement",
+      "unit": "Hz",
+      "range": [
+        0.225,
+        1.1
+      ],
+      "range_multiplier": "df",
+      "feature_expectation": "correlated coordinate instability; B index-time proxy, not measured clock jitter",
+      "candidate_subnet": "freq_error",
+      "parameter_evidence_level": "B",
+      "severity_mapping": {
+        "light": 0.5,
+        "mid": 1.0,
+        "severe": 2.0
+      },
+      "generation_status": "FROZEN_FOR_FORMAL_GENERATION",
+      "resolved_parameter_range": [
+        2250000.0,
+        11000000.0
+      ]
+    },
+    {
+      "fault_module_id": "SA16_06",
+      "module_name": "本振源（谐波发生器）",
+      "system_state": "freq_error",
+      "mode_id": "lo_frequency_error",
+      "kernel_name": "lo_source",
+      "parameter_name": "effective_rf_offset",
+      "unit": "Hz",
+      "range": [
+        0.225,
+        1.1
+      ],
+      "range_multiplier": "df",
+      "feature_expectation": "constant effective frequency offset; no claimed harmonic multiplier",
+      "candidate_subnet": "freq_error",
+      "parameter_evidence_level": "B",
+      "severity_mapping": {
+        "light": 0.5,
+        "mid": 1.0,
+        "severe": 2.0
+      },
+      "generation_status": "FROZEN_FOR_FORMAL_GENERATION",
+      "resolved_parameter_range": [
+        2250000.0,
+        11000000.0
+      ]
+    },
+    {
+      "fault_module_id": "SA16_07",
+      "module_name": "本振混频组件",
+      "system_state": "amp_error",
+      "mode_id": "lo_drive_conversion_loss",
+      "kernel_name": "lo_conversion",
+      "parameter_name": "normalized_lo_drive_loss",
+      "unit": "fraction",
+      "range": [
+        0.009,
+        0.044
+      ],
+      "range_multiplier": 1,
+      "feature_expectation": "conversion-efficiency decrease from LO drive; may resemble constant gain errors",
+      "candidate_subnet": "amp_error",
+      "parameter_evidence_level": "B",
+      "severity_mapping": {
+        "light": 0.5,
+        "mid": 1.0,
+        "severe": 2.0
+      },
+      "generation_status": "FROZEN_FOR_FORMAL_GENERATION",
+      "resolved_parameter_range": [
+        0.009,
+        0.044
+      ]
+    },
+    {
+      "fault_module_id": "SA16_08",
+      "module_name": "校准源",
+      "system_state": "ref_error",
+      "mode_id": "calibration_source_bias",
+      "kernel_name": "cal_source",
+      "parameter_name": "source_bias_db",
+      "unit": "dB",
+      "range": [
+        0.45,
+        2.2
+      ],
+      "range_multiplier": "S",
+      "feature_expectation": "inverse calibration correction; assumed unit propagation, constant error overlap retained",
+      "candidate_subnet": "ref_error",
+      "parameter_evidence_level": "B",
+      "severity_mapping": {
+        "light": 0.5,
+        "mid": 1.0,
+        "severe": 2.0
+      },
+      "generation_status": "FROZEN_FOR_FORMAL_GENERATION",
+      "resolved_parameter_range": [
+        0.04419127958231663,
+        0.21604625573577022
+      ]
+    },
+    {
+      "fault_module_id": "SA16_09",
+      "module_name": "存储器",
+      "system_state": "ref_error",
+      "mode_id": "calibration_table_corruption",
+      "kernel_name": "cal_memory",
+      "parameter_name": "coefficient_error_db",
+      "unit": "dB",
+      "range": [
+        0.45,
+        2.2
+      ],
+      "range_multiplier": "S",
+      "feature_expectation": "linear-interpolated correction error from a random table node; assumed B table",
+      "candidate_subnet": "ref_error",
+      "parameter_evidence_level": "B",
+      "severity_mapping": {
+        "light": 0.5,
+        "mid": 1.0,
+        "severe": 2.0
+      },
+      "generation_status": "FROZEN_FOR_FORMAL_GENERATION",
+      "resolved_parameter_range": [
+        0.04419127958231663,
+        0.21604625573577022
+      ]
+    },
+    {
+      "fault_module_id": "SA16_10",
+      "module_name": "校准信号开关",
+      "system_state": "ref_error",
+      "mode_id": "calibration_switch_path_loss",
+      "kernel_name": "cal_switch",
+      "parameter_name": "effective_path_loss_db",
+      "unit": "dB",
+      "range": [
+        0.45,
+        2.2
+      ],
+      "range_multiplier": "S",
+      "feature_expectation": "frequency-dependent path loss propagated through calibration; assumed B single-pole path",
+      "candidate_subnet": "ref_error",
+      "parameter_evidence_level": "B",
+      "severity_mapping": {
+        "light": 0.5,
+        "mid": 1.0,
+        "severe": 2.0
+      },
+      "generation_status": "FROZEN_FOR_FORMAL_GENERATION",
+      "resolved_parameter_range": [
+        0.04419127958231663,
+        0.21604625573577022
+      ]
+    },
+    {
+      "fault_module_id": "SA16_11",
+      "module_name": "中频放大器",
+      "system_state": "amp_error",
+      "mode_id": "if_gain_bandwidth_drift",
+      "kernel_name": "if_amplifier",
+      "parameter_name": "normalized_compression_change",
+      "unit": "normalized coefficient",
+      "range": [
+        0.45,
+        2.2
+      ],
+      "range_multiplier": "10^(S/20)-1",
+      "feature_expectation": "fixed-IF amplitude-dependent compression; no invented RF-to-IF sweep",
+      "candidate_subnet": "amp_error",
+      "parameter_evidence_level": "B",
+      "severity_mapping": {
+        "light": 0.5,
+        "mid": 1.0,
+        "severe": 2.0
+      },
+      "generation_status": "FROZEN_FOR_FORMAL_GENERATION",
+      "resolved_parameter_range": [
+        0.005116578648479276,
+        0.02501438450367646
+      ]
+    },
+    {
+      "fault_module_id": "SA16_12",
+      "module_name": "ADC",
+      "system_state": "amp_error",
+      "mode_id": "adc_nonlinear_transfer",
+      "kernel_name": "adc",
+      "parameter_name": "quantizer_step",
+      "unit": "normalized voltage",
+      "range": [
+        0.0018,
+        0.0088
+      ],
+      "range_multiplier": 1,
+      "feature_expectation": "CW waveform quantization readout error; may be weak or non-monotone",
+      "candidate_subnet": "amp_error",
+      "parameter_evidence_level": "B",
+      "severity_mapping": {
+        "light": 0.5,
+        "mid": 1.0,
+        "severe": 2.0
+      },
+      "generation_status": "FROZEN_FOR_FORMAL_GENERATION",
+      "resolved_parameter_range": [
+        0.0018,
+        0.0088
+      ]
+    },
+    {
+      "fault_module_id": "SA16_13",
+      "module_name": "数字RBW滤波器",
+      "system_state": "amp_error",
+      "mode_id": "rbw_filter_coeff_error",
+      "kernel_name": "rbw",
+      "parameter_name": "relative_bandwidth_loss",
+      "unit": "fraction",
+      "range": [
+        0.045,
+        0.22
+      ],
+      "range_multiplier": 1,
+      "feature_expectation": "Gaussian IF filter gain at fixed common tone detuning; cannot claim RF periodic ripple",
+      "candidate_subnet": "amp_error",
+      "parameter_evidence_level": "B",
+      "severity_mapping": {
+        "light": 0.5,
+        "mid": 1.0,
+        "severe": 2.0
+      },
+      "generation_status": "FROZEN_FOR_FORMAL_GENERATION",
+      "resolved_parameter_range": [
+        0.045,
+        0.22
+      ]
+    },
+    {
+      "fault_module_id": "SA16_14",
+      "module_name": "数字放大器",
+      "system_state": "amp_error",
+      "mode_id": "digital_gain_coefficient_error",
+      "kernel_name": "digital_gain",
+      "parameter_name": "relative_gain_coefficient_loss",
+      "unit": "fraction",
+      "range": [
+        0.0045,
+        0.022
+      ],
+      "range_multiplier": 1,
+      "feature_expectation": "constant dB shift from linear amplitude multiplication; known overlap",
+      "candidate_subnet": "amp_error",
+      "parameter_evidence_level": "B",
+      "severity_mapping": {
+        "light": 0.5,
+        "mid": 1.0,
+        "severe": 2.0
+      },
+      "generation_status": "FROZEN_FOR_FORMAL_GENERATION",
+      "resolved_parameter_range": [
+        0.0045,
+        0.022
+      ]
+    },
+    {
+      "fault_module_id": "SA16_15",
+      "module_name": "数字检波器",
+      "system_state": "amp_error",
+      "mode_id": "detector_estimator_bias",
+      "kernel_name": "detector",
+      "parameter_name": "estimator_mixture_error",
+      "unit": "fraction",
+      "range": [
+        0.045,
+        0.22
+      ],
+      "range_multiplier": 1,
+      "feature_expectation": "RMS-to-mean-absolute estimator bias on common CW; not frequency texture",
+      "candidate_subnet": "amp_error",
+      "parameter_evidence_level": "B",
+      "severity_mapping": {
+        "light": 0.5,
+        "mid": 1.0,
+        "severe": 2.0
+      },
+      "generation_status": "FROZEN_FOR_FORMAL_GENERATION",
+      "resolved_parameter_range": [
+        0.045,
+        0.22
+      ]
+    },
+    {
+      "fault_module_id": "SA16_16",
+      "module_name": "VBW滤波器",
+      "system_state": "amp_error",
+      "mode_id": "video_time_constant_error",
+      "kernel_name": "vbw",
+      "parameter_name": "video_alpha_increment",
+      "unit": "dimensionless",
+      "range": [
+        0.09,
+        0.44
+      ],
+      "range_multiplier": 1,
+      "feature_expectation": "EMA after power detection in scan order; alpha is B setting, not specified VBW Hz",
+      "candidate_subnet": "amp_error",
+      "parameter_evidence_level": "B",
+      "severity_mapping": {
+        "light": 0.5,
+        "mid": 1.0,
+        "severe": 2.0
+      },
+      "generation_status": "FROZEN_FOR_FORMAL_GENERATION",
+      "resolved_parameter_range": [
+        0.09,
+        0.44
+      ]
+    }
+  ],
+  "route_overrides": {
+    "SA16_01": "ref_error"
+  },
+  "resolved_scale_db": 0.09820284351625919,
+  "resolved_grid_step_hz": 10000000.0,
+  "source_hashes": {
+    "FMFD_4\\config\\sa16_protocol_v2.json": "3afdbeadd0766920dc1dd4d228a9cb2eed71bfa57a76f04ff0551cf222be2635",
+    "FMFD_4\\pipelines\\simulate\\sa16_protocol.py": "93e3dbbf884a05eb5a0274d958f2b7da2e0ca618185884bf159a9d8798bd19aa",
+    "FMFD_4\\pipelines\\run_sa16_development.py": "699017189ed163522890aa76631415b965693ba991bd13925f458daf4c1de201",
+    "FMFD_4\\Output\\baseline_artifacts.npz": "d886ccb7cf9908ce77fe9ace94af2395dcb0005f6b8cc3ea98545803dc0038d5",
+    "FMFD_4\\Output\\normal_stats.json": "f81313bd540739f384f9c3376c20e4a2d366a844cae91f3df0726344c22aa474",
+    "FMFD_4\\pipelines\\simulate\\run_simulation_brb.py": "1661311cb9ce7e6779afc3c7f2220af8f34470d30b067a3f50d457ad73487847",
+    "FMFD_4\\pipelines\\simulate\\sim_constraints.py": "976ef782f2396676bbddf67e6dfd70fa8d76b06b0514ed33c1b962c5b4100b8e",
+    "FMFD_4\\BRB\\module_brb.py": "c3c8decc50314e3f095f95859513b3a1046442b5550f25d6a3f6cc8c6ca9658e",
+    "FMFD_4\\tools\\label_mapping.py": "7f51f3306901520c030086b249b30df4b958c39d0a274d2929b095a4eea443ba"
+  },
+  "parent_protocol_version": "sa16_dev_v2.1_B-route934",
+  "split_seeds": {
+    "train": 2026102600,
+    "validation": 2026102601,
+    "test": 2026102602
+  },
+  "healthy_pool_assignment_seed": 2026102603,
+  "healthy_residual_parent_pools": {
+    "train": [
+      56,
+      37,
+      44,
+      51,
+      28,
+      47,
+      24,
+      27,
+      49,
+      33,
+      41,
+      19,
+      62,
+      35,
+      17,
+      50,
+      63,
+      11,
+      32,
+      0,
+      22,
+      5,
+      53,
+      3,
+      4,
+      7,
+      54,
+      31,
+      16,
+      6,
+      12,
+      60
+    ],
+    "validation": [
+      21,
+      39,
+      61,
+      55,
+      34,
+      18,
+      25,
+      8,
+      38,
+      59,
+      2,
+      9,
+      58,
+      1,
+      36,
+      30
+    ],
+    "test": [
+      14,
+      42,
+      46,
+      48,
+      23,
+      52,
+      10,
+      20,
+      15,
+      45,
+      40,
+      26,
+      29,
+      13,
+      43,
+      57
+    ]
+  },
+  "per_module_severity_quota": {
+    "train": 10,
+    "validation": 5,
+    "test": 5
+  },
+  "normal_quota": {
+    "train": 120,
+    "validation": 60,
+    "test": 60
+  },
+  "random_stream_schema": "[split_parent_seed, hardware_number_or_0, severity_number_or_0, replicate_1based, attempt_1based]",
+  "ambiguity_groups": {
+    "AMB_REF_01": [
+      "SA16_01",
+      "SA16_08"
+    ]
+  },
+  "representative_selection": "train only; minimum RMS distance to pointwise median final response; ties by sample_id",
+  "overlap_policy": {
+    "exact_tolerance_db": 1e-10,
+    "shape_distance_threshold": 0.05,
+    "shape_definition": "median RMS distance between severity-specific mean unit-RMS kernel residuals",
+    "matrix_scope": "train only; all splits checked separately without selecting rules"
+  },
+  "normalization": "No fitted model normalization. Report statistics use train only. RRS/envelope are frozen external calibration, shared across splits.",
+  "evaluation_policy": {
+    "top_k": [
+      1,
+      2,
+      3
+    ],
+    "mrr": "1/rank over full 16-ID ranking; exclude normal",
+    "tie_break": "descending posterior, then ascending stable SA16 ID; never use truth",
+    "module_support": "all 16, test 15 each",
+    "path_coverage": "abnormal samples whose true candidate_subnet is activated / all abnormal samples",
+    "mean_candidate_count": "deduplicated physical module IDs, report abnormal and all samples separately",
+    "routing_exclusion": "true fault_module_id absent from activated candidate set",
+    "within_candidate_ranking_error": "true ID in candidate set but absent from Top-k; report for each k",
+    "ambiguity_coverage": "on AMB_REF_01 truths: report any-member and all-members inclusion separately for candidate set and Top-k",
+    "no_reranking": "ambiguity map is reporting-only; no truth-based reordering"
+  },
+  "system_class_weight_formula": "N_train/(4*n_train_class); only train counts",
+  "failure_policy": "retry <=200; no generic fallback; any quota deficit stops whole job",
+  "common_valid_domain": "all stored 820 points; response metrics/shape use [2:-2], inherited warp endpoint exclusion",
+  "input_code_hashes": {
+    "FMFD_4\\Output\\sa16_route934_20261026_211651_final\\sa16_protocol_config_934.json": "d3d0e014dcd2c549adb40be5270222b7d0eb79d6eb34114dd9eb9fde2ce8a845",
+    "FMFD_4\\Output\\baseline_artifacts.npz": "d886ccb7cf9908ce77fe9ace94af2395dcb0005f6b8cc3ea98545803dc0038d5",
+    "FMFD_4\\pipelines\\simulate\\sa16_protocol.py": "93e3dbbf884a05eb5a0274d958f2b7da2e0ca618185884bf159a9d8798bd19aa",
+    "FMFD_4\\pipelines\\run_sa16_formal_dataset.py": "67d54d9d28eb97d9a5b9e4fc2a3e2c1d22a2ce47adf18946f79cc2add9a02376",
+    "FMFD_4\\pipelines\\run_sa16_development.py": "699017189ed163522890aa76631415b965693ba991bd13925f458daf4c1de201",
+    "FMFD_4\\tools\\build_sa16_formal_evidence.py": "7f68a077a5016b5efb3bf1c030ead16ff18d0051c07160c749121769735d3709",
+    "FMFD_4\\baseline\\baseline.py": "1029694652a6cdfab3902720bba025105f17e98c168c768348233202753d93b4",
+    "FMFD_4\\pipelines\\run_babeline.py": "1154c3f9a1f42f8a1bc54065c8641e558d65923e5232b31f6264412126070452",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-22 17-02-08-37-0-57P8125-0-44P7849-59P5625.csv": "4870b847a0139452ac038689d114f8aef4a4c98f24c0f4cbe2c47a15e47463e7",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-22 17-39-05-37P75-0-59P0625-0-45P4714-60P3125.csv": "17587e31f7058ab0cb1d1ae54eefe13331d12bdf052d19214c34900ff311a5c7",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-22 18-16-01-36P625-0-58P4375-0-44P6438-59P625.csv": "08a4e204aa3f8bc263cdcf744af14659a7cf74edd1661c31f1377c4cbb1afe11",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-22 18-52-58-34P125-0-56P25-0-43P8726-58P1875.csv": "3acc86b19a6d292a333ebbf6ca7d6bd990cbfca106ccd7cd2263ee66cc58c4f8",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-22 19-29-54-34P75-0-56P9375-0-45P328-60.csv": "323e3129421fe1d0d0cc78ddb74e9c8b589fd784e6b2d643b4cf05051021fd40",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-22 20-06-51-34P625-0-56P9375-0-45P416-60P0625.csv": "22eee6ef042ef42e80d03c1c42d7e5e81ec2b1bcda117e88f792193a3ffc29a7",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-22 20-43-48-34P625-0-57-0-45P4971-60P125.csv": "e887e31c6cc233e6e7c870d96c866de2e6464c688f7b5006d3aff99bd0d97eac",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-22 21-20-44-34P5-0-56P875-0-45P3419-59P9375.csv": "9e18b19919fcefda4ced112276e1d7ed9cfe17b8b6ff751fd13e226a4b5ce9bc",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-22 21-57-41-34P125-0-56P5625-0-45P054-59P6875.csv": "3bc7e59978eb1c6f611caac50c25b7cb2dd2556f41558069f535666829d73bab",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-22 22-34-37-34-0-56P25-0-44P8652-59P4375.csv": "05dfd06cb922381ef79a73355eefa7aa9981558daabe8b9e6988e1607976513a",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-22 23-11-33-33P875-0-56-0-44P6366-59P1875.csv": "761d36ed857090fea17e168c7822f684837a2193efdb39ac310820a6523a5e61",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-22 23-48-30-33P75-0-55P875-0-44P4681-59P0625.csv": "3aec589e10fa8011c59353ead43e3177614a1d959e170fc2646ee96917ab9f6e",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-22 23-55-26-33P75-0-58P1875-0-44P4961-59P0625.csv": "9aab904e5136969c53472857f4ff56a7ec896e3a682c196f2c0495a12d859e37",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 00-32-21-33P5-0-55P75-0-44P3419-58P875.csv": "3c211dd031b72b661794e0e0d490fbc315b99ae57c8b3d65c7cce97a4e814a46",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 01-09-18-33P5-0-55P625-0-44P2744-58P8125.csv": "2f23876def537e6c5bb28cad8be7e568436e6aea95e37ef887fed2af5d9308ff",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 01-46-14-33P375-0-55P5625-0-44P2043-58P75.csv": "f179721f1303b238c8e1d3cad70fa962c1decf0352e850d138df3e3a7b55f3f7",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 02-23-10-33P375-0-55P5-0-44P1118-58P625.csv": "1ac558cf61dc8e90ac663934ad5964a8a8fb436513330b72b8db82551d70e89c",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 03-00-07-33P25-0-55P4375-0-44P0441-58P5625.csv": "67a150dc260df95a82549562fb2d967f29f874caa8a2772e9c3c77e8437e7b2c",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 03-37-03-33P125-0-55P375-0-43P9914-58P5625.csv": "7e36e42922bf3cfa755e9374322b1823559c4dcd768e0f2bae1612eba09d3228",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 04-13-59-33P25-0-55P3125-0-43P9541-58P5.csv": "db657d5f7c7e6134206078b731dd8de00e68ffe86fa557a65d3c09f84efbd4ac",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 04-50-55-33P125-0-55P3125-0-43P9041-58P4375.csv": "e1971b2fd9113150d31ed4918635936a6ad4f177905cc9f1e700a3c937bb3cfc",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 05-27-52-33P125-0-55P25-0-43P8738-58P4375.csv": "e1b3e5bfcb63b0c1f1f0f95193f970a808c6f6e1ca61db223bc12160d393e148",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 06-04-48-32P875-0-55P25-0-43P851-58P375.csv": "fd200d3d403c5c040197948eb9b1140484150e86b7f8a5d88d0ec46285aafbcd",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 06-41-44-33-0-55P25-0-43P8154-58P375.csv": "ca76de19aa85cb6c6dc6ec04c0e9be634555310b1bd68b6400700ced2d0ea4bd",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 07-18-41-32P875-0-55P1875-0-43P7782-58P375.csv": "99408cef85c536fe27f88bf24f86743167417eadac19591067b8505641fb76e8",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 07-55-37-33P125-0-55P1875-0-43P837-58P375.csv": "b62cd25023d62dc41758853edc2044de87035cd64bf8451dca9ea4cdcb88f811",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 08-32-33-33P25-0-55P3125-0-43P9531-58P5.csv": "faf965a1d5385abdc077597cbf50599e46009176b7e8f6bf7f54e1f75ba79a35",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 09-09-30-34P5-0-55P625-0-44P2425-59P125.csv": "1375eba91dca292b1d5ebd8f6f92bd435ff7031586f45e1c612629bd8a8a8e9e",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 09-46-26-35P5-0-57P25-0-45P0315-60P125.csv": "db073258df2623efda877ad8b636f3bb542a9e842f59c7f491a3147a413ccc27",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 10-23-23-35P125-0-56-0-43P3971-57P875.csv": "76cc1d23de9d3f6f39d787a2816baa8efc199025b74f66d5eb96df3bd979b759",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 11-00-19-35P75-0-56P4375-0-43P6621-58P1875.csv": "cecd8fbd09e18747132d5fe41c1d317282de6f017e3e674860fcf0c75e8b4fc4",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 11-37-16-37P75-0-58P875-0-45P0654-60P0625.csv": "7e1e068342081d9715f04a3ac5213465e33b289f632093852346fda33205eb78",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 12-14-13-35P5-0-56P5625-0-43P2243-58P125.csv": "8ccd3e7c06ed9ab3cbf235cc84116479da442fe3d3ae5744dcad08bd08f0e964",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 12-51-09-35P375-0-56P4375-0-43P3419-58P125.csv": "aecdbb2492732b24ae8b80e1bb2f930428c43a8dc1c84eab15f2829968b98b4c",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-23 13-28-06-35P75-0-56P625-0-43P2562-58P125.csv": "fa97b77b41a5000babdf21b9d6a72d339825380172e9655be715a4dc2db385d7",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-24 17-32-27-34-0-55P6875-0-45P1567-60P5625.csv": "6fce580fe8644b2e4ef85cad8d9084bc75e2d5a99266bd47da45f83df197e861",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-24 18-09-23-33P75-0-55P625-0-44P5909-59P875.csv": "58d0160a8a692bcf33182c61a03116218257505496b09c00ef2fc82da9f92f39",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-24 18-46-20-33P625-0-55P4375-0-44P4429-59P625.csv": "c8588cc7b5421bc0c6986b5291a4e799d374d0717f7ca78cde9edd0d5ce06a48",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-24 19-23-16-33P5-0-55P1875-0-44P2668-59P4375.csv": "15ac5e169cb9bfffcb7c4067ac44aa2690ce82aa1feb6172484bad7257c1cd54",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-24 20-00-13-33P25-0-54P9375-0-43P9025-59P0625.csv": "f06244359d2d2a09899e098f85805e7d1978e117f5ca33a30faaaf06f5a12190",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-24 20-37-09-33-0-54P8125-0-43P9686-59P0625.csv": "40786a6086d8d9112a30f9df4e21ab580b1f816f1b90ca44adaed6f4f907afd3",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-24 21-14-05-33-0-54P8125-0-43P9004-59.csv": "a1b99a9f5a976fe0085d2fa4539ab739bc3b0c142851d05e57c575f3cf3565b4",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-24 21-51-02-32P875-0-54P5625-0-43P7069-58P875.csv": "843420298a35b11964e7e2be8d5843ace6f70faebd6a293bacc47819fe880f1d",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-24 22-27-58-32P875-0-54P4375-0-43P558-58P5625.csv": "ac618c65790830fc300e1f574ec1515a50aa47194a459e104e25f6dc8ce96796",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-24 23-04-54-32P75-0-54P375-0-43P3966-58P375.csv": "78e5bf9b7b6b1d784c70c76d4aaf84cda62e66c942951b847abc7d582b30af8d",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-24 23-41-51-32P625-0-54P25-0-43P1935-58P25.csv": "b5a2e3679de958072494bacca6e3906245964236e6ec0af478453d00bff9b50a",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-24 23-48-47-32P5-0-56P5625-0-43P1674-58P25.csv": "a42b2f3ec8d89d28dbe52ecdbe02800b51517741b0b2102a9179428c33a69658",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-24 23-55-44-32P5-0-57-0-43P2332-58P25.csv": "9ace9dc20813a55e6d5085780f88f690feef64698396c42927be74deafebb4a4",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-25 00-32-39-32P625-0-54P1875-0-43P0047-58P125.csv": "8b6e76c4bebbf6a3554da39e8fc00c75208ccb52f6adc92eb04ba347e6c1f2c1",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-25 01-09-35-32P375-0-54P125-0-42P9387-58.csv": "1c828d5cdfdbe68b7f2275bc4d77c4a5602744a7a1fcbf05fdd818ef4f6626f1",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-25 01-46-32-32P5-0-54-0-42P8635-57P9375.csv": "5bb821eff9104f74f94ab7c3e9112822999e2c66408a72d3f4d27a217b3911d4",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-25 02-23-28-32P375-0-53P9375-0-42P7156-57P8125.csv": "c62e9042b9c4e3dfa1dce29ba486ea051c7dd9fdedf6a91c80ce567cdf6ecb28",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-25 03-00-25-32P375-0-53P875-0-42P6315-57P75.csv": "3a2dca847b0fb1524041fcfc82e45a632d218427c2e6991b8d0a251cd725dc49",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-25 03-37-21-32P125-0-53P8125-0-42P5304-57P625.csv": "cafa1bf89905d297ce3bd0646476a5b5ca0e7aec797ec09f3fe3d2207c16b1b7",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-25 04-14-18-32-0-53P75-0-42P4993-57P625.csv": "df9aebcbafa1a606fae48aef8b16354bd6960250313a586093899a5622187ff5",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-25 04-51-14-31P875-0-53P6875-0-42P461-57P5625.csv": "cdf7133d1d5458e4a9f3f0d04ae35505cc2350e2dd2d36acf225eb2f16235807",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-25 05-28-10-32-0-53P625-0-42P3091-57P4375.csv": "c23f66a1c4162fe2a0441ba2861d62822dd437fa5f8ab2b12678d681dd3f9716",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-25 06-05-06-31P75-0-53P5625-0-42P2997-57P4375.csv": "c7e130a6cc6f02ab1aa9add3fe48aa57983ffe2dec4e9e9a1cbd222e733be5d8",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-25 06-42-02-31P75-0-53P5625-0-42P333-57P4375.csv": "3b046670de55eec6ecc28201ebac47b38e35cab874d97234e22142d7f777e6d4",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-25 07-18-58-31P875-0-53P5-0-42P2904-57P375.csv": "e8229fb4bd416cfab639285d125f05d5e92e6fc8f5bc2bea53f075a1c205f185",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-25 07-55-54-31P75-0-53P375-0-42P0421-57P1875.csv": "1ad2a96cc9087ee03cb2e1006b2504c09bc9a080bc971d5d0ad61ed1fcf65f2f",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-25 08-32-51-31P875-0-53P5625-0-42P6633-57P625.csv": "30c82f955aa8539ecea11916c1a8a7288f86ba20fb09ac0b8402d5df6c3cc11a",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-25 09-09-47-32P25-0-53P9375-0-43P0525-58P0625-校准前后对比.xlsx": "ce31c85a3ebb315dd8d74c92adc982e98bd90f2c7cc6d9aac8d7371a2728b800",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-25 09-09-47-32P25-0-53P9375-0-43P0525-58P0625.csv": "b082ac4ce7bc111266151009d9b80a809c29f6c68ff0401917b1888f11d8eb6a",
+    "FMFD_4\\normal_response_data\\10MHz~8200MHz-前放OFF-AC-扫频-2025-12-25 09-46-43-32P25-0-54P1875-0-43P4385-58P4375.csv": "0ab2ff8e4323dcd7dcff355d692e645714b503e9511a0b1cbaf0d5634563f830"
+  },
+  "runtime": {
+    "python": "3.9.21",
+    "numpy": "1.26.4"
+  }
+}
