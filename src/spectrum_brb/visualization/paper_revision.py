@@ -112,7 +112,7 @@ def render_responses(root, out):
     return dict(raw_points_per_module=820, displayed_points_per_module=816, modules=16,
         selection='Existing representative traces; exclude first/last two points exactly as archived',
         transformation='Raw residual heatmap; mean offset; RMS after subtracting each trace mean; no smoothing',
-        axes='All modules share frequency and linear signed color scale; shape RMS uses an explicitly labelled log axis',
+        axes='Shared frequency and zero-centered piecewise-linear color scale (-0.18 to 0 to +0.10 dB); shape RMS uses a labelled log axis',
         panel_widths='Heatmap and two deliberately narrower summaries; identical row heights and module ordering',
         claim='Representative shapes, not classification accuracy or independent repeated experiments')
 
