@@ -1,0 +1,17 @@
+scope,group,seed,baseline,comparison,metric,n,both_hit,recovered,new_error,both_fail,net,delta_pp
+training,FixedReliability,0,SupportInitial,FixedReliability,Top1,480,294,0,0,186,0,0.0
+training,FixedReliability,0,SupportInitial,FixedReliability,Top3,480,406,0,0,74,0,0.0
+training,FixedReliability,0,Chapter3,FixedReliability,Top1,480,277,17,1,185,16,3.3333333333333326
+training,FixedReliability,0,Chapter3,FixedReliability,Top3,480,387,19,8,66,11,2.2916666666666696
+training,Reliability,20261103,SupportInitial,Reliability,Top1,480,294,0,0,186,0,0.0
+training,Reliability,20261103,SupportInitial,Reliability,Top3,480,406,0,0,74,0,0.0
+training,Reliability,20261103,Chapter3,Reliability,Top1,480,277,17,1,185,16,3.3333333333333326
+training,Reliability,20261103,Chapter3,Reliability,Top3,480,387,19,8,66,11,2.2916666666666696
+training,Reliability,20261104,SupportInitial,Reliability,Top1,480,294,0,0,186,0,0.0
+training,Reliability,20261104,SupportInitial,Reliability,Top3,480,406,0,0,74,0,0.0
+training,Reliability,20261104,Chapter3,Reliability,Top1,480,277,17,1,185,16,3.3333333333333326
+training,Reliability,20261104,Chapter3,Reliability,Top3,480,387,19,8,66,11,2.2916666666666696
+training,Reliability,20261105,SupportInitial,Reliability,Top1,480,294,0,0,186,0,0.0
+training,Reliability,20261105,SupportInitial,Reliability,Top3,480,406,0,0,74,0,0.0
+training,Reliability,20261105,Chapter3,Reliability,Top1,480,277,17,1,185,16,3.3333333333333326
+training,Reliability,20261105,Chapter3,Reliability,Top3,480,387,19,8,66,11,2.2916666666666696

@@ -1,0 +1,47 @@
+{
+  "new_candidates": 2880,
+  "feasible_candidates": 2880,
+  "feasible_hit_improvements": 0,
+  "observed_hit_combinations": [
+    {
+      "Top1_hits": 294,
+      "Top3_hits": 406,
+      "candidate_count": 2880
+    }
+  ],
+  "selected_seed": 20261103,
+  "selected_evaluation": 92,
+  "selected_kappa": [
+    0.0,
+    0.0,
+    0.0016790225363942368
+  ],
+  "initial_objective": 0.39602993195997943,
+  "selected_objective": 0.39602993050723345,
+  "objective_delta": -1.4527459790691921e-09,
+  "empirical_delta": 0.0,
+  "weighted_rank_delta": -2.3924515025336435e-09,
+  "weighted_kappa": 9.397055592399121e-10,
+  "retained_development_Top1_percent": 65.41666666666667,
+  "retained_development_Top3_percent": 86.25,
+  "development_evaluated": false,
+  "new_localization_improvement": false,
+  "score_effects": [
+    {
+      "group": "FixedReliability",
+      "score_changed_samples": 33,
+      "max_score_change": 0.01777381985125559,
+      "full_ranking_changed": 0,
+      "first_changed": 0,
+      "top3_set_changed": 0
+    },
+    {
+      "group": "SelectedReliability",
+      "score_changed_samples": 18,
+      "max_score_change": 2.4805514329151457e-05,
+      "full_ranking_changed": 0,
+      "first_changed": 0,
+      "top3_set_changed": 0
+    }
+  ]
+}

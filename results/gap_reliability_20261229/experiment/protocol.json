@@ -1,0 +1,280 @@
+{
+  "utc": "2026-12-29T06:02:56.978482+00:00",
+  "source": {
+    "seed": 20261105,
+    "generation": 17,
+    "evaluation": 195,
+    "BalAcc": 0.6125,
+    "Top1": 0.6125,
+    "Top3": 0.8458333333333333,
+    "empirical": 0.38749999999999996,
+    "rank_loss": 0.08481417312926878,
+    "R_alpha": 0.0,
+    "R_gamma": 0.0,
+    "weighted_rank": 0.008481417312926879,
+    "weighted_alpha": 0.0,
+    "weighted_gamma": 0.0,
+    "objective": 0.39602993195997943,
+    "displacement": 0.0,
+    "no_output": 0,
+    "original_objective": 0.39598141731292685,
+    "R_pool": 0.016100878532172392,
+    "R_gap": 0.03241376852039211,
+    "weighted_pool": 1.6100878532172393e-05,
+    "weighted_gap": 3.241376852039211e-05,
+    "Top1_hits": 294,
+    "Top3_hits": 406,
+    "feasible": true,
+    "normalized_deficit": 0.0,
+    "raw_coordinates": [
+      -0.03543795780345159,
+      -0.1340558595914616,
+      0.21977860586626072,
+      0.2150626039791313,
+      0.16296771071818753,
+      0.1563038937268193
+    ],
+    "projected_coordinates": [
+      0.0,
+      0.0,
+      0.21977860586626072,
+      0.2150626039791313,
+      0.16296771071818753,
+      0.1563038937268193
+    ],
+    "rho": [
+      0.0,
+      0.0,
+      0.21977860586626072
+    ],
+    "eta": [
+      0.2150626039791313,
+      0.16296771071818753,
+      0.1563038937268193
+    ],
+    "projected": true,
+    "coordinate_displacement": 0.3815022164518753,
+    "projection_rate": 0.9822916666666667
+  },
+  "config": {
+    "x0": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.5,
+      1.5,
+      1.5
+    ],
+    "seeds": [
+      20261103,
+      20261104,
+      20261105
+    ],
+    "sigma0": 0.3,
+    "CMA_diagonal": true,
+    "coefficients": {
+      "Full": {
+        "rank_mu": 0.1,
+        "alpha_lambda": 0.05,
+        "gamma_lambda": 0.001,
+        "margin": 0.1
+      },
+      "w/o-Rank": {
+        "rank_mu": 0.0,
+        "alpha_lambda": 0.05,
+        "gamma_lambda": 0.001,
+        "margin": 0.1
+      },
+      "w/o-Reg": {
+        "rank_mu": 0.1,
+        "alpha_lambda": 0.0,
+        "gamma_lambda": 0.0,
+        "margin": 0.1
+      },
+      "w/o-Proj": {
+        "rank_mu": 0.1,
+        "alpha_lambda": 0.05,
+        "gamma_lambda": 0.001,
+        "margin": 0.1
+      }
+    },
+    "generations": 80,
+    "population": 12,
+    "pool_penalty": 0.001,
+    "pool_stds": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "joint_stds": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "baseline_hits": [
+      278,
+      395
+    ],
+    "source_run": "sa16_pool_sensitivity_fulltrain_20261213_200009"
+  },
+  "formula": "log_mu = original_log_mu - eta_s * (G - kappa_s * sum_g((1-c_g)*G_g))",
+  "persistence": "Delete one reference at a time, freeze interval/scale, detect with original rules, count midpoint survival",
+  "dimensions": 3,
+  "initial": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "fixed_control": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "bounds": [
+    0.0,
+    1.0
+  ],
+  "objective": "Original J + frozen rho/eta regularizers + .001*mean(kappa^2)",
+  "initial_hits": [
+    294,
+    406
+  ],
+  "selection": "feasibility; normalized deficit; J; evaluation index",
+  "cross_seed": "training J; ascending seed",
+  "generations": 80,
+  "population": 12,
+  "candidates_per_seed": 960,
+  "seeds": [
+    20261103,
+    20261104,
+    20261105
+  ],
+  "sigma": 0.3,
+  "CMA_stds": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "marginal_std": [
+    0.1,
+    0.1,
+    0.1
+  ],
+  "CMA_diagonal": true,
+  "projection": "evaluate clipped kappa; tell raw samples and ordinal ranks",
+  "development_gate": "feasible, strictly lower J, and at least one increased training hit count",
+  "development_evaluation": "One frozen batch: fixed kappa=1 and all three training-selected configurations; no reselection",
+  "interpretation": "Reference deletion stability is not calibrated correctness probability or expert belief",
+  "upstream": "Reuse verified legal three-fold OOF; not a new nested evaluation; no RF/reference/temperature refitting",
+  "input_hashes": {
+    "configs\\optimization.json": "28928724b556b981c46ff8e34362235d1af44ff049c7b74fafcb25b3708f01d3",
+    "docs\\support_reliability_next_step.md": "e0061952e90adf6f4a0624c844bff57251faf21514622f0f891c50852483cd5a",
+    "results\\support_gap_study_20261229\\experiment\\selection_freeze.json": "249fe0437507a862389f0236ca18eaab5ed8f1b0a9c24068f85f26298d04b667",
+    "results\\support_gap_study_20261229\\preflight_roundtrip\\penalties.npz": "592a1721e0b9ac10aa6c5a255d7a0b3d36698adea4acee248f4e52730c2f5a89",
+    "data\\training\\features.csv": "a5f94e8dec573eec66487a811292de3a4944a0cdc732986d01b759481a4ed7a2",
+    "data\\training\\manifest.csv": "ffc741e781bf771780701bd011edca5d9d5baac41dae983015b678a63f6921ef",
+    "data\\training_oof\\cache.npz": "bb7c50ec389a0bbb00349008c9a24161f4d0e43a2d700aa18e0320f4c13f81bd",
+    "data\\training_oof\\isolation.json": "93e7b427178df3653a88c4a2f034ce595c094d4144e8e8baa61aec9cf1254d54",
+    "data\\training_oof\\outer_assignments.csv": "98b4ba1bc8102a2a064fcf7a9898bf64a10d95db9978934b3654fc19f3a31aeb",
+    "data\\training_oof\\rows.jsonl": "46639f7f1389cc918e71d39b2d4f5ce400c9e8870c900e2215d9704921d117a4",
+    "data\\training_oof\\temperatures.json": "2bcef82e6d07f56cf3c5ea04859f855faee1656674bf3a1c035a66ac31ba6231",
+    "models\\training_folds\\fold0\\rf.pkl": "a2de38ad8dd7be2cb1500b889906c79b0f786318824ebdbaa653b9270c9e49dd",
+    "models\\training_folds\\fold0\\selected.json": "ca1628b6c0f8217e24e4b0e7ea2030219cd0a40a407c701cea35d6103efbd38b",
+    "models\\training_folds\\fold0\\upstream.json": "71df7b22faf3600e5f89f282ca50b4087bc71596a7f1e45106a55bb82cb0f878",
+    "models\\training_folds\\fold1\\rf.pkl": "dac095f8949ca504be33ce0e3324d41d2cf7bc0ff11855ed04078b991f1d89fc",
+    "models\\training_folds\\fold1\\selected.json": "ca1628b6c0f8217e24e4b0e7ea2030219cd0a40a407c701cea35d6103efbd38b",
+    "models\\training_folds\\fold1\\upstream.json": "283d3990feab11793c35b70a5c7c142a7b46fd5659e994d1a8a09abdacae8f13",
+    "models\\training_folds\\fold2\\rf.pkl": "b8a024a63d922f3762f71c12ceb8480a703fbb1bebdcb69f0ef30896970a3824",
+    "models\\training_folds\\fold2\\selected.json": "ca1628b6c0f8217e24e4b0e7ea2030219cd0a40a407c701cea35d6103efbd38b",
+    "models\\training_folds\\fold2\\upstream.json": "a36af840603f39af93e171776112830a8b764c68861855fe98feb1adac60fe38",
+    "results\\support_gap_study_20261229\\preflight_roundtrip\\fold0_gaps.json": "3d1d6e8e11a4d0f8c5566a53e33e37c8a7ee651e88669ff72f11681505dd9651",
+    "results\\support_gap_study_20261229\\preflight_roundtrip\\fold1_gaps.json": "cb64c4d00d646230927ce5a09de74634ba69a0b5e8dcc6d5949f5e1f2b7fe01c",
+    "results\\support_gap_study_20261229\\preflight_roundtrip\\fold2_gaps.json": "e2d2063f7eb0e928268d1f00583857b5320a24ff0a9e0659b78a8187619d12ba"
+  },
+  "prepared_hashes": {
+    "arrays.npz": "5cf9a87bf257f129e67840038d8d98a2cc221816ea636f5eb5c7964a00c45e93",
+    "fold0_reliability.json": "91441ff38a25d1f797aedc4d4f65a71aae1c7b4b3056401e937e221cda739f66",
+    "fold1_reliability.json": "47e3c0bdcb712c7262a53fdc306acd36fd843a9bfd9be5b310c7dcbe66fa3264",
+    "fold2_reliability.json": "d5b11343f8c880430df79dd51d4dbfd3f6c289ee6a0887d8339222e997699644",
+    "gap_persistence.csv": "36c85450ed88d11eebd1d954017883b6278d9a734b9f4945f4fa89b25c723965",
+    "isolation.json": "4625349f4cccfc1e5fc25fccb9e0c77772b25447db210a959975e5e97ee69d4a"
+  },
+  "code_hashes": {
+    "src\\spectrum_brb\\cli.py": "54daaddb11012c90cd839f84424b97eeb788eb2b6abcf278002d6129aca2bda2",
+    "src\\spectrum_brb\\io.py": "f0f71d1e4c81314b3f4db5651f4078155ce9af49ef2398fa583c5de6269f4162",
+    "src\\spectrum_brb\\__init__.py": "fa6970215ce192ff3a0023307616e995a09b33a10310d57bceca6f38ad1a5938",
+    "src\\spectrum_brb\\__main__.py": "7330c822da9a9ed356fd4040a6320146d6b8e348fbebac84064815e417671479",
+    "src\\spectrum_brb\\comparisons\\a_ibrb.py": "925da8e7d3dd1dde0566264a69dede9c08b45358de8eabe96d28c2cabbd8a52f",
+    "src\\spectrum_brb\\comparisons\\base.py": "8b87639a5c125f25917f68414b47dc55b54400d2b11ff88c84523c2c93f6d138",
+    "src\\spectrum_brb\\comparisons\\brb_mu.py": "25cadf373630096e1eb55023b59af5d1ddbb48794461166b41a62f57e924c3f2",
+    "src\\spectrum_brb\\comparisons\\brb_p.py": "ea87cdee66448154d89ea1c61bf86d6094f6fd50d7471c3eb73d98cec2c159fc",
+    "src\\spectrum_brb\\comparisons\\dbrb.py": "8af025df79986f46ef61b1767d9a9628b4f32607b9242dfe74b55c06e024cb08",
+    "src\\spectrum_brb\\comparisons\\hcf.py": "f7f71fb47b7ff280b57a652e8e68edf61a23b4ffb80a67604ae948dd1469129f",
+    "src\\spectrum_brb\\comparisons\\runner.py": "8159fb7e34aea62306f162ea41df11260440c11095728ecff9bb648753829ee4",
+    "src\\spectrum_brb\\comparisons\\training_cache.py": "46ecb96c2ab1d0955d022ffcedceb35172f354c6d1c08819f6bffff272233a4e",
+    "src\\spectrum_brb\\comparisons\\__init__.py": "fa6970215ce192ff3a0023307616e995a09b33a10310d57bceca6f38ad1a5938",
+    "src\\spectrum_brb\\evaluation\\canonicalize.py": "af49464e78156df51fa56d0536c05e0955e7d7c391d5f79f80b38c028e021c25",
+    "src\\spectrum_brb\\evaluation\\chapters.py": "a19b7668b418adb17316e1e1c3f26d09b449e3bd242eab37bd8f295881b1f3ea",
+    "src\\spectrum_brb\\evaluation\\confidence_metrics.py": "b135f0f02740f60688617bec458e8c32ec156d0bb7e0b0b269e01d30270a553c",
+    "src\\spectrum_brb\\evaluation\\module_localization_metrics.py": "6614bb1cd00f79b29611f2aa58dd7095dd410a9c069b59fd1f9ccb2f6194afc0",
+    "src\\spectrum_brb\\evaluation\\ranking.py": "06628e8138776f278943df9858e32a5672e3ba6ab0baa5ddb4c2993111654ea8",
+    "src\\spectrum_brb\\evaluation\\verify.py": "9bac9e1d8008e68606c6d61ecd8f25f89abd44dc885f990666f754c820f8d5f4",
+    "src\\spectrum_brb\\evaluation\\__init__.py": "fa6970215ce192ff3a0023307616e995a09b33a10310d57bceca6f38ad1a5938",
+    "src\\spectrum_brb\\features\\extraction.py": "d892817e075994daabc565f024f285816fdb80adf2fd252f8c6892998a0a2923",
+    "src\\spectrum_brb\\features\\__init__.py": "fa6970215ce192ff3a0023307616e995a09b33a10310d57bceca6f38ad1a5938",
+    "src\\spectrum_brb\\inference\\expert_scoring.py": "b78941a752ef8af82d3785ab4081ce309c9993cc69d76973c37e3ab930cf28df",
+    "src\\spectrum_brb\\inference\\gap_reliability.py": "e8891648351e71b9e2657e099cd5453fe0eefa75930da005f759fff930e5cfb2",
+    "src\\spectrum_brb\\inference\\pooling.py": "8504126b125302e3141ed899f494b863c52ee8a8f98cb60acab7af63ab5d0d2b",
+    "src\\spectrum_brb\\inference\\reference.py": "c308d9848a82ce2d63d44bb2ec8e9a03eb12baccc43713e7fb0e479256d1dd2e",
+    "src\\spectrum_brb\\inference\\routing.py": "87aaf9ab8ae56a65472930003c1c99030b5f1eabe389c0ac1ccf43ff91d902f2",
+    "src\\spectrum_brb\\inference\\runtime.py": "369697139c1ab5449ba61218f63938bc6741e3cde7d4bb2d951228323ef89881",
+    "src\\spectrum_brb\\inference\\support_gaps.py": "55a18cc1d462c09d7647a1b276d356559a8af1389f0b9ba6c8558f12b7f269bb",
+    "src\\spectrum_brb\\inference\\system.py": "45232fb50b636bec9cb71b30227e01b2c85eadeca3f1d7f9736dbea9ad82e094",
+    "src\\spectrum_brb\\inference\\taxonomy.py": "6cfdd8ca82ab3e8525b7e7a6f663bdb4fc0b0e9400253655bacd0c03a1e95ae5",
+    "src\\spectrum_brb\\inference\\__init__.py": "fa6970215ce192ff3a0023307616e995a09b33a10310d57bceca6f38ad1a5938",
+    "src\\spectrum_brb\\inference\\knowledge\\aggregator.py": "796ca87d2e556e158ac4ac7031831362d2337beb8eef60dfa1eda45a6080b815",
+    "src\\spectrum_brb\\inference\\knowledge\\gating_prior.py": "b814f0e8179a5a54451152ac7f497f280eb873951072b4c883f00c6cd504cc31",
+    "src\\spectrum_brb\\inference\\knowledge\\layered_engine.py": "559428d1220603b3e8735acaa3a73ebb8af13f4ab57284e415af154a1bf7d507",
+    "src\\spectrum_brb\\inference\\knowledge\\normal_anchor.py": "48bf6a417325f4d92cc4d8ddbac96dd25d3b12cb1dc2b102f975ff1508b6eb0a",
+    "src\\spectrum_brb\\inference\\knowledge\\__init__.py": "fa6970215ce192ff3a0023307616e995a09b33a10310d57bceca6f38ad1a5938",
+    "src\\spectrum_brb\\optimization\\cached.py": "2eeb201011912005758ff4a3557971d8329f917ab2d431eca35aef3246e9a1cc",
+    "src\\spectrum_brb\\optimization\\gap_reliability.py": "698f9d8f80a09c6a35578c5e5a0f8343a7fca7690242ac573ce51280209a3501",
+    "src\\spectrum_brb\\optimization\\gap_sensitivity.py": "b082e0d0126c85311bd885b2ed6bb6aa2c79685b4261acb06503fd8aa692249d",
+    "src\\spectrum_brb\\optimization\\parameters.py": "bb08eb1bac33a6199ac3e3c313a261e3dd63cefe8968287d1dece85a4ea66a3a",
+    "src\\spectrum_brb\\optimization\\pcmaes.py": "e77016c30b3378491769083273fb792c4458b4a6c8e5e16cac7544ca053e9712",
+    "src\\spectrum_brb\\optimization\\pool_parameters.py": "afc694756b7d1b213db8a99237084b2608bb63e58f70d6b3fd750484879c3020",
+    "src\\spectrum_brb\\optimization\\__init__.py": "fa6970215ce192ff3a0023307616e995a09b33a10310d57bceca6f38ad1a5938",
+    "src\\spectrum_brb\\simulation\\generation.py": "c637b9c8af23c6aa1339f07f92bbb039a7bd420863d8b89812c86af62df3f3f7",
+    "src\\spectrum_brb\\simulation\\kernels.py": "93e3dbbf884a05eb5a0274d958f2b7da2e0ca618185884bf159a9d8798bd19aa",
+    "src\\spectrum_brb\\simulation\\runner.py": "4759fa6cb39eb8e5a85e54c0d93e7c14ab6fb97692ed8e7e11741dc41aa2c4e5",
+    "src\\spectrum_brb\\simulation\\__init__.py": "fa6970215ce192ff3a0023307616e995a09b33a10310d57bceca6f38ad1a5938",
+    "src\\spectrum_brb\\simulation\\baseline\\baseline.py": "1029694652a6cdfab3902720bba025105f17e98c168c768348233202753d93b4",
+    "src\\spectrum_brb\\simulation\\baseline\\config.py": "d43fe71e1c580d738b13ac587631c602979c41c5a9d3ede1593ed253427a0b5c",
+    "src\\spectrum_brb\\simulation\\baseline\\rrs_envelope.py": "23e504e02aa14d424fd25274c61ba7d20fda880b23659d926e4ed5d6c3ba404e",
+    "src\\spectrum_brb\\simulation\\baseline\\__init__.py": "fa6970215ce192ff3a0023307616e995a09b33a10310d57bceca6f38ad1a5938",
+    "src\\spectrum_brb\\visualization\\chapters.py": "4edf77c4d3f0f06476692aaf1969a990a2a8bfbfc770aa65370ac5d1ed885a64",
+    "src\\spectrum_brb\\visualization\\paper_revision.py": "2221de44e7085e4ecdf134a65fb26e721c0c77b6f8e60485ce8617c64314b0a1",
+    "src\\spectrum_brb\\visualization\\training.py": "e0a2ebd516089af9a7d9db8d1e2ad5a678f306c206f35e61344375878a41f873",
+    "src\\spectrum_brb\\visualization\\__init__.py": "8c97ed07a244e277db0f2df8f3d1ed2e7d7e26e887d18285281bf505f3eac996",
+    "scripts\\run_gap_reliability.py": "3afd357c6331077c704978f582f80934c3491869b6947516ab659f3e45000a20"
+  },
+  "cma_version": "4.0.0",
+  "development_read": false,
+  "test_read": false
+}

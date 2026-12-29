@@ -1,0 +1,44 @@
+{
+  "seed": 20261103,
+  "generation": 8,
+  "evaluation": 92,
+  "BalAcc": 0.6125,
+  "Top1": 0.6125,
+  "Top3": 0.8458333333333333,
+  "empirical": 0.38749999999999996,
+  "rank_loss": 0.08481414920475376,
+  "R_alpha": 0.0,
+  "R_gamma": 0.0,
+  "weighted_rank": 0.008481414920475376,
+  "weighted_alpha": 0.0,
+  "weighted_gamma": 0.0,
+  "objective": 0.39602993050723345,
+  "displacement": 0.0,
+  "no_output": 0,
+  "original_objective": 0.39598141492047534,
+  "fixed_regularizer": 4.85146470525645e-05,
+  "R_kappa": 9.39705559239912e-07,
+  "weighted_kappa": 9.397055592399121e-10,
+  "Top1_hits": 294,
+  "Top3_hits": 406,
+  "feasible": true,
+  "normalized_deficit": 0.0,
+  "kappa": [
+    0.0,
+    0.0,
+    0.0016790225363942368
+  ],
+  "raw_coordinates": [
+    -0.5591811437995439,
+    -0.13948228910230093,
+    0.0016790225363942368
+  ],
+  "projected_coordinates": [
+    0.0,
+    0.0,
+    0.0016790225363942368
+  ],
+  "projected": true,
+  "coordinate_displacement": 0.0016790225363942368,
+  "projection_rate": 0.9927083333333333
+}

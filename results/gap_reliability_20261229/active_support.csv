@@ -1,0 +1,4 @@
+subnet,affected_query_samples,affected_module_feature_entries
+amp_error,24,31
+freq_error,0,0
+ref_error,21,31

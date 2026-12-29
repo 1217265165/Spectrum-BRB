@@ -1,0 +1,871 @@
+{
+  "profiles": {
+    "SA16_01": {
+      "offset_db": {
+        "scale": 0.022267560629451982,
+        "gaps": [
+          [
+            -0.1774737051284454,
+            -0.10544065270134162
+          ]
+        ],
+        "training_n": 40,
+        "persistence": [
+          1.0
+        ]
+      },
+      "shape_rmse": {
+        "scale": 0.005666276695960355,
+        "gaps": [],
+        "training_n": 40,
+        "persistence": []
+      },
+      "offset_slope": {
+        "scale": 0.0014572841708257696,
+        "gaps": [],
+        "training_n": 40,
+        "persistence": []
+      },
+      "tail_asym": {
+        "scale": 0.00842114250740703,
+        "gaps": [],
+        "training_n": 40,
+        "persistence": []
+      }
+    },
+    "SA16_02": {
+      "offset_db": {
+        "scale": 0.018277481104066844,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "shape_rmse": {
+        "scale": 0.0024087901629307896,
+        "gaps": [
+          [
+            0.02899042504569337,
+            0.05275202472244177
+          ],
+          [
+            0.05883877967795013,
+            0.10292008937251099
+          ]
+        ],
+        "training_n": 20,
+        "persistence": [
+          0.75,
+          1.0
+        ]
+      },
+      "ripple_hp": {
+        "scale": 0.0005108915204518814,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "offset_slope": {
+        "scale": 0.0009010534827545596,
+        "gaps": [
+          [
+            -0.03572486385964442,
+            -0.02059514123831707
+          ],
+          [
+            -0.018436110591661118,
+            -0.01017966908597991
+          ]
+        ],
+        "training_n": 20,
+        "persistence": [
+          1.0,
+          0.75
+        ]
+      },
+      "X35": {
+        "scale": 5.994604496983196e-06,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "tail_asym": {
+        "scale": 0.004717154815844738,
+        "gaps": [
+          [
+            -0.20395361802562081,
+            -0.11708001909964913
+          ],
+          [
+            -0.10293701522917811,
+            -0.058207594079313196
+          ]
+        ],
+        "training_n": 20,
+        "persistence": [
+          1.0,
+          0.75
+        ]
+      },
+      "X36": {
+        "scale": 0.014676470208189851,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      }
+    },
+    "SA16_03": {
+      "offset_db": {
+        "scale": 0.018277481104066844,
+        "gaps": [
+          [
+            -0.16714575661641184,
+            -0.10125865427279823
+          ]
+        ],
+        "training_n": 20,
+        "persistence": [
+          1.0
+        ]
+      },
+      "shape_rmse": {
+        "scale": 0.0024087901629307896,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "ripple_hp": {
+        "scale": 0.0005108915204518814,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "offset_slope": {
+        "scale": 0.0009010534827545596,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "X35": {
+        "scale": 5.994604496983196e-06,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "tail_asym": {
+        "scale": 0.004717154815844738,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "X36": {
+        "scale": 0.014676470208189851,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      }
+    },
+    "SA16_04": {
+      "shape_rmse": {
+        "scale": 0.001319468301079522,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "freq_shift_score": {
+        "scale": 0.004775788293481623,
+        "gaps": [
+          [
+            0.025224031022826665,
+            0.04999635801127736
+          ]
+        ],
+        "training_n": 20,
+        "persistence": [
+          1.0
+        ]
+      },
+      "ripple_hp": {
+        "scale": 0.0018741881176739925,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "X35": {
+        "scale": 8.817475073186196e-06,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "X36": {
+        "scale": 0.014676470208189851,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "band_offset_db_1": {
+        "scale": 0.0048088086696703065,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "band_offset_db_2": {
+        "scale": 0.0008944258100861193,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "band_offset_db_3": {
+        "scale": 0.0011168297640260507,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "band_offset_db_4": {
+        "scale": 0.0008125549624898199,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      }
+    },
+    "SA16_05": {
+      "shape_rmse": {
+        "scale": 0.001319468301079522,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "freq_shift_score": {
+        "scale": 0.004775788293481623,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "ripple_hp": {
+        "scale": 0.0018741881176739925,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "X35": {
+        "scale": 8.817475073186196e-06,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "X36": {
+        "scale": 0.014676470208189851,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "band_offset_db_1": {
+        "scale": 0.0048088086696703065,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "band_offset_db_2": {
+        "scale": 0.0008944258100861193,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "band_offset_db_3": {
+        "scale": 0.0011168297640260507,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "band_offset_db_4": {
+        "scale": 0.0008125549624898199,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      }
+    },
+    "SA16_06": {
+      "shape_rmse": {
+        "scale": 0.001319468301079522,
+        "gaps": [
+          [
+            0.009346232301097962,
+            0.01594377381873176
+          ]
+        ],
+        "training_n": 20,
+        "persistence": [
+          1.0
+        ]
+      },
+      "freq_shift_score": {
+        "scale": 0.004775788293481623,
+        "gaps": [
+          [
+            0.012322757596165412,
+            0.03855115538023069
+          ]
+        ],
+        "training_n": 20,
+        "persistence": [
+          1.0
+        ]
+      },
+      "ripple_hp": {
+        "scale": 0.0018741881176739925,
+        "gaps": [
+          [
+            0.013167850483312076,
+            0.022441502669064296
+          ]
+        ],
+        "training_n": 20,
+        "persistence": [
+          1.0
+        ]
+      },
+      "X35": {
+        "scale": 8.817475073186196e-06,
+        "gaps": [
+          [
+            0.00015840566295121421,
+            0.00018963120943892709
+          ],
+          [
+            0.0001995109185539492,
+            0.0002575993881443603
+          ]
+        ],
+        "training_n": 20,
+        "persistence": [
+          1.0,
+          1.0
+        ]
+      },
+      "X36": {
+        "scale": 0.014676470208189851,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "band_offset_db_1": {
+        "scale": 0.0048088086696703065,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "band_offset_db_2": {
+        "scale": 0.0008944258100861193,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "band_offset_db_3": {
+        "scale": 0.0011168297640260507,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "band_offset_db_4": {
+        "scale": 0.0008125549624898199,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      }
+    },
+    "SA16_07": {
+      "offset_db": {
+        "scale": 0.018277481104066844,
+        "gaps": [
+          [
+            -0.18784126046305083,
+            -0.10572617303522058
+          ]
+        ],
+        "training_n": 20,
+        "persistence": [
+          1.0
+        ]
+      },
+      "shape_rmse": {
+        "scale": 0.0024087901629307896,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "ripple_hp": {
+        "scale": 0.0005108915204518814,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "offset_slope": {
+        "scale": 0.0009010534827545596,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "X35": {
+        "scale": 5.994604496983196e-06,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "tail_asym": {
+        "scale": 0.004717154815844738,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "X36": {
+        "scale": 0.014676470208189851,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      }
+    },
+    "SA16_08": {
+      "offset_db": {
+        "scale": 0.022267560629451982,
+        "gaps": [
+          [
+            -0.1774737051284454,
+            -0.10544065270134162
+          ]
+        ],
+        "training_n": 40,
+        "persistence": [
+          1.0
+        ]
+      },
+      "shape_rmse": {
+        "scale": 0.005666276695960355,
+        "gaps": [],
+        "training_n": 40,
+        "persistence": []
+      },
+      "offset_slope": {
+        "scale": 0.0014572841708257696,
+        "gaps": [],
+        "training_n": 40,
+        "persistence": []
+      },
+      "tail_asym": {
+        "scale": 0.00842114250740703,
+        "gaps": [],
+        "training_n": 40,
+        "persistence": []
+      }
+    },
+    "SA16_09": {
+      "offset_db": {
+        "scale": 0.022267560629451982,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "shape_rmse": {
+        "scale": 0.005666276695960355,
+        "gaps": [
+          [
+            0.031183922630619847,
+            0.053035227128375016
+          ]
+        ],
+        "training_n": 20,
+        "persistence": [
+          1.0
+        ]
+      },
+      "offset_slope": {
+        "scale": 0.0014572841708257696,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "tail_asym": {
+        "scale": 0.00842114250740703,
+        "gaps": [
+          [
+            0.04131245344825104,
+            0.07225444744440156
+          ],
+          [
+            0.0843002982125517,
+            0.14469826151132334
+          ]
+        ],
+        "training_n": 20,
+        "persistence": [
+          0.75,
+          1.0
+        ]
+      }
+    },
+    "SA16_10": {
+      "offset_db": {
+        "scale": 0.022267560629451982,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "shape_rmse": {
+        "scale": 0.005666276695960355,
+        "gaps": [
+          [
+            0.03334303585688009,
+            0.056015160342301785
+          ]
+        ],
+        "training_n": 20,
+        "persistence": [
+          1.0
+        ]
+      },
+      "offset_slope": {
+        "scale": 0.0014572841708257696,
+        "gaps": [
+          [
+            0.0064481630484736945,
+            0.011886015759504398
+          ],
+          [
+            0.013240951441017515,
+            0.022095231978651823
+          ]
+        ],
+        "training_n": 20,
+        "persistence": [
+          0.75,
+          1.0
+        ]
+      },
+      "tail_asym": {
+        "scale": 0.00842114250740703,
+        "gaps": [
+          [
+            0.04288449730794077,
+            0.07234841344826462
+          ]
+        ],
+        "training_n": 20,
+        "persistence": [
+          1.0
+        ]
+      }
+    },
+    "SA16_11": {
+      "offset_db": {
+        "scale": 0.018277481104066844,
+        "gaps": [
+          [
+            -0.17548415979457843,
+            -0.1020565139659837
+          ]
+        ],
+        "training_n": 20,
+        "persistence": [
+          1.0
+        ]
+      },
+      "shape_rmse": {
+        "scale": 0.0024087901629307896,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "ripple_hp": {
+        "scale": 0.0005108915204518814,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "offset_slope": {
+        "scale": 0.0009010534827545596,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "X35": {
+        "scale": 5.994604496983196e-06,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "tail_asym": {
+        "scale": 0.004717154815844738,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "X36": {
+        "scale": 0.014676470208189851,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      }
+    },
+    "SA16_12": {
+      "offset_db": {
+        "scale": 0.018277481104066844,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "shape_rmse": {
+        "scale": 0.0024087901629307896,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "ripple_hp": {
+        "scale": 0.0005108915204518814,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "offset_slope": {
+        "scale": 0.0009010534827545596,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "X35": {
+        "scale": 5.994604496983196e-06,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "tail_asym": {
+        "scale": 0.004717154815844738,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "X36": {
+        "scale": 0.014676470208189851,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      }
+    },
+    "SA16_13": {
+      "offset_db": {
+        "scale": 0.018277481104066844,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "shape_rmse": {
+        "scale": 0.0024087901629307896,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "ripple_hp": {
+        "scale": 0.0005108915204518814,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "offset_slope": {
+        "scale": 0.0009010534827545596,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "X35": {
+        "scale": 5.994604496983196e-06,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "tail_asym": {
+        "scale": 0.004717154815844738,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "X36": {
+        "scale": 0.014676470208189851,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      }
+    },
+    "SA16_14": {
+      "offset_db": {
+        "scale": 0.018277481104066844,
+        "gaps": [
+          [
+            -0.1685620251457145,
+            -0.09445286668219133
+          ]
+        ],
+        "training_n": 20,
+        "persistence": [
+          1.0
+        ]
+      },
+      "shape_rmse": {
+        "scale": 0.0024087901629307896,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "ripple_hp": {
+        "scale": 0.0005108915204518814,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "offset_slope": {
+        "scale": 0.0009010534827545596,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "X35": {
+        "scale": 5.994604496983196e-06,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "tail_asym": {
+        "scale": 0.004717154815844738,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "X36": {
+        "scale": 0.014676470208189851,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      }
+    },
+    "SA16_15": {
+      "offset_db": {
+        "scale": 0.018277481104066844,
+        "gaps": [
+          [
+            -0.16157442390211507,
+            -0.09434998271268036
+          ]
+        ],
+        "training_n": 20,
+        "persistence": [
+          1.0
+        ]
+      },
+      "shape_rmse": {
+        "scale": 0.0024087901629307896,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "ripple_hp": {
+        "scale": 0.0005108915204518814,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "offset_slope": {
+        "scale": 0.0009010534827545596,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "X35": {
+        "scale": 5.994604496983196e-06,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "tail_asym": {
+        "scale": 0.004717154815844738,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "X36": {
+        "scale": 0.014676470208189851,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      }
+    },
+    "SA16_16": {
+      "offset_db": {
+        "scale": 0.018277481104066844,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "shape_rmse": {
+        "scale": 0.0024087901629307896,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "ripple_hp": {
+        "scale": 0.0005108915204518814,
+        "gaps": [
+          [
+            0.002577019831545353,
+            0.0042621196296265314
+          ],
+          [
+            0.004992057382819207,
+            0.008413116058840972
+          ]
+        ],
+        "training_n": 20,
+        "persistence": [
+          1.0,
+          1.0
+        ]
+      },
+      "offset_slope": {
+        "scale": 0.0009010534827545596,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "X35": {
+        "scale": 5.994604496983196e-06,
+        "gaps": [
+          [
+            0.00010443044599635741,
+            0.0001808939039552919
+          ],
+          [
+            0.00019902501930536403,
+            0.00024261947002665542
+          ]
+        ],
+        "training_n": 20,
+        "persistence": [
+          1.0,
+          1.0
+        ]
+      },
+      "tail_asym": {
+        "scale": 0.004717154815844738,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      },
+      "X36": {
+        "scale": 0.014676470208189851,
+        "gaps": [],
+        "training_n": 20,
+        "persistence": []
+      }
+    }
+  },
+  "threshold": 3.0,
+  "max_gaps": 2,
+  "min_cluster": 5,
+  "source": "Corresponding reference-training rows only; no severity labels",
+  "reliability_definition": "Leave-one-reference-out midpoint persistence; frozen endpoints and scale"
+}

@@ -1,0 +1,112 @@
+{
+  "status": "passed",
+  "recomputed_records": 2883,
+  "fold_records": 8649,
+  "new_searches": 0,
+  "selected_seed": 20261103,
+  "gate_passed": false,
+  "development_evaluated": false,
+  "test_read": false,
+  "independent_scalar_penalty_max_error": 0.0,
+  "fixed_full_entry": {
+    "n": 480,
+    "max_score_error": 5.551115123125783e-16,
+    "rankings_equal": true
+  },
+  "prediction_sets": [
+    {
+      "file": "training_Chapter3_0_predictions.jsonl",
+      "n": 480,
+      "Top1_hits": 278,
+      "Top3_hits": 395,
+      "Top1_percent": 57.91666666666667,
+      "Top3_percent": 82.29166666666666,
+      "MRR": 0.71921626984127
+    },
+    {
+      "file": "training_FixedReliability_0_predictions.jsonl",
+      "n": 480,
+      "Top1_hits": 294,
+      "Top3_hits": 406,
+      "Top1_percent": 61.25000000000001,
+      "Top3_percent": 84.58333333333333,
+      "MRR": 0.747234623015873
+    },
+    {
+      "file": "training_Reliability_20261103_predictions.jsonl",
+      "n": 480,
+      "Top1_hits": 294,
+      "Top3_hits": 406,
+      "Top1_percent": 61.25000000000001,
+      "Top3_percent": 84.58333333333333,
+      "MRR": 0.747234623015873
+    },
+    {
+      "file": "training_Reliability_20261104_predictions.jsonl",
+      "n": 480,
+      "Top1_hits": 294,
+      "Top3_hits": 406,
+      "Top1_percent": 61.25000000000001,
+      "Top3_percent": 84.58333333333333,
+      "MRR": 0.747234623015873
+    },
+    {
+      "file": "training_Reliability_20261105_predictions.jsonl",
+      "n": 480,
+      "Top1_hits": 294,
+      "Top3_hits": 406,
+      "Top1_percent": 61.25000000000001,
+      "Top3_percent": 84.58333333333333,
+      "MRR": 0.747234623015873
+    },
+    {
+      "file": "training_SupportInitial_0_predictions.jsonl",
+      "n": 480,
+      "Top1_hits": 294,
+      "Top3_hits": 406,
+      "Top1_percent": 61.25000000000001,
+      "Top3_percent": 84.58333333333333,
+      "MRR": 0.747234623015873
+    }
+  ],
+  "score_effects": [
+    {
+      "group": "FixedReliability",
+      "score_changed_samples": 33,
+      "max_score_change": 0.01777381985125559,
+      "full_ranking_changed": 0,
+      "first_changed": 0,
+      "top3_set_changed": 0
+    },
+    {
+      "group": "SelectedReliability",
+      "score_changed_samples": 18,
+      "max_score_change": 2.4805514329151457e-05,
+      "full_ranking_changed": 0,
+      "first_changed": 0,
+      "top3_set_changed": 0
+    }
+  ],
+  "active_support": [
+    {
+      "subnet": "amp_error",
+      "affected_query_samples": 24,
+      "affected_module_feature_entries": 31
+    },
+    {
+      "subnet": "freq_error",
+      "affected_query_samples": 0,
+      "affected_module_feature_entries": 0
+    },
+    {
+      "subnet": "ref_error",
+      "affected_query_samples": 21,
+      "affected_module_feature_entries": 31
+    }
+  ],
+  "gap_records": 94,
+  "stable_records": 78,
+  "unstable_records": 16,
+  "shared_evidence_01_08": true,
+  "all_original_input_and_code_hashes_match": true
+}
