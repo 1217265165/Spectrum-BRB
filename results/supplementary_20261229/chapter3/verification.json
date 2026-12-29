@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "system_samples_per_method": 300,
+  "module_samples_per_method": 240,
+  "chapter4_baseline_rankings_match": true,
+  "matched_routing_temperatures": true,
+  "reserved_test_opened": false
+}

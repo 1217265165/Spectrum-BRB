@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="423.352031pt" height="261.602813pt" viewBox="0 0 423.352031 261.602813" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-31T23:58:39.940042</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.7.5, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 261.602813 
+L 423.352031 261.602813 
+L 423.352031 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 36.712031 242.64 
+L 420.472031 242.64 
+L 420.472031 2.88 
+L 36.712031 2.88 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 54.155668 242.64 
+L 96.125319 242.64 
+L 96.125319 157.011429 
+L 54.155668 157.011429 
+z
+" clip-path="url(#p74ef2b3d37)" style="fill: #7594be"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 185.310828 242.64 
+L 227.28048 242.64 
+L 227.28048 157.011429 
+L 185.310828 157.011429 
+z
+" clip-path="url(#p74ef2b3d37)" style="fill: #7594be"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 316.465989 242.64 
+L 358.43564 242.64 
+L 358.43564 71.382857 
+L 316.465989 71.382857 
+z
+" clip-path="url(#p74ef2b3d37)" style="fill: #7594be"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 98.748422 242.64 
+L 140.718074 242.64 
+L 140.718074 135.604286 
+L 98.748422 135.604286 
+z
+" clip-path="url(#p74ef2b3d37)" style="fill: #ad957d"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 229.903583 242.64 
+L 271.873234 242.64 
+L 271.873234 242.64 
+L 229.903583 242.64 
+z
+" clip-path="url(#p74ef2b3d37)" style="fill: #ad957d"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 361.058743 242.64 
+L 403.028395 242.64 
+L 403.028395 199.825714 
+L 361.058743 199.825714 
+z
+" clip-path="url(#p74ef2b3d37)" style="fill: #ad957d"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m488bd8f009" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m488bd8f009" x="97.436871" y="242.64" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font: 10px 'Times New Roman', 'SimSun'; text-anchor: middle" x="97.436871" y="256.58375" transform="rotate(-0 97.436871 256.58375)">No lift</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m488bd8f009" x="228.592031" y="242.64" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font: 10px 'Times New Roman', 'SimSun'; text-anchor: middle" x="228.592031" y="256.58375" transform="rotate(-0 228.592031 256.58375)">Calibration</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m488bd8f009" x="359.747192" y="242.64" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font: 10px 'Times New Roman', 'SimSun'; text-anchor: middle" x="359.747192" y="256.58375" transform="rotate(-0 359.747192 256.58375)">Calibration + no lift</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_4">
+      <defs>
+       <path id="mc4b2478f93" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mc4b2478f93" x="36.712031" y="242.64" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font: 11px 'Times New Roman', 'SimSun'; text-anchor: end" x="29.712031" y="246.459063" transform="rotate(-0 29.712031 246.459063)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mc4b2478f93" x="36.712031" y="199.825714" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font: 11px 'Times New Roman', 'SimSun'; text-anchor: end" x="29.712031" y="203.644777" transform="rotate(-0 29.712031 203.644777)">2</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mc4b2478f93" x="36.712031" y="157.011429" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font: 11px 'Times New Roman', 'SimSun'; text-anchor: end" x="29.712031" y="160.830491" transform="rotate(-0 29.712031 160.830491)">4</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#mc4b2478f93" x="36.712031" y="114.197143" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font: 11px 'Times New Roman', 'SimSun'; text-anchor: end" x="29.712031" y="118.016205" transform="rotate(-0 29.712031 118.016205)">6</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mc4b2478f93" x="36.712031" y="71.382857" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font: 11px 'Times New Roman', 'SimSun'; text-anchor: end" x="29.712031" y="75.20192" transform="rotate(-0 29.712031 75.20192)">8</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#mc4b2478f93" x="36.712031" y="28.568571" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font: 11px 'Times New Roman', 'SimSun'; text-anchor: end" x="29.712031" y="32.387634" transform="rotate(-0 29.712031 32.387634)">10</text>
+     </g>
+    </g>
+    <g id="text_10">
+     <text style="font: 13px 'Times New Roman', 'SimSun'; text-anchor: middle" x="11.906875" y="122.76" transform="rotate(-90 11.906875 122.76)">Paired Top-3 changes (samples)</text>
+    </g>
+   </g>
+   <g id="patch_9">
+    <path d="M 36.712031 242.64 
+L 36.712031 2.88 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 36.712031 242.64 
+L 420.472031 242.64 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font: 11px 'Times New Roman', 'SimSun'; text-anchor: middle" x="75.140493" y="151.447388" transform="rotate(-0 75.140493 151.447388)">4</text>
+   </g>
+   <g id="text_12">
+    <text style="font: 11px 'Times New Roman', 'SimSun'; text-anchor: middle" x="119.733248" y="130.040246" transform="rotate(-0 119.733248 130.040246)">5</text>
+   </g>
+   <g id="text_13">
+    <text style="font: 11px 'Times New Roman', 'SimSun'; text-anchor: middle" x="206.295654" y="151.447388" transform="rotate(-0 206.295654 151.447388)">4</text>
+   </g>
+   <g id="text_14">
+    <text style="font: 11px 'Times New Roman', 'SimSun'; text-anchor: middle" x="250.888409" y="237.07596" transform="rotate(-0 250.888409 237.07596)">0</text>
+   </g>
+   <g id="text_15">
+    <text style="font: 11px 'Times New Roman', 'SimSun'; text-anchor: middle" x="337.450815" y="65.818817" transform="rotate(-0 337.450815 65.818817)">8</text>
+   </g>
+   <g id="text_16">
+    <text style="font: 11px 'Times New Roman', 'SimSun'; text-anchor: middle" x="382.043569" y="194.261674" transform="rotate(-0 382.043569 194.261674)">2</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_11">
+     <path d="M 330.598594 20.48 
+L 352.598594 20.48 
+L 352.598594 12.78 
+L 330.598594 12.78 
+z
+" style="fill: #7594be"/>
+    </g>
+    <g id="text_17">
+     <text style="font: 11px 'Times New Roman', 'SimSun'; text-anchor: start" x="361.398594" y="20.48" transform="rotate(-0 361.398594 20.48)">Recovered</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 330.598594 36.032969 
+L 352.598594 36.032969 
+L 352.598594 28.332969 
+L 330.598594 28.332969 
+z
+" style="fill: #ad957d"/>
+    </g>
+    <g id="text_18">
+     <text style="font: 11px 'Times New Roman', 'SimSun'; text-anchor: start" x="361.398594" y="36.032969" transform="rotate(-0 361.398594 36.032969)">New errors</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p74ef2b3d37">
+   <rect x="36.712031" y="2.88" width="383.76" height="239.76"/>
+  </clipPath>
+ </defs>
+</svg>

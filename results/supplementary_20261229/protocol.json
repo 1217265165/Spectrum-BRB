@@ -1,0 +1,12 @@
+{
+  "type": "Archived-record supplementary analysis",
+  "parameter_selection_changes": false,
+  "scores_or_rankings_changed": false,
+  "new_searches": 0,
+  "test_read": false,
+  "selected_pool_seed": 20261104,
+  "selected_joint_seed": 20261103,
+  "inference_tests": "No inferential p-values reported because independent sampling units are not established",
+  "primary_comparison": "Training-selected PoolOnly vs baseline; all predefined seeds retained",
+  "routing": "Identical per-route temperature; AllCalibrated, HardCalibrated, CalibratedNoLift"
+}

@@ -31,6 +31,16 @@ def main(argv=None):
     p=sub.add_parser('compare',help='Evaluate the five existing comparison adapters on supplied matrices')
     p.add_argument('--data',type=Path,required=True,help='NPZ: X_train,y_train,X_evaluation,y_evaluation')
     p.add_argument('--output',type=Path,required=True)
+    for chapter in ['chapter2','chapter3']:
+        p=sub.add_parser(chapter,help='Independently verify or redraw archived chapter evidence')
+        p.add_argument('--action',choices=['verify','plot'],required=True)
+        p.add_argument('--root',type=Path,default=Path('.'))
+        p.add_argument('--figure',default='all')
+        p.add_argument('--baseline',type=Path,help='Private healthy baseline, required only for chapter2 healthy plot')
+        p.add_argument('--output',type=Path,required=True)
+    p=sub.add_parser('supplement',help='Recompute paired outcomes, matched routing and seed summaries without searching')
+    p.add_argument('--root',type=Path,default=Path('.'))
+    p.add_argument('--output',type=Path,required=True)
     args=parser.parse_args(argv)
     if args.command=='infer':
         import pickle
@@ -57,10 +67,20 @@ def main(argv=None):
     elif args.command=='simulate':
         from spectrum_brb.simulation.runner import generate_training
         generate_training(args.baseline,args.protocol,args.output)
+    elif args.command in ['chapter2','chapter3']:
+        if args.output.exists():raise FileExistsError(args.output)
+        if args.action=='plot':
+            from spectrum_brb.visualization.chapters import render_chapter
+            render_chapter(args.root.resolve(),args.output.resolve(),args.command,args.figure,args.baseline)
+        else:
+            from spectrum_brb.evaluation.chapters import verify_chapter2,verify_chapter3
+            print(json.dumps((verify_chapter2 if args.command=='chapter2' else verify_chapter3)(args.root.resolve(),args.output.resolve()),ensure_ascii=False))
+    elif args.command=='supplement':
+        from spectrum_brb.evaluation.chapters import supplemental
+        print(json.dumps(supplemental(args.root.resolve(),args.output.resolve()),ensure_ascii=False))
     else:
         from spectrum_brb.comparisons.runner import compare
         compare(args.data,args.output)
 
 
 if __name__=='__main__':main()
-

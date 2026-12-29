@@ -1,0 +1,7 @@
+﻿comparison,metric,n,both_hit,recovered,new_error,both_fail,net,delta_pp
+AllCalibrated vs HardCalibrated,Top1,240,59,1,100,80,-99,-41.25
+AllCalibrated vs HardCalibrated,Top3,240,121,13,77,29,-64,-26.66666666666666
+HardCalibrated vs HardCalibrated,Top1,240,159,0,0,81,0,0.0
+HardCalibrated vs HardCalibrated,Top3,240,198,0,0,42,0,0.0
+CalibratedNoLift vs HardCalibrated,Top1,240,151,4,8,77,-4,-1.6666666666666607
+CalibratedNoLift vs HardCalibrated,Top3,240,187,13,11,29,2,0.8333333333333415

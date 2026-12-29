@@ -1,0 +1,7 @@
+﻿method,serialized_bytes,scope,module_calibration_stored,module_calibration_effective,total_tunable_parameters
+HBRB,1621049,all system and module fitted state; pickle protocol4; no source/shared preprocessing,19.0,18.0,not_comparably_defined
+HCF,20056,all system and module fitted state; pickle protocol4; no source/shared preprocessing,,,not_comparably_defined
+BRB-P,28836,all system and module fitted state; pickle protocol4; no source/shared preprocessing,,,not_comparably_defined
+BRB-MU,25904,all system and module fitted state; pickle protocol4; no source/shared preprocessing,,,not_comparably_defined
+DBRB,32444,all system and module fitted state; pickle protocol4; no source/shared preprocessing,,,not_comparably_defined
+A-IBRB,13730,all system and module fitted state; pickle protocol4; no source/shared preprocessing,,,not_comparably_defined

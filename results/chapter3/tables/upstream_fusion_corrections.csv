@@ -1,0 +1,13 @@
+﻿method,RF_errors_corrected,RF_correct_broken,net_corrections,knowledge_only_RF_wrong
+RF,0,0,0,0
+Knowledge_before,0,188,-188,0
+Knowledge_after,20,183,-163,20
+Equal_before,0,124,-124,0
+Equal_after,6,9,-3,20
+HBRB_before,0,1,-1,0
+HBRB,2,2,0,20
+HCF,14,73,-59,0
+BRB-P,13,144,-131,0
+BRB-MU,13,91,-78,0
+DBRB,14,65,-51,0
+A-IBRB,20,200,-180,0

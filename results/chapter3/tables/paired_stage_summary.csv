@@ -1,0 +1,17 @@
+method,transition,old_reason,new_reason,n
+CalibratedLift,both_hit,hit,hit,194
+CalibratedLift,both_miss,cross_path_mixing,cross_path_mixing,28
+CalibratedLift,both_miss,secondary_lift,secondary_lift,4
+CalibratedLift,both_miss,within_route_rank_failure,within_route_rank_failure,10
+CalibratedLift,recovered,cross_path_mixing,hit,4
+CalibratedNoLift,both_hit,hit,hit,192
+CalibratedNoLift,both_miss,cross_path_mixing,cross_path_mixing,28
+CalibratedNoLift,both_miss,within_route_rank_failure,within_route_rank_failure,10
+CalibratedNoLift,new_error,hit,cross_path_mixing,2
+CalibratedNoLift,recovered,cross_path_mixing,hit,4
+CalibratedNoLift,recovered,secondary_lift,hit,4
+NoLift,both_hit,hit,hit,189
+NoLift,both_miss,cross_path_mixing,cross_path_mixing,32
+NoLift,both_miss,within_route_rank_failure,within_route_rank_failure,10
+NoLift,new_error,hit,cross_path_mixing,5
+NoLift,recovered,secondary_lift,hit,4

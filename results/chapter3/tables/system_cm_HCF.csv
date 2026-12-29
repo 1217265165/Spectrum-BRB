@@ -1,0 +1,5 @@
+,normal,amp_error,freq_error,ref_error
+normal,60,0,0,0
+amp_error,14,94,12,15
+freq_error,20,0,25,0
+ref_error,0,32,0,28

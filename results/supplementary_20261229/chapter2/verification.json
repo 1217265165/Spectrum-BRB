@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "samples": 600,
+  "counts": {
+    "amp_error": 270,
+    "ref_error": 120,
+    "normal": 120,
+    "freq_error": 90
+  },
+  "metric_frequency_points": 820,
+  "representative_plot_frequency_points": 816,
+  "metrics_recomputed_from_saved_sample_statistics": true,
+  "raw_curves_recomputed": false,
+  "reserved_test_opened": false
+}

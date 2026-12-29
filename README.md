@@ -33,11 +33,15 @@ src/spectrum_brb/
   features/            # 频响特征提取
   comparisons/         # HCF、BRB-P、BRB-MU、DBRB、A-IBRB 对比实现
   evaluation/          # Top-K、MRR、分布指标、归档复算
-  visualization/       # 从真实候选日志重绘论文搜索图
+  visualization/       # 第二、三章独立绘图及第四章真实搜索图
 configs/               # 初值、选定参数、优化与仿真协议
 models/                # 训练得到的冻结 RF/知识/局部参考与折内模型
 data/training/         # 600 条训练样本的特征与来源清单
 data/training_oof/     # 480 条异常训练折外缓存、折号与隔离记录
+data/development/      # 已有开发划分特征与来源清单，不含预留测试
+results/chapter2/      # 训练质量统计、代表性频响与原稿图件
+results/chapter3/      # 逐样本预测、对照表及原稿图件
+results/supplementary_20261229/ # 全种子、配对、同温度门控和来源核对
 results/chapter4/      # 最新第四章 HTML/Markdown、图件与绘图数据
 results/archived_runs/ # 两组各三种子的全部候选、更新记录和既有预测
 archive/               # 历史入口源码及研究源码清单，不作为默认入口
@@ -48,6 +52,8 @@ tests/                 # 参数、门控、聚合、迁移与完整入口测试
 [第四章 Markdown](results/chapter4/chapter4_revised.md) · [带图 HTML](results/chapter4/chapter4_revised.html) · [附录](results/chapter4/appendix.md) · [架构与代码定位](docs/architecture.md) · [复现说明](docs/reproducibility.md) · [整理清单](docs/migration.md)
 
 下载或克隆后在浏览器直接打开第四章 HTML。GitHub 文件页展示 HTML 源码；本次没有启用网站托管。
+
+[第二章独立运行](docs/chapter2.md) · [第三章独立运行](docs/chapter3.md) · [单图重绘索引](docs/figures.md) · [补充证据](docs/supplementary_analysis.md)
 
 ## 常用入口
 
@@ -60,6 +66,13 @@ spectrum-brb infer --parameters configs/inference_pool.json --input examples/obs
 
 # 从全部六次既有候选日志重绘搜索图，输出 SVG/PDF/600 dpi PNG/CSV
 spectrum-brb plot --output outputs/figures
+
+# 第二、三章独立复核和绘图，不启动第四章寻优
+spectrum-brb chapter2 --action verify --output outputs/ch2_check
+spectrum-brb chapter2 --action plot --figure quality --output outputs/ch2_quality
+spectrum-brb chapter3 --action verify --output outputs/ch3_check
+spectrum-brb chapter3 --action plot --figure routing --output outputs/ch3_routing
+spectrum-brb supplement --output outputs/supplement
 
 # 显式启动训练折外 P-CMA-ES：三个种子，各 80 代、种群 12
 spectrum-brb optimize --mode pool --output outputs/pool_run

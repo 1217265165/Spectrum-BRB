@@ -1,0 +1,26 @@
+{
+  "intersections": {
+    "sample_ids": [],
+    "random_streams": [],
+    "residual_parent_pool": []
+  },
+  "shared_rrs_and_envelope": true,
+  "source_pool_basis": "Frozen generation protocol, not new raw-curve read",
+  "raw_curve_near_duplicates_newly_checked": false,
+  "independent_instrument_count_not_established": true,
+  "reserved_test_opened": false,
+  "raw_curve_duplicate_evidence": {
+    "quota_1200_600_300_300": true,
+    "replay_max_error": 0.0,
+    "no_constraint_change": true,
+    "finite": true,
+    "unique_ids": true,
+    "unique_rng_streams": true,
+    "parent_pool_disjoint": true,
+    "cross_split_final_duplicate_pairs": 0,
+    "cross_split_kernel_duplicate_pairs": 18000,
+    "cross_system_exact_kernel_pairs": 0,
+    "cross_system_exact_final_pairs": 0,
+    "kernel_duplicates_note": "Normal RRS templates necessarily repeat; frozen deterministic kernels can repeat. Leakage gate checks final observations, IDs, random streams and residual parents; all template repeats disclosed."
+  }
+}

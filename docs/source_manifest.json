@@ -1454,5 +1454,824 @@
     "original_sha256": "ca1628b6c0f8217e24e4b0e7ea2030219cd0a40a407c701cea35d6103efbd38b",
     "published_sha256": "ca1628b6c0f8217e24e4b0e7ea2030219cd0a40a407c701cea35d6103efbd38b",
     "change": "copied or extracted reference; documented portable integration"
+  },
+  {
+    "source": "Output/ch2_sa16_statistics_20261027_160916/figure_response_source_data.csv",
+    "destination": "results/chapter2/data/figure_response_source_data.csv",
+    "original_sha256": "b248b6ec0501ba53e60a2ac7b5cfb01ffb6f1047e4313239c55d6a43e2d80ffc",
+    "published_sha256": "b248b6ec0501ba53e60a2ac7b5cfb01ffb6f1047e4313239c55d6a43e2d80ffc",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/ch2_sa16_statistics_20261027_160916/figure_representative_indices.csv",
+    "destination": "results/chapter2/data/figure_representative_indices.csv",
+    "original_sha256": "c986d7dedc4e0af9d65089935ebe428148c1460e1fe20dfdac9e90b2eda5093b",
+    "published_sha256": "c986d7dedc4e0af9d65089935ebe428148c1460e1fe20dfdac9e90b2eda5093b",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/ch2_sa16_statistics_20261027_160916/training_quality_metrics.csv",
+    "destination": "results/chapter2/data/training_quality_metrics.csv",
+    "original_sha256": "d959f0c59dee799ed8db1da3924c7e84f0f7e47674cc56b09b9eea6485f321c3",
+    "published_sha256": "d959f0c59dee799ed8db1da3924c7e84f0f7e47674cc56b09b9eea6485f321c3",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/ch2_sa16_statistics_20261027_160916/boxplot_statistics.csv",
+    "destination": "results/chapter2/data/boxplot_statistics.csv",
+    "original_sha256": "3d6a9f672fee0cdaec04c284de3d7a3d64eaf0261ecae1733b61c5435fd4e373",
+    "published_sha256": "3d6a9f672fee0cdaec04c284de3d7a3d64eaf0261ecae1733b61c5435fd4e373",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/ch2_sa16_statistics_20261027_160916/table1_3_healthy_residual_statistics.csv",
+    "destination": "results/chapter2/data/table1_3_healthy_residual_statistics.csv",
+    "original_sha256": "a005e0cecdb0602334d457507c4745edf7d30a276e685e45bf6e32146214ce5d",
+    "published_sha256": "a005e0cecdb0602334d457507c4745edf7d30a276e685e45bf6e32146214ce5d",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/ch2_sa16_paper_final_20261027_165154/figure2_8_healthy_and_abnormal.svg",
+    "destination": "results/chapter2/figures/figure2_8_healthy_and_abnormal.svg",
+    "original_sha256": "25a08356c6d7b6341d6a62a6c6c22b527f242db6c632201de6e9c9f997864c26",
+    "published_sha256": "25a08356c6d7b6341d6a62a6c6c22b527f242db6c632201de6e9c9f997864c26",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/ch2_sa16_paper_final_20261027_165154/figure2_8_healthy_and_abnormal.pdf",
+    "destination": "results/chapter2/figures/figure2_8_healthy_and_abnormal.pdf",
+    "original_sha256": "20c588291374175ce9725aaabcf8f153c53ec363cf2f43ca232100c259501175",
+    "published_sha256": "20c588291374175ce9725aaabcf8f153c53ec363cf2f43ca232100c259501175",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/ch2_sa16_paper_final_20261027_165154/figure2_8_healthy_and_abnormal.png",
+    "destination": "results/chapter2/figures/figure2_8_healthy_and_abnormal.png",
+    "original_sha256": "78d5aca6f915afab0816a90b16d4c958c2ed5bfae73482d38cb95da4b63fab01",
+    "published_sha256": "78d5aca6f915afab0816a90b16d4c958c2ed5bfae73482d38cb95da4b63fab01",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/ch2_sa16_paper_final_20261027_165154/figure2_9_quality_distributions.svg",
+    "destination": "results/chapter2/figures/figure2_9_quality_distributions.svg",
+    "original_sha256": "b571ed2ba852ebf892f43de4069a3c3b3870cbedf1bc3ffe4f47a530d67a61c3",
+    "published_sha256": "b571ed2ba852ebf892f43de4069a3c3b3870cbedf1bc3ffe4f47a530d67a61c3",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/ch2_sa16_paper_final_20261027_165154/figure2_9_quality_distributions.pdf",
+    "destination": "results/chapter2/figures/figure2_9_quality_distributions.pdf",
+    "original_sha256": "4612711c072fd008eac45bfa5021b46b3794fa72b1371eb6d6d486961dbe4110",
+    "published_sha256": "4612711c072fd008eac45bfa5021b46b3794fa72b1371eb6d6d486961dbe4110",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/ch2_sa16_paper_final_20261027_165154/figure2_9_quality_distributions.png",
+    "destination": "results/chapter2/figures/figure2_9_quality_distributions.png",
+    "original_sha256": "39580486f8f56d1d49d1410d695b9b0b059f5385594626edc57f466e8816f11b",
+    "published_sha256": "39580486f8f56d1d49d1410d695b9b0b059f5385594626edc57f466e8816f11b",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/ch2_sa16_paper_final_20261027_165154/figure2_10_module_residuals.svg",
+    "destination": "results/chapter2/figures/figure2_10_module_residuals.svg",
+    "original_sha256": "d596600f50c611da615d732f3251672a9bddcb73bbeb3607e0032a828472ee47",
+    "published_sha256": "d596600f50c611da615d732f3251672a9bddcb73bbeb3607e0032a828472ee47",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/ch2_sa16_paper_final_20261027_165154/figure2_10_module_residuals.pdf",
+    "destination": "results/chapter2/figures/figure2_10_module_residuals.pdf",
+    "original_sha256": "2b16f0ee8d0f70264998ff891a79b1d1f4f9e731aa59a83103d79080bf798045",
+    "published_sha256": "2b16f0ee8d0f70264998ff891a79b1d1f4f9e731aa59a83103d79080bf798045",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/ch2_sa16_paper_final_20261027_165154/figure2_10_module_residuals.png",
+    "destination": "results/chapter2/figures/figure2_10_module_residuals.png",
+    "original_sha256": "89679315d0dd992f1f02f91cfef4fa407fc22182e3662d381ad82c907b185060",
+    "published_sha256": "89679315d0dd992f1f02f91cfef4fa407fc22182e3662d381ad82c907b185060",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/calibration_before_after.csv",
+    "destination": "results/chapter3/tables/calibration_before_after.csv",
+    "original_sha256": "59fa2d33434ec946eedc0ccda7875f9c329b947c58f48752c86f1a0d661760d8",
+    "published_sha256": "59fa2d33434ec946eedc0ccda7875f9c329b947c58f48752c86f1a0d661760d8",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/comprehensive_final.csv",
+    "destination": "results/chapter3/tables/comprehensive_final.csv",
+    "original_sha256": "66bd9eba3425b6153c35ef26ed4582999090bf5708731b66f62b15e44bc31ba3",
+    "published_sha256": "66bd9eba3425b6153c35ef26ed4582999090bf5708731b66f62b15e44bc31ba3",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/comprehensive_selected_validation.csv",
+    "destination": "results/chapter3/tables/comprehensive_selected_validation.csv",
+    "original_sha256": "1f3f432ba077f0be0a1bffa6d287b136d9d598af82604205b5591150d80c200c",
+    "published_sha256": "1f3f432ba077f0be0a1bffa6d287b136d9d598af82604205b5591150d80c200c",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/fusion_complementarity_samples.csv",
+    "destination": "results/chapter3/tables/fusion_complementarity_samples.csv",
+    "original_sha256": "9500bcb5a81e1201b1a448ef6efc188d496f57f9153912fdb3e22082d22b2c0e",
+    "published_sha256": "9500bcb5a81e1201b1a448ef6efc188d496f57f9153912fdb3e22082d22b2c0e",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/fusion_weights.csv",
+    "destination": "results/chapter3/tables/fusion_weights.csv",
+    "original_sha256": "f3fc768e20513b24ee5c94725a370543482e20dd9f3a5f139b6517e41e01a8e3",
+    "published_sha256": "f3fc768e20513b24ee5c94725a370543482e20dd9f3a5f139b6517e41e01a8e3",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/inference_timing_raw.csv",
+    "destination": "results/chapter3/tables/inference_timing_raw.csv",
+    "original_sha256": "89fc8055cda2a9c6ea1c3bce4abbeb08020b015ec2dcdfca8b7d581e20bd826c",
+    "published_sha256": "89fc8055cda2a9c6ea1c3bce4abbeb08020b015ec2dcdfca8b7d581e20bd826c",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/inference_timing_summary.csv",
+    "destination": "results/chapter3/tables/inference_timing_summary.csv",
+    "original_sha256": "0b9e6c4c17d9b13fbc7c7e904b8c2701a02a2963e3b3baa4fd92661b07ccdaa6",
+    "published_sha256": "0b9e6c4c17d9b13fbc7c7e904b8c2701a02a2963e3b3baa4fd92661b07ccdaa6",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/lift_paired_effects.csv",
+    "destination": "results/chapter3/tables/lift_paired_effects.csv",
+    "original_sha256": "c9a2c0a6f69964bca3a3d9b74e6f8a3057167e7073ba3b8c4c7a4d77119b2768",
+    "published_sha256": "c9a2c0a6f69964bca3a3d9b74e6f8a3057167e7073ba3b8c4c7a4d77119b2768",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/model_storage.csv",
+    "destination": "results/chapter3/tables/model_storage.csv",
+    "original_sha256": "307c291ce42f6efcebdd5d748fd13c5c8d444aa89042bd4bb5330e662e1d7ece",
+    "published_sha256": "307c291ce42f6efcebdd5d748fd13c5c8d444aa89042bd4bb5330e662e1d7ece",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/module_cm_All.csv",
+    "destination": "results/chapter3/tables/module_cm_All.csv",
+    "original_sha256": "f27ea178b5d530ec4316c0b2f595f559787fb30a257bbb7fe8b2ca89f25ece23",
+    "published_sha256": "f27ea178b5d530ec4316c0b2f595f559787fb30a257bbb7fe8b2ca89f25ece23",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/module_cm_AllCalibrated.csv",
+    "destination": "results/chapter3/tables/module_cm_AllCalibrated.csv",
+    "original_sha256": "38d758658f0a7c5527e8e956f3e1bfcb22097f3435f29bc1e4e060d9a9ae9cf9",
+    "published_sha256": "38d758658f0a7c5527e8e956f3e1bfcb22097f3435f29bc1e4e060d9a9ae9cf9",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/module_cm_CalibratedLift.csv",
+    "destination": "results/chapter3/tables/module_cm_CalibratedLift.csv",
+    "original_sha256": "5c50abe2ed8fc8e93c511e6b6d595044202b0af682896b340470b8db2b339bf9",
+    "published_sha256": "5c50abe2ed8fc8e93c511e6b6d595044202b0af682896b340470b8db2b339bf9",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/module_cm_CalibratedNoLift.csv",
+    "destination": "results/chapter3/tables/module_cm_CalibratedNoLift.csv",
+    "original_sha256": "5c50abe2ed8fc8e93c511e6b6d595044202b0af682896b340470b8db2b339bf9",
+    "published_sha256": "5c50abe2ed8fc8e93c511e6b6d595044202b0af682896b340470b8db2b339bf9",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/module_cm_Hard.csv",
+    "destination": "results/chapter3/tables/module_cm_Hard.csv",
+    "original_sha256": "547c1ff90a399cd5cbd811eefe7534906b18d80ee939f15a3eccf613a2b709b8",
+    "published_sha256": "547c1ff90a399cd5cbd811eefe7534906b18d80ee939f15a3eccf613a2b709b8",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/module_cm_HardCalibrated.csv",
+    "destination": "results/chapter3/tables/module_cm_HardCalibrated.csv",
+    "original_sha256": "547c1ff90a399cd5cbd811eefe7534906b18d80ee939f15a3eccf613a2b709b8",
+    "published_sha256": "547c1ff90a399cd5cbd811eefe7534906b18d80ee939f15a3eccf613a2b709b8",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/module_cm_HBRB.csv",
+    "destination": "results/chapter3/tables/module_cm_HBRB.csv",
+    "original_sha256": "5c50abe2ed8fc8e93c511e6b6d595044202b0af682896b340470b8db2b339bf9",
+    "published_sha256": "5c50abe2ed8fc8e93c511e6b6d595044202b0af682896b340470b8db2b339bf9",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/module_cm_NoLift.csv",
+    "destination": "results/chapter3/tables/module_cm_NoLift.csv",
+    "original_sha256": "f0fda8b3e617784b73f4b65c12911105e0722aa16d2cff83e3978300d07ccfe7",
+    "published_sha256": "f0fda8b3e617784b73f4b65c12911105e0722aa16d2cff83e3978300d07ccfe7",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/module_cm_OriginalSoft.csv",
+    "destination": "results/chapter3/tables/module_cm_OriginalSoft.csv",
+    "original_sha256": "f0fda8b3e617784b73f4b65c12911105e0722aa16d2cff83e3978300d07ccfe7",
+    "published_sha256": "f0fda8b3e617784b73f4b65c12911105e0722aa16d2cff83e3978300d07ccfe7",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/module_name_index.csv",
+    "destination": "results/chapter3/tables/module_name_index.csv",
+    "original_sha256": "c2ad63be3d8468464e626b1865c2310d0a930d2d9355eefbe137d49255a5b74b",
+    "published_sha256": "c2ad63be3d8468464e626b1865c2310d0a930d2d9355eefbe137d49255a5b74b",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/paired_sample_changes.csv",
+    "destination": "results/chapter3/tables/paired_sample_changes.csv",
+    "original_sha256": "76e0c1edea2c4e8047e3de134ef8bdbd539b38b4af07e6d002e879f9fba9f5d8",
+    "published_sha256": "76e0c1edea2c4e8047e3de134ef8bdbd539b38b4af07e6d002e879f9fba9f5d8",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/paired_stage_summary.csv",
+    "destination": "results/chapter3/tables/paired_stage_summary.csv",
+    "original_sha256": "994278ea20146aeb672d6138527882b2efe1933c88cb85c704e661f51cb9479d",
+    "published_sha256": "994278ea20146aeb672d6138527882b2efe1933c88cb85c704e661f51cb9479d",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/per_module_metrics.csv",
+    "destination": "results/chapter3/tables/per_module_metrics.csv",
+    "original_sha256": "bad9bc3a0807dd63557073d4e37110645e39347afc9f9f898354429d5a46a750",
+    "published_sha256": "bad9bc3a0807dd63557073d4e37110645e39347afc9f9f898354429d5a46a750",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/route_metrics.csv",
+    "destination": "results/chapter3/tables/route_metrics.csv",
+    "original_sha256": "6eaf76747433f817596c0a8aabedccd03f1fb8a0b1ec993d0fc4695be668b661",
+    "published_sha256": "6eaf76747433f817596c0a8aabedccd03f1fb8a0b1ec993d0fc4695be668b661",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/route_timing_raw.csv",
+    "destination": "results/chapter3/tables/route_timing_raw.csv",
+    "original_sha256": "68ccd4556f06bbf8d169a54195d9419fac34d7de7cfe1a147b54a99c86917f8e",
+    "published_sha256": "68ccd4556f06bbf8d169a54195d9419fac34d7de7cfe1a147b54a99c86917f8e",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/route_timing_summary.csv",
+    "destination": "results/chapter3/tables/route_timing_summary.csv",
+    "original_sha256": "8d06b425751971c9f9ed78922c425d6cb040cb8ec7d8d86035cfb9ed52686a97",
+    "published_sha256": "8d06b425751971c9f9ed78922c425d6cb040cb8ec7d8d86035cfb9ed52686a97",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/selected_per_module_named.csv",
+    "destination": "results/chapter3/tables/selected_per_module_named.csv",
+    "original_sha256": "2d5b25082f73264e7e4759dac586e6a946182e43653571d7a3c97df7cb53b652",
+    "published_sha256": "2d5b25082f73264e7e4759dac586e6a946182e43653571d7a3c97df7cb53b652",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/system_cm_A-IBRB.csv",
+    "destination": "results/chapter3/tables/system_cm_A-IBRB.csv",
+    "original_sha256": "6c093ff9499b9ee022a4362c34228ff1d4bdae4971a8eb1e6dd1e8f7bd2e50c5",
+    "published_sha256": "6c093ff9499b9ee022a4362c34228ff1d4bdae4971a8eb1e6dd1e8f7bd2e50c5",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/system_cm_BRB-MU.csv",
+    "destination": "results/chapter3/tables/system_cm_BRB-MU.csv",
+    "original_sha256": "65bfcb36831fe7a065f5c63e94614bc5a370971bed944b611b52c0a24526a1b1",
+    "published_sha256": "65bfcb36831fe7a065f5c63e94614bc5a370971bed944b611b52c0a24526a1b1",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/system_cm_BRB-P.csv",
+    "destination": "results/chapter3/tables/system_cm_BRB-P.csv",
+    "original_sha256": "11726ff6551666d17f6df7f683b1e9b6cfea33206e9224d6c3fb4abeb34a6a88",
+    "published_sha256": "11726ff6551666d17f6df7f683b1e9b6cfea33206e9224d6c3fb4abeb34a6a88",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/system_cm_DBRB.csv",
+    "destination": "results/chapter3/tables/system_cm_DBRB.csv",
+    "original_sha256": "73ba0dfd3f26b8ce4d790e4cfc9d630c3424b098b9471d1a00c8b8856fba5ed2",
+    "published_sha256": "73ba0dfd3f26b8ce4d790e4cfc9d630c3424b098b9471d1a00c8b8856fba5ed2",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/system_cm_Equal_after.csv",
+    "destination": "results/chapter3/tables/system_cm_Equal_after.csv",
+    "original_sha256": "cc50762b4f5f60e8a9b1d2aa534b8f434fc8f4468553d58f6f563338fb8db8d4",
+    "published_sha256": "cc50762b4f5f60e8a9b1d2aa534b8f434fc8f4468553d58f6f563338fb8db8d4",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/system_cm_Equal_before.csv",
+    "destination": "results/chapter3/tables/system_cm_Equal_before.csv",
+    "original_sha256": "cab09c5114fa495404cd20d429aafa2a4b66c314ebbb5ce1774b0b26d5b07562",
+    "published_sha256": "cab09c5114fa495404cd20d429aafa2a4b66c314ebbb5ce1774b0b26d5b07562",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/system_cm_HBRB.csv",
+    "destination": "results/chapter3/tables/system_cm_HBRB.csv",
+    "original_sha256": "5275a46f6b651b3230ce20aeef00ac67caae41481fbcd66edf65fa3e0793f368",
+    "published_sha256": "5275a46f6b651b3230ce20aeef00ac67caae41481fbcd66edf65fa3e0793f368",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/system_cm_HBRB_before.csv",
+    "destination": "results/chapter3/tables/system_cm_HBRB_before.csv",
+    "original_sha256": "d51d19f6f21a621eb827bcbe16afee613884a05eda3e574f4be165970729e743",
+    "published_sha256": "d51d19f6f21a621eb827bcbe16afee613884a05eda3e574f4be165970729e743",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/system_cm_HCF.csv",
+    "destination": "results/chapter3/tables/system_cm_HCF.csv",
+    "original_sha256": "3efbf011d3bd1152e308d5a7632592e2ad16d6dd45f51897e9eef3d41e52e69f",
+    "published_sha256": "3efbf011d3bd1152e308d5a7632592e2ad16d6dd45f51897e9eef3d41e52e69f",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/system_cm_Knowledge_after.csv",
+    "destination": "results/chapter3/tables/system_cm_Knowledge_after.csv",
+    "original_sha256": "64b9aced5b96f463f51ccffecc696ac796fb7544a19948aef6518c62eb54ad71",
+    "published_sha256": "64b9aced5b96f463f51ccffecc696ac796fb7544a19948aef6518c62eb54ad71",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/system_cm_Knowledge_before.csv",
+    "destination": "results/chapter3/tables/system_cm_Knowledge_before.csv",
+    "original_sha256": "686c666d8b4e1a2365fb6ec5ec133e10e634c06642f6b61edad94716ad899f8a",
+    "published_sha256": "686c666d8b4e1a2365fb6ec5ec133e10e634c06642f6b61edad94716ad899f8a",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/system_cm_RF.csv",
+    "destination": "results/chapter3/tables/system_cm_RF.csv",
+    "original_sha256": "173a1c052254b5d85428dc3768fddc1e0513444b9dad420d0d33360d11fd39cd",
+    "published_sha256": "173a1c052254b5d85428dc3768fddc1e0513444b9dad420d0d33360d11fd39cd",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/table3_2_comprehensive.csv",
+    "destination": "results/chapter3/tables/table3_2_comprehensive.csv",
+    "original_sha256": "e58986c9c32e9d96ad5b10abc4a65c3077ee6bd9c8a070819daad87031d55c28",
+    "published_sha256": "e58986c9c32e9d96ad5b10abc4a65c3077ee6bd9c8a070819daad87031d55c28",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/table3_3_fusion.csv",
+    "destination": "results/chapter3/tables/table3_3_fusion.csv",
+    "original_sha256": "5141b153c72605749e766e4dbeac8ca7d99bc6477b6f916e6539c8e5cb4f3c96",
+    "published_sha256": "5141b153c72605749e766e4dbeac8ca7d99bc6477b6f916e6539c8e5cb4f3c96",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/table3_4_routes.csv",
+    "destination": "results/chapter3/tables/table3_4_routes.csv",
+    "original_sha256": "df901743d21d5e122fa872c2825cfb4d72a273360a4e286d960c0fdb7159a351",
+    "published_sha256": "df901743d21d5e122fa872c2825cfb4d72a273360a4e286d960c0fdb7159a351",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/table3_5_factorial.csv",
+    "destination": "results/chapter3/tables/table3_5_factorial.csv",
+    "original_sha256": "4a9d01fa34d949e5dcdcde8cf7624575f2363ddedd6362cc01aa15f9ca98b551",
+    "published_sha256": "4a9d01fa34d949e5dcdcde8cf7624575f2363ddedd6362cc01aa15f9ca98b551",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/temperature_trials.csv",
+    "destination": "results/chapter3/tables/temperature_trials.csv",
+    "original_sha256": "44a15fa4babba73c99f4bb0a6231ab814f1bdc373e02c76158e730812ad445a2",
+    "published_sha256": "44a15fa4babba73c99f4bb0a6231ab814f1bdc373e02c76158e730812ad445a2",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/training_calibration_diagnostics.csv",
+    "destination": "results/chapter3/tables/training_calibration_diagnostics.csv",
+    "original_sha256": "63087106eeaabd837d70dd98c5bb18f8ddf37e61454b7078959c062bee3b71a1",
+    "published_sha256": "63087106eeaabd837d70dd98c5bb18f8ddf37e61454b7078959c062bee3b71a1",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/training_reliability_bins.csv",
+    "destination": "results/chapter3/tables/training_reliability_bins.csv",
+    "original_sha256": "eac3c7c6caf5726a524ab98b84700e09fb80f0e4c7f5cdaa8597fbe1610bd0c1",
+    "published_sha256": "eac3c7c6caf5726a524ab98b84700e09fb80f0e4c7f5cdaa8597fbe1610bd0c1",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/upstream_fusion_corrections.csv",
+    "destination": "results/chapter3/tables/upstream_fusion_corrections.csv",
+    "original_sha256": "b74872c9314d7d51915f451e58e0f3f61e71ca55c2a5665df9d03af326212e6c",
+    "published_sha256": "b74872c9314d7d51915f451e58e0f3f61e71ca55c2a5665df9d03af326212e6c",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/upstream_model_storage.csv",
+    "destination": "results/chapter3/tables/upstream_model_storage.csv",
+    "original_sha256": "34f5817da89f0556f841f8d1c2fa8845201d6eed7d6722a6e4fcfd48c95e1396",
+    "published_sha256": "34f5817da89f0556f841f8d1c2fa8845201d6eed7d6722a6e4fcfd48c95e1396",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/upstream_system_metrics.csv",
+    "destination": "results/chapter3/tables/upstream_system_metrics.csv",
+    "original_sha256": "4498671c7b1675dc95b73fd3539355f1a8fc3c34c9d51e2e5d5e539bdd013d9e",
+    "published_sha256": "4498671c7b1675dc95b73fd3539355f1a8fc3c34c9d51e2e5d5e539bdd013d9e",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/upstream_timing_summary.csv",
+    "destination": "results/chapter3/tables/upstream_timing_summary.csv",
+    "original_sha256": "7bbf8190bd4b93d305012be735de44d86127f190c01c8454da91d08fd0e91891",
+    "published_sha256": "7bbf8190bd4b93d305012be735de44d86127f190c01c8454da91d08fd0e91891",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/tables/validation_candidate_selection.csv",
+    "destination": "results/chapter3/tables/validation_candidate_selection.csv",
+    "original_sha256": "4a16ed44a6f8290117f7cd1a7fc093251177e817cc17aeb01d9a28c40d7c9fb9",
+    "published_sha256": "4a16ed44a6f8290117f7cd1a7fc093251177e817cc17aeb01d9a28c40d7c9fb9",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/predictions/validation_system.csv",
+    "destination": "results/chapter3/predictions/validation_system.csv",
+    "original_sha256": "a60dda579fac13eb1082e332e1e5f8a3a2e992e6cf651a23dc83ecba73596837",
+    "published_sha256": "a60dda579fac13eb1082e332e1e5f8a3a2e992e6cf651a23dc83ecba73596837",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/predictions/validation_modules_selected.csv",
+    "destination": "results/chapter3/predictions/validation_modules_selected.csv",
+    "original_sha256": "acaadf208572da243a274afcbe58b6b4f15203bc3913e24bc199065988da1a2a",
+    "published_sha256": "acaadf208572da243a274afcbe58b6b4f15203bc3913e24bc199065988da1a2a",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/predictions/validation_route_predictions.csv",
+    "destination": "results/chapter3/predictions/validation_route_predictions.csv",
+    "original_sha256": "206c5ea6bd540208edf4a1ae198c7d5e48bb72d4e656c9e4b8d3666f24b16db2",
+    "published_sha256": "206c5ea6bd540208edf4a1ae198c7d5e48bb72d4e656c9e4b8d3666f24b16db2",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/predictions/all_module_stage_scores.csv",
+    "destination": "results/chapter3/predictions/all_module_stage_scores.csv",
+    "original_sha256": "21c7a32d76b0a7c7e16459674354a541081fa62d0c643ead1471ecd2a5dfe624",
+    "published_sha256": "21c7a32d76b0a7c7e16459674354a541081fa62d0c643ead1471ecd2a5dfe624",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figure_source_data/inference_efficiency.csv",
+    "destination": "results/chapter3/figure_source_data/inference_efficiency.csv",
+    "original_sha256": "fc30b193afbb2bc023f27c32a7815049ab3c090bec67ff718c87e6f189d2c9df",
+    "published_sha256": "fc30b193afbb2bc023f27c32a7815049ab3c090bec67ff718c87e6f189d2c9df",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figure_source_data/module_cm_counts.csv",
+    "destination": "results/chapter3/figure_source_data/module_cm_counts.csv",
+    "original_sha256": "7402175faf99b5f10df8a355ead5547ed0b8856338150cf415c19374507ab5e3",
+    "published_sha256": "7402175faf99b5f10df8a355ead5547ed0b8856338150cf415c19374507ab5e3",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figure_source_data/routing_paired_changes.csv",
+    "destination": "results/chapter3/figure_source_data/routing_paired_changes.csv",
+    "original_sha256": "fdde6660628e326316ba9777270bc0548b371bfa8d2b3dbecd49bab35f157e4c",
+    "published_sha256": "fdde6660628e326316ba9777270bc0548b371bfa8d2b3dbecd49bab35f157e4c",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figure_source_data/system_accuracy.csv",
+    "destination": "results/chapter3/figure_source_data/system_accuracy.csv",
+    "original_sha256": "352f2d1b26a8903c5cb01b426f5c2f5e4809b9f48e8ed6e8cc9990a498dcddb9",
+    "published_sha256": "352f2d1b26a8903c5cb01b426f5c2f5e4809b9f48e8ed6e8cc9990a498dcddb9",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figure_source_data/system_cm_A-IBRB.csv",
+    "destination": "results/chapter3/figure_source_data/system_cm_A-IBRB.csv",
+    "original_sha256": "cfa29e5fc0c63acf45f237e479b85c8fca5e998248fcadda9b06ddeaa5d6d0b6",
+    "published_sha256": "cfa29e5fc0c63acf45f237e479b85c8fca5e998248fcadda9b06ddeaa5d6d0b6",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figure_source_data/system_cm_BRB-MU.csv",
+    "destination": "results/chapter3/figure_source_data/system_cm_BRB-MU.csv",
+    "original_sha256": "8f6762f4ae235f9f6d432c8f3197dccf6b4e94be4f1ab2a735f5e6f49cb53241",
+    "published_sha256": "8f6762f4ae235f9f6d432c8f3197dccf6b4e94be4f1ab2a735f5e6f49cb53241",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figure_source_data/system_cm_BRB-P.csv",
+    "destination": "results/chapter3/figure_source_data/system_cm_BRB-P.csv",
+    "original_sha256": "e9ba1aa26b33e2b09082b66528c07480c1c6e9aa6b14d7d8d1757e7240de51ba",
+    "published_sha256": "e9ba1aa26b33e2b09082b66528c07480c1c6e9aa6b14d7d8d1757e7240de51ba",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figure_source_data/system_cm_DBRB.csv",
+    "destination": "results/chapter3/figure_source_data/system_cm_DBRB.csv",
+    "original_sha256": "1efa0f2f1ad487bfd299af4888c81382eda0964a964341554a5c60b3b2f08115",
+    "published_sha256": "1efa0f2f1ad487bfd299af4888c81382eda0964a964341554a5c60b3b2f08115",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figure_source_data/system_cm_HBRB.csv",
+    "destination": "results/chapter3/figure_source_data/system_cm_HBRB.csv",
+    "original_sha256": "42be51cc2f901d9b100108bececf4be43bf3bd54d7ef85a1fde7ed2f9c669258",
+    "published_sha256": "42be51cc2f901d9b100108bececf4be43bf3bd54d7ef85a1fde7ed2f9c669258",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figure_source_data/system_cm_HCF.csv",
+    "destination": "results/chapter3/figure_source_data/system_cm_HCF.csv",
+    "original_sha256": "675e978e321eb27fcfd44ea3a4a08075a754f514394578ac040e8d2e95e7d0cd",
+    "published_sha256": "675e978e321eb27fcfd44ea3a4a08075a754f514394578ac040e8d2e95e7d0cd",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figure_source_data/system_macro_f1.csv",
+    "destination": "results/chapter3/figure_source_data/system_macro_f1.csv",
+    "original_sha256": "352f2d1b26a8903c5cb01b426f5c2f5e4809b9f48e8ed6e8cc9990a498dcddb9",
+    "published_sha256": "352f2d1b26a8903c5cb01b426f5c2f5e4809b9f48e8ed6e8cc9990a498dcddb9",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/inference_efficiency.pdf",
+    "destination": "results/chapter3/figures/inference_efficiency.pdf",
+    "original_sha256": "655fe99e08c0b1f8593381279ba8f4a8f2815ed20ff6edd02e8ca20453c55311",
+    "published_sha256": "655fe99e08c0b1f8593381279ba8f4a8f2815ed20ff6edd02e8ca20453c55311",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/inference_efficiency.png",
+    "destination": "results/chapter3/figures/inference_efficiency.png",
+    "original_sha256": "51c9816b698c98ff27f9ccd2fa040ec20b35c0d7bf4c27421e49b099a05bd7a7",
+    "published_sha256": "51c9816b698c98ff27f9ccd2fa040ec20b35c0d7bf4c27421e49b099a05bd7a7",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/inference_efficiency.svg",
+    "destination": "results/chapter3/figures/inference_efficiency.svg",
+    "original_sha256": "2e967437b646cddcea327fa0dfc5c6cf016d97a5ef854c85783c1da3f385d749",
+    "published_sha256": "2e967437b646cddcea327fa0dfc5c6cf016d97a5ef854c85783c1da3f385d749",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/module_cm_counts.pdf",
+    "destination": "results/chapter3/figures/module_cm_counts.pdf",
+    "original_sha256": "cc960777a83841bb6a6a075693de82281a7603628ae29bd8925f710600d8cc2e",
+    "published_sha256": "cc960777a83841bb6a6a075693de82281a7603628ae29bd8925f710600d8cc2e",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/module_cm_counts.png",
+    "destination": "results/chapter3/figures/module_cm_counts.png",
+    "original_sha256": "c9d67af742c6faffd0bd66237dda1f7c85cc8a93d7e0e40efc8b606c190c69bc",
+    "published_sha256": "c9d67af742c6faffd0bd66237dda1f7c85cc8a93d7e0e40efc8b606c190c69bc",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/module_cm_counts.svg",
+    "destination": "results/chapter3/figures/module_cm_counts.svg",
+    "original_sha256": "235a4cef0bfc88164841f8ed37dce2cf89a55681e860a7a96d5b45577de2d201",
+    "published_sha256": "235a4cef0bfc88164841f8ed37dce2cf89a55681e860a7a96d5b45577de2d201",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/routing_paired_changes.pdf",
+    "destination": "results/chapter3/figures/routing_paired_changes.pdf",
+    "original_sha256": "80671752c0134e3efc6468edc60ab8dca3cccdcd382d70e87f8f16a5df88773d",
+    "published_sha256": "80671752c0134e3efc6468edc60ab8dca3cccdcd382d70e87f8f16a5df88773d",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/routing_paired_changes.png",
+    "destination": "results/chapter3/figures/routing_paired_changes.png",
+    "original_sha256": "e245aae71ef59c0a4357fdd096fd724acd7d254ed77fe7b2506ed2251c8b2a45",
+    "published_sha256": "e245aae71ef59c0a4357fdd096fd724acd7d254ed77fe7b2506ed2251c8b2a45",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/routing_paired_changes.svg",
+    "destination": "results/chapter3/figures/routing_paired_changes.svg",
+    "original_sha256": "5d62fd42a0cc77a0b377bce4e9059e4c442c1b182fd5aff165d99f6092732130",
+    "published_sha256": "5d62fd42a0cc77a0b377bce4e9059e4c442c1b182fd5aff165d99f6092732130",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_accuracy.pdf",
+    "destination": "results/chapter3/figures/system_accuracy.pdf",
+    "original_sha256": "22a4f4c721282441f9f0365119a6dd307c1c372085944e0afcb8c6b426de5ee0",
+    "published_sha256": "22a4f4c721282441f9f0365119a6dd307c1c372085944e0afcb8c6b426de5ee0",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_accuracy.png",
+    "destination": "results/chapter3/figures/system_accuracy.png",
+    "original_sha256": "69a0d07dcb13ad1b2287d0cab09579dfcc6603d35fbc5dd12578654e10ae994d",
+    "published_sha256": "69a0d07dcb13ad1b2287d0cab09579dfcc6603d35fbc5dd12578654e10ae994d",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_accuracy.svg",
+    "destination": "results/chapter3/figures/system_accuracy.svg",
+    "original_sha256": "7d5b687d8738bb720bf4b7da472c71a516c439f97b744d0d82f771f0f11ef8b7",
+    "published_sha256": "7d5b687d8738bb720bf4b7da472c71a516c439f97b744d0d82f771f0f11ef8b7",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_cm_A-IBRB.pdf",
+    "destination": "results/chapter3/figures/system_cm_A-IBRB.pdf",
+    "original_sha256": "032db69e9a66ef9ae8b3a98387463b3202d72a489e75385e584a45ec6820c4b5",
+    "published_sha256": "032db69e9a66ef9ae8b3a98387463b3202d72a489e75385e584a45ec6820c4b5",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_cm_A-IBRB.png",
+    "destination": "results/chapter3/figures/system_cm_A-IBRB.png",
+    "original_sha256": "ca112d3b4e3825bfe71a3f8c6ce2cb8afa66d3d141c51ccac993f0c407a3930f",
+    "published_sha256": "ca112d3b4e3825bfe71a3f8c6ce2cb8afa66d3d141c51ccac993f0c407a3930f",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_cm_A-IBRB.svg",
+    "destination": "results/chapter3/figures/system_cm_A-IBRB.svg",
+    "original_sha256": "513256f8cef560f468e7becac62b93726f233c31d4c43596cb36f9549b06cd9a",
+    "published_sha256": "513256f8cef560f468e7becac62b93726f233c31d4c43596cb36f9549b06cd9a",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_cm_BRB-MU.pdf",
+    "destination": "results/chapter3/figures/system_cm_BRB-MU.pdf",
+    "original_sha256": "074263042cc0d9368bc5e32ffb7d2d04f33c14153ef64150a8bdbaa237032e08",
+    "published_sha256": "074263042cc0d9368bc5e32ffb7d2d04f33c14153ef64150a8bdbaa237032e08",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_cm_BRB-MU.png",
+    "destination": "results/chapter3/figures/system_cm_BRB-MU.png",
+    "original_sha256": "0578d731dca265ab42248d115a3ae7646660a0fcf530f8dba7b78559bfd4f5c4",
+    "published_sha256": "0578d731dca265ab42248d115a3ae7646660a0fcf530f8dba7b78559bfd4f5c4",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_cm_BRB-MU.svg",
+    "destination": "results/chapter3/figures/system_cm_BRB-MU.svg",
+    "original_sha256": "5e07e3ca002832a3f3820e1445bf251fe644aa58b11a791b23a3ebdfd2ad8164",
+    "published_sha256": "5e07e3ca002832a3f3820e1445bf251fe644aa58b11a791b23a3ebdfd2ad8164",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_cm_BRB-P.pdf",
+    "destination": "results/chapter3/figures/system_cm_BRB-P.pdf",
+    "original_sha256": "396b5808670afe23cc68247c411090c87ec7a3b595096ee3703d93198310c84e",
+    "published_sha256": "396b5808670afe23cc68247c411090c87ec7a3b595096ee3703d93198310c84e",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_cm_BRB-P.png",
+    "destination": "results/chapter3/figures/system_cm_BRB-P.png",
+    "original_sha256": "b43ba178333505414b578d8b569e41783307474d7bd3920093f76ed17f24522f",
+    "published_sha256": "b43ba178333505414b578d8b569e41783307474d7bd3920093f76ed17f24522f",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_cm_BRB-P.svg",
+    "destination": "results/chapter3/figures/system_cm_BRB-P.svg",
+    "original_sha256": "cee8d76725e6d77e471e4d8f1265222aa034e532415b02297da6eef19cc31166",
+    "published_sha256": "cee8d76725e6d77e471e4d8f1265222aa034e532415b02297da6eef19cc31166",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_cm_DBRB.pdf",
+    "destination": "results/chapter3/figures/system_cm_DBRB.pdf",
+    "original_sha256": "af3647d509691e40ba1b949fc29caf4b231869d8d9886ae0032063c87eb4fdbb",
+    "published_sha256": "af3647d509691e40ba1b949fc29caf4b231869d8d9886ae0032063c87eb4fdbb",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_cm_DBRB.png",
+    "destination": "results/chapter3/figures/system_cm_DBRB.png",
+    "original_sha256": "a2c3a6ef9e67d0e090059d2c8da066550ce897e7bbed9b48c366cf94e6a24a6d",
+    "published_sha256": "a2c3a6ef9e67d0e090059d2c8da066550ce897e7bbed9b48c366cf94e6a24a6d",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_cm_DBRB.svg",
+    "destination": "results/chapter3/figures/system_cm_DBRB.svg",
+    "original_sha256": "5c6b52be3609f80c9b8accc6940d97e7e81f9e8952d6d868893d941aafa7bee6",
+    "published_sha256": "5c6b52be3609f80c9b8accc6940d97e7e81f9e8952d6d868893d941aafa7bee6",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_cm_HBRB.pdf",
+    "destination": "results/chapter3/figures/system_cm_HBRB.pdf",
+    "original_sha256": "09ca83efd20c6acdc7da1aec37086ac1b1a863584cb03be92bfd8125443afdb6",
+    "published_sha256": "09ca83efd20c6acdc7da1aec37086ac1b1a863584cb03be92bfd8125443afdb6",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_cm_HBRB.png",
+    "destination": "results/chapter3/figures/system_cm_HBRB.png",
+    "original_sha256": "4e65faed67c6f0bbd7efcee98ee96c8e405d4b84b63374dbbccf77e9c3c348dc",
+    "published_sha256": "4e65faed67c6f0bbd7efcee98ee96c8e405d4b84b63374dbbccf77e9c3c348dc",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_cm_HBRB.svg",
+    "destination": "results/chapter3/figures/system_cm_HBRB.svg",
+    "original_sha256": "68fdcc0b876249b48e2eab275cc598d76ffd17fbf3a378471abcff3b816eb020",
+    "published_sha256": "68fdcc0b876249b48e2eab275cc598d76ffd17fbf3a378471abcff3b816eb020",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_cm_HCF.pdf",
+    "destination": "results/chapter3/figures/system_cm_HCF.pdf",
+    "original_sha256": "f82a2089f4af5f243fce25f86081d187464f2d120ea22e6ef6e3962904821ddc",
+    "published_sha256": "f82a2089f4af5f243fce25f86081d187464f2d120ea22e6ef6e3962904821ddc",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_cm_HCF.png",
+    "destination": "results/chapter3/figures/system_cm_HCF.png",
+    "original_sha256": "e6ca2a897ab47b3f1858632948af34592044de63ca1bea847c26fb00ecacb916",
+    "published_sha256": "e6ca2a897ab47b3f1858632948af34592044de63ca1bea847c26fb00ecacb916",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_cm_HCF.svg",
+    "destination": "results/chapter3/figures/system_cm_HCF.svg",
+    "original_sha256": "1a912cde9032a0e4bca8376902bc0367dfadeaa101cb31150ae4c95a3fd151f8",
+    "published_sha256": "1a912cde9032a0e4bca8376902bc0367dfadeaa101cb31150ae4c95a3fd151f8",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_macro_f1.pdf",
+    "destination": "results/chapter3/figures/system_macro_f1.pdf",
+    "original_sha256": "f6383e1c8b7b4aa67511aaaff5df9409d0cc7d2a0dbde678f29dedaf7835a598",
+    "published_sha256": "f6383e1c8b7b4aa67511aaaff5df9409d0cc7d2a0dbde678f29dedaf7835a598",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_macro_f1.png",
+    "destination": "results/chapter3/figures/system_macro_f1.png",
+    "original_sha256": "1be9d813ccd634203009d00fafbaa31c2e9bb7168f0eb7962616e1e999782283",
+    "published_sha256": "1be9d813ccd634203009d00fafbaa31c2e9bb7168f0eb7962616e1e999782283",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/figures/system_macro_f1.svg",
+    "destination": "results/chapter3/figures/system_macro_f1.svg",
+    "original_sha256": "e0fd76b2cb7a8a5ef99f4decd255e9e048b3a3d46e3209e50ae25325b7126ead",
+    "published_sha256": "e0fd76b2cb7a8a5ef99f4decd255e9e048b3a3d46e3209e50ae25325b7126ead",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/config/pre_run_protocol.json",
+    "destination": "results/chapter3/config/pre_run_protocol.json",
+    "original_sha256": "2c28d81b2314879ff69f5ff6fe433089fe74d4c610c516b2941a8f80caa242f9",
+    "published_sha256": "2c28d81b2314879ff69f5ff6fe433089fe74d4c610c516b2941a8f80caa242f9",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_route_revision_20261031_235033/config/selected_model_hash.json",
+    "destination": "results/chapter3/config/selected_model_hash.json",
+    "original_sha256": "eafcaea351cc4c667c8822660836b3d26a3f0650f87f80c86b716e1ca8016067",
+    "published_sha256": "eafcaea351cc4c667c8822660836b3d26a3f0650f87f80c86b716e1ca8016067",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_formal_934_20261026_220048/validation_manifest.csv",
+    "destination": "data/development/manifest.csv",
+    "original_sha256": "fe2fa205585a0a8fec537558b4c2bf8b551e8b5bfc4f842565119d064b095ae1",
+    "published_sha256": "fe2fa205585a0a8fec537558b4c2bf8b551e8b5bfc4f842565119d064b095ae1",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_formal_934_20261026_220048/data_isolation_report.json",
+    "destination": "results/chapter2/data/archived_isolation.json",
+    "original_sha256": "75360c62514c7ddc3c0cb9e22da5862ac2326ade798ba8bdd50529c49e684526",
+    "published_sha256": "75360c62514c7ddc3c0cb9e22da5862ac2326ade798ba8bdd50529c49e684526",
+    "change": "Exact archived artifact; chapter isolation"
+  },
+  {
+    "source": "Output/sa16_ch3_formal_20261030_165642/features_validation.csv",
+    "destination": "data/development/features.csv",
+    "original_sha256": "36a6ea841c5daffe430d2d137e0e764b1cfcc81a4ce6b9869241c1424ef72219",
+    "published_sha256": "36a6ea841c5daffe430d2d137e0e764b1cfcc81a4ce6b9869241c1424ef72219",
+    "change": "Exact archived artifact; chapter isolation"
   }
 ]

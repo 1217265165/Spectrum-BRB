@@ -1,0 +1,52 @@
+{
+  "version": "SA16_route_revision_v1",
+  "calibration": "per-route conditional temperature, TRAIN3-fold OOF only",
+  "formula": "q(m|r)=p(m|r)^(1/T_r) / sum_j p(j|r)^(1/T_r); s_m=w_r*q(m|r)",
+  "T_grid": [
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "fit_objective": "per-module averaged conditional NLL; tie abs(log(T)), then grid index",
+  "folds": 3,
+  "fold_seed": 20261031,
+  "fold_strata": "16 module IDs plus normal",
+  "shadow_fit": "same interval scoring estimator, train fold only; final frozen local model never replaced",
+  "candidate_policies": [
+    {
+      "name": "OriginalSoft",
+      "calibrated": false,
+      "secondary_lift": true
+    },
+    {
+      "name": "NoLift",
+      "calibrated": false,
+      "secondary_lift": false
+    },
+    {
+      "name": "CalibratedLift",
+      "calibrated": true,
+      "secondary_lift": true
+    },
+    {
+      "name": "CalibratedNoLift",
+      "calibrated": true,
+      "secondary_lift": false
+    }
+  ],
+  "selection_scope": "240 validation anomalies; not independent test",
+  "selection_rule": "coverage >= original; Top3 desc, Top1 desc, MRR desc, changed components asc, policy order",
+  "selection_budget": "4 fixed soft policies; 15 TRAIN route-temperature NLL evaluations; no expansion",
+  "controls": [
+    "All",
+    "Hard",
+    "AllCalibrated",
+    "HardCalibrated"
+  ],
+  "no_candidate_count_rescaling": true,
+  "secondary_lift": "explicit toggle, not an equivalent optimization",
+  "fusion_changes": false,
+  "test_access": false
+}
