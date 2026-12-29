@@ -1,0 +1,56 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>训练支持可靠性修正核验</title>
+<style>body{max-width:960px;margin:28px auto;padding:0 20px;font-family:SimSun,serif;line-height:1.8;color:#222}h1{font-size:24px}h2{font-size:18px}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:5px 8px;border-bottom:1px solid #ddd;text-align:right}@media print{body{max-width:156mm;margin:0}}</style>
+<h1>训练支持可靠性修正核验</h1><p>本轮已完成实现、三个种子的P-CMA-ES搜索及完整复算，但未获得新的定位收益。训练门槛未通过，未进行新的开发评价；保留上一版开发Top-1为65.42%、Top-3为86.25%的配置。</p>
+<h2>三组对照与全部种子</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>组别</th>
+      <th>种子</th>
+      <th>训练Top-1/%</th>
+      <th>训练Top-3/%</th>
+      <th>MRR</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>上一版支持修正</td>
+      <td>0</td>
+      <td>61.25</td>
+      <td>84.58</td>
+      <td>0.747235</td>
+    </tr>
+    <tr>
+      <td>固定可靠性修正</td>
+      <td>0</td>
+      <td>61.25</td>
+      <td>84.58</td>
+      <td>0.747235</td>
+    </tr>
+    <tr>
+      <td>P-CMA-ES可靠性学习</td>
+      <td>20261103</td>
+      <td>61.25</td>
+      <td>84.58</td>
+      <td>0.747235</td>
+    </tr>
+    <tr>
+      <td>P-CMA-ES可靠性学习</td>
+      <td>20261104</td>
+      <td>61.25</td>
+      <td>84.58</td>
+      <td>0.747235</td>
+    </tr>
+    <tr>
+      <td>P-CMA-ES可靠性学习</td>
+      <td>20261105</td>
+      <td>61.25</td>
+      <td>84.58</td>
+      <td>0.747235</td>
+    </tr>
+  </tbody>
+</table>
+<p>以上均为480条训练OOF结果。三个种子各960个新候选，初值另计；新增方案不是上一版开发收益的来源。</p>
+<h2>实际改变了什么</h2><p>只学习三个子网共享κ，以训练参考删一稳定性减弱不稳定间隙惩罚。上一版ρ、η、先验、灵敏度、温度、门控和路径权重冻结。κ=0完整复现上一版，固定κ=1作为预定对照。</p>
+<p>训练选定κ=[0.0, 0.0, 0.0016790225363942368]，目标降低1.453e-09，但首位和前三恢复均为0、新增错误均为0。固定κ=1改变33条样本的分数，完整排名变化0条。这是分数改变而非定位改善。</p>
+<h2>论文采用决定</h2><p>不采用新增可靠性修正，不评价开发集。继续采用上一版开发65.42% / 86.25%，相对第三章64.58% / 83.33%分别增加2条和7条。保留原有图表，正文仅补充范围明确的未采用说明。</p>
+<p><a href="README.md">完整公式、分析与数据索引</a> · <a href="verification.json">完整复算</a> · <a href="all_runs.csv">三个种子</a> · <a href="experiment/paired_samples.csv">逐样本配对</a></p></html>

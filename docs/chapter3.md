@@ -4,14 +4,14 @@
 
 ```bash
 # 观测特征到系统识别、动态门控、模块评分和排序
-spectrum-brb infer --input examples/observed_features.json --output outputs/ch3_prediction.json
+spectrum-brb infer --input examples/observed_features.json
 # 逐样本复核系统300条、模块240条的性能与门控对照
-spectrum-brb chapter3 --action verify --output outputs/ch3_check
+spectrum-brb chapter3 --action verify
 # 重绘全部第三章实验图
-spectrum-brb chapter3 --action plot --output outputs/ch3_figures
+spectrum-brb chapter3 --action plot
 # 只画指定图
-spectrum-brb chapter3 --action plot --figure routing --output outputs/ch3_routing
-spectrum-brb chapter3 --action plot --figure module-performance --output outputs/ch3_modules
+spectrum-brb chapter3 --action plot --figure routing
+spectrum-brb chapter3 --action plot --figure module-performance
 ```
 
 `--figure` 支持 `system-accuracy`、`system-macro-f1`、`system-cm`、`module-cm`、`module-performance`、`routing`、`efficiency`、`all`。每组有SVG/PDF/600 dpi PNG和来源记录，不触发拟合或选参。
@@ -24,7 +24,7 @@ spectrum-brb chapter3 --action plot --figure module-performance --output outputs
 | 冻结RF、参考量和配置 | `models/frozen/` |
 | 第三章初值 | `configs/inference_initial.json` |
 | 五个文献启发对比实现 | `src/spectrum_brb/comparisons/` |
-| 逐样本预测、表格和旧图 | `results/chapter3/` |
+| 逐样本预测、表格和旧图 | `outputs/chapters/chapter3/` |
 
 系统层知识通道与模块层区间兼容度聚合分开表述，不把当前模块评分改名为可学习规则结论信度。
 

@@ -6,13 +6,13 @@
 
 ```bash
 # 复算600条训练样本的四项质量统计、箱线分位数
-spectrum-brb chapter2 --action verify --output outputs/ch2_check
+spectrum-brb chapter2 --action verify
 # 只重绘四项质量指标箱线图
-spectrum-brb chapter2 --action plot --figure quality --output outputs/ch2_quality
+spectrum-brb chapter2 --action plot --figure quality
 # 只重绘16模块代表性频响残差图
-spectrum-brb chapter2 --action plot --figure responses --output outputs/ch2_responses
+spectrum-brb chapter2 --action plot --figure responses
 # 健康实测/RRS/包络图需要本机健康基准，不在公开仓库中
-spectrum-brb chapter2 --action plot --figure healthy --baseline data/private/baseline_artifacts.npz --output outputs/ch2_healthy
+spectrum-brb chapter2 --action plot --figure healthy --baseline data/private/baseline_artifacts.npz
 # 用健康基准生成训练样本，不生成或读取预留测试集
 spectrum-brb simulate --baseline data/private/baseline_artifacts.npz --output data/generated/train
 ```
@@ -26,8 +26,8 @@ spectrum-brb simulate --baseline data/private/baseline_artifacts.npz --output da
 | 独立统计复核 | `src/spectrum_brb/evaluation/chapters.py` |
 | 独立绘图 | `src/spectrum_brb/visualization/chapters.py` |
 | 冻结仿真协议 | `configs/simulation_source.json` |
-| 600条逐样本质量指标、代表性频响、箱线数据 | `results/chapter2/data/` |
-| 原稿图件原样归档 | `results/chapter2/figures/` |
+| 600条逐样本质量指标、代表性频响、箱线数据 | `outputs/simulation/reference/` |
+| 原稿图件原样归档 | `outputs/chapters/chapter2/figures/` |
 
 质量指标归档使用全部820个频点；模块代表性残差图排除首尾各2点，仅展示816点。这两种范围不能混写。`verify` 从已保存的逐样本指标复算统计量，不宣称重新计算了原始曲线的全部指标。
 

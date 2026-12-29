@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>区间支持修正后的灵敏度学习</title>
+<style>body{max-width:920px;margin:32px auto;padding:0 20px;font-family:SimSun,serif;line-height:1.85}h1{font-size:24px}h2{font-size:18px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:7px;border-bottom:1px solid #ccc;text-align:right}@media print{body{max-width:156mm}}</style>
+<h1>区间支持修正后的灵敏度学习</h1><p>本轮未获得进一步提升。三个预定种子均保留灵敏度初值，未进入新的开发评价；论文继续采用上一版65.42%的Top-1与86.25%的Top-3。</p>
+<h2>全部预定运行</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>种子</th>
+      <th>新候选数</th>
+      <th>可行新候选</th>
+      <th>采样最小目标</th>
+      <th>选定目标</th>
+      <th>训练Top-1/%</th>
+      <th>训练Top-3/%</th>
+      <th>投影/%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>20261103</td>
+      <td>960</td>
+      <td>0</td>
+      <td>0.398128</td>
+      <td>0.396030</td>
+      <td>61.25</td>
+      <td>84.58</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <td>20261104</td>
+      <td>960</td>
+      <td>1</td>
+      <td>0.396197</td>
+      <td>0.396030</td>
+      <td>61.25</td>
+      <td>84.58</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <td>20261105</td>
+      <td>960</td>
+      <td>0</td>
+      <td>0.398082</td>
+      <td>0.396030</td>
+      <td>61.25</td>
+      <td>84.58</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+<p>训练初值为61.25%与84.58%。2880个新候选中只有1个满足两项命中条件，但目标更差；三个种子均保留原gamma=1.5。</p>
+<h2>实验能说明什么</h2><p>在固定区间修正和聚合之后，原灵敏度可以改变跨路径竞争，却未找到守住首位与前三且改善目标的更新。不能据此断言整个参数空间没有更优解。未追加搜索或评价开发集。</p>
+<h2>保留的论文结果</h2><p>仍采用上一版开发Top-1为65.42%、Top-3为86.25%，不把本次无新增收益写成改进。第三章基线为64.58%与83.33%。图件和数据不替换。</p>
+<p><a href="README.md">完整公式、解释与数据索引</a> · <a href="verification.json">独立复算</a> · <a href="all_runs.csv">全部运行表</a></p></html>

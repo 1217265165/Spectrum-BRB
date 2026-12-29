@@ -8,7 +8,7 @@
 
 ## 本次新增的训练证据
 
-复算六次运行的5760个新候选，未读取开发预测。实现见 `scripts/analyze_pool_plateau.py`，[逐运行诊断](../results/figure_revision_20261229/training_diagnosis.csv)及[已观察训练非支配点](../results/figure_revision_20261229/observed_training_frontier.csv)可复核。
+复算六次运行的5760个新候选，未读取开发预测。实现见 `scripts/validation/analyze_pool_plateau.py`，[逐运行诊断](../outputs/archive/figures/revision_20261229/training_diagnosis.csv)及[已观察训练非支配点](../outputs/archive/figures/revision_20261229/observed_training_frontier.csv)可复核。
 
 1. **不是只画了几个采样点。** 各曲线都使用80代，平均曲线包含每代全部12个新候选。六次运行均在第2至26代内完成至少95%的最终选定目标降幅，后续平台期是原始记录特征。
 2. **不是98%的候选都重复。** 仅聚合组三个种子的投影触发率为98.96%、98.44%、99.48%，但按12位小数统计的不同投影后参数仍有955、951、960套。大量原采样的幅度聚合坐标小于零，投影后该坐标为零；这不能直接证明改变投影或增加预算就会提高准确率。

@@ -1,0 +1,113 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>区间内支持修正与P-CMA-ES</title>
+<style>body{max-width:960px;margin:32px auto;font-family:SimSun,serif;line-height:1.8;padding:0 20px}h1{font-size:24px}h2{font-size:18px;margin-top:28px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #ccc;padding:6px;text-align:right}td:first-child,th:first-child{text-align:left}img{max-width:100%;height:auto}.note{color:#555}@media print{body{max-width:156mm;margin:0}}</style>
+<h1>区间内支持修正与P-CMA-ES</h1><p>有改善空间，本轮在不更改仿真样本的条件下获得了开发双指标提升。训练规则选定种子20261105，Top-1为65.42%，Top-3为86.25%，相对第三章基线分别提高0.83和2.92个百分点；相对上一版聚合学习分别提高1.25和0.42个百分点。仍未达到Top-3超过90%的挑战目标。</p><h2>主结果</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>方法</th>
+      <th>Top-1/%</th>
+      <th>Top-3/%</th>
+      <th>MRR</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>固定参数模型</td>
+      <td>64.58</td>
+      <td>83.33</td>
+      <td>0.7538</td>
+    </tr>
+    <tr>
+      <td>原聚合学习</td>
+      <td>64.17</td>
+      <td>85.83</td>
+      <td>0.7611</td>
+    </tr>
+    <tr>
+      <td>固定间隙修正</td>
+      <td>66.67</td>
+      <td>84.58</td>
+      <td>0.7708</td>
+    </tr>
+    <tr>
+      <td>间隙与聚合P-CMA-ES</td>
+      <td>65.42</td>
+      <td>86.25</td>
+      <td>0.7692</td>
+    </tr>
+  </tbody>
+</table>
+<p>固定修正已改善首位和前三。学习相对固定修正增加前三覆盖，同时牺牲部分首位，不能把新评分收益全部归于优化器。</p>
+<h2>全部预定种子</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>种子</th>
+      <th>训练Top-1/%</th>
+      <th>训练Top-3/%</th>
+      <th>训练目标</th>
+      <th>开发Top-1/%</th>
+      <th>开发Top-3/%</th>
+      <th>MRR</th>
+      <th>投影/%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>20261103</td>
+      <td>61.25</td>
+      <td>85.62</td>
+      <td>0.396130</td>
+      <td>65.83</td>
+      <td>87.92</td>
+      <td>0.7745</td>
+      <td>99.48</td>
+    </tr>
+    <tr>
+      <td>20261104</td>
+      <td>60.00</td>
+      <td>83.12</td>
+      <td>0.408301</td>
+      <td>66.67</td>
+      <td>85.00</td>
+      <td>0.7705</td>
+      <td>99.38</td>
+    </tr>
+    <tr>
+      <td>20261105*</td>
+      <td>61.25</td>
+      <td>84.58</td>
+      <td>0.396030</td>
+      <td>65.42</td>
+      <td>86.25</td>
+      <td>0.7692</td>
+      <td>98.23</td>
+    </tr>
+  </tbody>
+</table>
+<p>*为训练选定配置。87.92%来自另一个种子，不是最终采用值。三个种子均在同一开发集上评价。</p>
+<h2>定位与搜索</h2><img src="figures/figure4_7.svg"><img src="figures/search.svg">
+<h2>配对得失</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>metric</th>
+      <th>recovered</th>
+      <th>new_error</th>
+      <th>net</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Top1</td>
+      <td>4</td>
+      <td>2</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Top3</td>
+      <td>8</td>
+      <td>1</td>
+      <td>7</td>
+    </tr>
+  </tbody>
+</table>
+<p>不修改生成器、标签、样本或正式模型。保留全部2880个候选；预留测试集未读取。该结果为开发评价，不是独立测试，也未证明正则或投影的独立贡献。</p>
+<p><a href="README.md">完整说明与公式</a> · <a href="experiment/performance.csv">全部结果</a> · <a href="experiment/paired_samples.csv">逐样本配对</a> · <a href="verification.json">复算记录</a></p></html>

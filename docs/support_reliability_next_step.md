@@ -74,12 +74,12 @@ kappa边界、删一稳定性定义及下面新正则系数属于研究者设置
 
 ## 诊断复现
 
-[联合条件诊断实现](../scripts/diagnose_support_consistency.py)
-与[间隙稳定性诊断实现](../scripts/diagnose_gap_stability.py)只生成训练诊断，不启动搜索。
+[联合条件诊断实现](../scripts/validation/diagnose_support_consistency.py)
+与[间隙稳定性诊断实现](../scripts/validation/diagnose_gap_stability.py)只生成训练诊断，不启动搜索。
 
 ```powershell
-.\.venv\Scripts\python.exe scripts/diagnose_support_consistency.py --out outputs/consistency_check
-.\.venv\Scripts\python.exe scripts/diagnose_gap_stability.py --out outputs/gap_stability_check
+.\.venv\Scripts\python.exe -m scripts.validation.diagnose_support_consistency --out outputs/validation/diagnostics/consistency_check_new
+.\.venv\Scripts\python.exe -m scripts.validation.diagnose_gap_stability --out outputs/validation/diagnostics/gap_stability_check_new
 ```
 
 不能用删除训练参考的稳定性代替定位验证，也不能据未见候选断言整个参数空间没有改善解。

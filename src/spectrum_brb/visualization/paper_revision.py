@@ -19,7 +19,7 @@ def training_series(root):
     rows, sources, initials = [], [], []
     for group, folder, _ in GROUPS:
         for seed in SEEDS:
-            source = root/'results/archived_runs'/folder/str(seed)/'candidates.jsonl'
+            source = root/'outputs/validation/pool_baseline'/folder/str(seed)/'candidates.jsonl'
             candidates = read_jsonl(source)
             assert len(candidates) == 961
             assert [r['evaluation'] for r in candidates] == list(range(961))
@@ -42,14 +42,14 @@ def training_series(root):
     summary = frame.groupby(['group', 'generation']).agg(
         population_mean=('population_mean', 'mean'), population_sd=('population_mean', 'std'),
         selected_mean=('selected_objective', 'mean'), selected_sd=('selected_objective', 'std')).reset_index()
-    archived = pd.read_csv(root/'results/chapter4/figures/search_population_mean_sd.csv')
+    archived = pd.read_csv(root/'outputs/chapters/chapter4/figures/search_population_mean_sd.csv')
     np.testing.assert_allclose(summary.population_mean, archived['mean'], atol=1e-14, rtol=0)
     np.testing.assert_allclose(summary.population_sd, archived['std'], atol=1e-14, rtol=0)
     return frame, summary, initials[0], sources
 
 
 def response_series(root):
-    source = root/'results/chapter2/data/figure_response_source_data.csv'
+    source = root/'outputs/simulation/reference/figure_response_source_data.csv'
     frame = pd.read_csv(source)
     assert len(frame) == 820 and np.all(np.diff(frame.frequency_hz) > 0)
     ids = ['SA16_%02d' % i for i in range(1, 17)]
@@ -61,7 +61,7 @@ def response_series(root):
 
 def render_responses(root, out):
     data, source = response_series(root)
-    names_path = root/'results/chapter3/tables/module_name_index.csv'
+    names_path = root/'outputs/chapters/chapter3/tables/module_name_index.csv'
     names = pd.read_csv(names_path).set_index('module_id').module_name.to_dict()
     ids = list(names)
     values = data[ids].to_numpy().T
@@ -159,7 +159,7 @@ def render_training(root, out):
 
 def localization_series(root):
     """Verify frozen seed selection, then recount archived rankings, without inference."""
-    source = root/'results/chapter4/figures/performance_data.csv'
+    source = root/'outputs/chapters/chapter4/figures/performance_data.csv'
     archived = pd.read_csv(source)
     groups = [('Baseline', '固定参数模型'), ('PoolOnly', '聚合参数优化'),
               ('PoolSensitivity', '聚合与灵敏度联合优化')]
@@ -170,12 +170,12 @@ def localization_series(root):
         seed = int(expected.seed)
         if group != 'Baseline':
             folder = 'controls' if group == 'PoolOnly' else 'runs'
-            paths = [root/'results/archived_runs'/folder/str(s)/'selected.json' for s in SEEDS]
+            paths = [root/'outputs/validation/pool_baseline'/folder/str(s)/'selected.json' for s in SEEDS]
             selections = [read_json(p) for p in paths]
             selected = min(selections, key=lambda r: (r['objective'], r['seed']))
             assert selected['seed'] == seed, 'Archived choice differs from training-only selection'
             sources.extend(paths)
-        path = root/'results/archived_runs/predictions'/f'development_{group}_{seed}_predictions.jsonl'
+        path = root/'outputs/validation/pool_baseline/predictions'/f'development_{group}_{seed}_predictions.jsonl'
         records = read_jsonl(path)
         pairs = {r['sample_id']: r['truth'] for r in records}
         assert len(records) == len(pairs) == 240
@@ -202,7 +202,7 @@ def localization_series(root):
 
 def render_localization(root, out):
     data, sources = localization_series(root)
-    style_sources = [root/'results/chapter3/figures'/f'{name}.svg'
+    style_sources = [root/'outputs/chapters/chapter3/figures'/f'{name}.svg'
                      for name in ('system_accuracy', 'system_macro_f1')]
     colors = ['#7594be', '#dc936d']
     for path, color in zip(style_sources, colors):

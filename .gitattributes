@@ -8,6 +8,7 @@
 *.png binary
 *.pdf binary
 results/** -text
+outputs/** -text
 data/** -text
 models/** -text
 archive/** -text

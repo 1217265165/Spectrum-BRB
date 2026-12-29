@@ -30,7 +30,7 @@
 
 ## 数据文件
 
-[全部种子](../results/supplementary_20261229/all_seed_results.csv)、[配对汇总](../results/supplementary_20261229/paired_summary.csv)、[逐样本配对](../results/supplementary_20261229/paired_samples.csv)、[子网和模块](../results/supplementary_20261229/subgroup_pairs.csv)、[阶段转移](../results/supplementary_20261229/stage_transitions.csv)、[扰动等级](../results/supplementary_20261229/severity_results.csv)、[同温度路由](../results/supplementary_20261229/chapter3/matched_routing.csv)、[来源隔离](../results/supplementary_20261229/source_isolation.json)、[输入哈希](../results/supplementary_20261229/input_hashes.json)。
+[全部种子](../outputs/validation/supplementary/all_seed_results.csv)、[配对汇总](../outputs/validation/supplementary/paired_summary.csv)、[逐样本配对](../outputs/validation/supplementary/paired_samples.csv)、[子网和模块](../outputs/validation/supplementary/subgroup_pairs.csv)、[阶段转移](../outputs/validation/supplementary/stage_transitions.csv)、[扰动等级](../outputs/validation/supplementary/severity_results.csv)、[同温度路由](../outputs/validation/supplementary/chapter3/matched_routing.csv)、[来源隔离](../outputs/validation/supplementary/source_isolation.json)、[输入哈希](../outputs/validation/supplementary/input_hashes.json)。
 
 ## 原稿必要订正
 
@@ -39,4 +39,4 @@
 - 第四章表4-1扩展为全部六次运行，补参数位移、投影率、配对、跨路径误差与严重度分析；不改原优化框架和插图。
 - 未完成的封存测试、独立健康误报、维修案例、跨设备验证仍列为后续工作，见[完成状态](next_experiments.md)。
 
-修订Word和可复制的修订段落Markdown位于本机 `outputs/thesis_revision_20261229/`，不公开上传个人论文。
+修订Word和可复制的修订段落Markdown位于本机 `outputs/archive/thesis/revision_initial/`，不公开上传个人论文。

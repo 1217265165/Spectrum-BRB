@@ -21,7 +21,7 @@ class TestArchiveRegression(unittest.TestCase):
         specs=[('Baseline',0,'initial'),('PoolOnly',20261104,'pool'),('PoolSensitivity',20261103,'joint')]
         for group,seed,name in specs:
             pars=read_json(ROOT/f'configs/inference_{name}.json')
-            expected={r['sample_id']:r for r in read_jsonl(ROOT/f'results/archived_runs/predictions/TrainingOOF_{group}_{seed}_predictions.jsonl')}
+            expected={r['sample_id']:r for r in read_jsonl(ROOT/f'outputs/validation/pool_baseline/predictions/TrainingOOF_{group}_{seed}_predictions.jsonl')}
             runtimes={}
             for fold in range(3):
                 folder=ROOT/f'models/training_folds/fold{fold}'
@@ -41,7 +41,7 @@ class TestArchiveRegression(unittest.TestCase):
         cfg=read_json(ROOT/'configs/optimization.json')
         for mode,folder in [('pool','controls'),('joint','runs')]:
             for seed in cfg['seeds']:
-                path=ROOT/'results/archived_runs'/folder/str(seed)
+                path=ROOT/'outputs/validation/pool_baseline'/folder/str(seed)
                 rows=read_jsonl(path/'candidates.jsonl')
                 updates=read_jsonl(path/'search_updates.jsonl')
                 self.assertEqual(len(updates),80)

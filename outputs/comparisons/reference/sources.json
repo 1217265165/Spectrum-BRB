@@ -1,0 +1,50 @@
+{
+  "purpose": "Byte-identical display copies, not new experiments",
+  "files": [
+    {
+      "source": "outputs/chapters/chapter3/tables/comprehensive_final.csv",
+      "file": "outputs/comparisons/reference/tables/comprehensive_final.csv",
+      "sha256": "66bd9eba3425b6153c35ef26ed4582999090bf5708731b66f62b15e44bc31ba3"
+    },
+    {
+      "source": "outputs/chapters/chapter3/figures/system_accuracy.png",
+      "file": "outputs/comparisons/reference/figures/system_accuracy.png",
+      "sha256": "69a0d07dcb13ad1b2287d0cab09579dfcc6603d35fbc5dd12578654e10ae994d"
+    },
+    {
+      "source": "outputs/chapters/chapter3/figures/system_accuracy.svg",
+      "file": "outputs/comparisons/reference/figures/system_accuracy.svg",
+      "sha256": "7d5b687d8738bb720bf4b7da472c71a516c439f97b744d0d82f771f0f11ef8b7"
+    },
+    {
+      "source": "outputs/chapters/chapter3/figures/system_accuracy.pdf",
+      "file": "outputs/comparisons/reference/figures/system_accuracy.pdf",
+      "sha256": "22a4f4c721282441f9f0365119a6dd307c1c372085944e0afcb8c6b426de5ee0"
+    },
+    {
+      "source": "outputs/chapters/chapter3/figures/system_macro_f1.png",
+      "file": "outputs/comparisons/reference/figures/system_macro_f1.png",
+      "sha256": "1be9d813ccd634203009d00fafbaa31c2e9bb7168f0eb7962616e1e999782283"
+    },
+    {
+      "source": "outputs/chapters/chapter3/figures/system_macro_f1.svg",
+      "file": "outputs/comparisons/reference/figures/system_macro_f1.svg",
+      "sha256": "e0fd76b2cb7a8a5ef99f4decd255e9e048b3a3d46e3209e50ae25325b7126ead"
+    },
+    {
+      "source": "outputs/chapters/chapter3/figures/system_macro_f1.pdf",
+      "file": "outputs/comparisons/reference/figures/system_macro_f1.pdf",
+      "sha256": "f6383e1c8b7b4aa67511aaaff5df9409d0cc7d2a0dbde678f29dedaf7835a598"
+    },
+    {
+      "source": "outputs/chapters/chapter3/figure_source_data/system_accuracy.csv",
+      "file": "outputs/comparisons/reference/figure_source_data/system_accuracy.csv",
+      "sha256": "352f2d1b26a8903c5cb01b426f5c2f5e4809b9f48e8ed6e8cc9990a498dcddb9"
+    },
+    {
+      "source": "outputs/chapters/chapter3/figure_source_data/system_macro_f1.csv",
+      "file": "outputs/comparisons/reference/figure_source_data/system_macro_f1.csv",
+      "sha256": "352f2d1b26a8903c5cb01b426f5c2f5e4809b9f48e8ed6e8cc9990a498dcddb9"
+    }
+  ]
+}

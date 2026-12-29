@@ -11,7 +11,7 @@ from spectrum_brb.evaluation.ranking import sample_metrics
 def verify(root):
     cache=load_training_cache(root/'data/training_oof')
     cfg=read_json(root/'configs/optimization.json')
-    archive=root/'results/archived_runs'
+    archive=root/'outputs/validation/pool_baseline'
     perf=pd.read_csv(archive/'performance.csv')
     checks=[]
     for _,r in perf.iterrows():

@@ -43,7 +43,7 @@ def paired(base, other, label):
 
 
 def verify_chapter2(root, out):
-    source = root/'results/chapter2/data'
+    source = root/'outputs/simulation/reference'
     rows = pd.read_csv(source/'training_quality_metrics.csv')
     assert len(rows)==600 and rows.sample_id.is_unique and set(rows.split)=={'train'}
     records=[]
@@ -66,7 +66,7 @@ def verify_chapter2(root, out):
 
 
 def verify_chapter3(root, out):
-    source=root/'results/chapter3'
+    source=root/'outputs/chapters/chapter3'
     system=pd.read_csv(source/'predictions/validation_system.csv')
     modules=ranked(pd.read_csv(source/'predictions/validation_modules_selected.csv'))
     routes=ranked(pd.read_csv(source/'predictions/validation_route_predictions.csv'))
@@ -106,7 +106,7 @@ def verify_chapter3(root, out):
     save_csv(out/'matched_routing.csv',rr)
     save_csv(out/'routing_pairs.csv',pairs)
     selected=modules[modules.method=='HBRB'].set_index('sample_id')
-    frozen=ranked(pd.DataFrame(read_jsonl(root/'results/archived_runs/predictions/development_Baseline_0_predictions.jsonl'))).set_index('sample_id')
+    frozen=ranked(pd.DataFrame(read_jsonl(root/'outputs/validation/pool_baseline/predictions/development_Baseline_0_predictions.jsonl'))).set_index('sample_id')
     assert all(selected.loc[s,'ranking']==frozen.loc[s,'ranking'] for s in selected.index)
     write_json(out/'verification.json',dict(status='passed',system_samples_per_method=300,module_samples_per_method=240,
                chapter4_baseline_rankings_match=True,matched_routing_temperatures=True,reserved_test_opened=False))
@@ -117,7 +117,7 @@ def supplemental(root, out):
     out.mkdir(parents=True,exist_ok=False)
     verify_chapter2(root,out/'chapter2')
     verify_chapter3(root,out/'chapter3')
-    archive=root/'results/archived_runs'
+    archive=root/'outputs/validation/pool_baseline'
     base=ranked(pd.DataFrame(read_jsonl(archive/'predictions/development_Baseline_0_predictions.jsonl')))
     manifest=pd.read_csv(root/'data/development/manifest.csv')
     state={m:s for s,ids in ROUTES.items() for m in ids}
@@ -167,7 +167,7 @@ def supplemental(root, out):
             baseline_Top1=100*part.baseline_top1.mean(),Top1=100*part.new_top1.mean(),
             baseline_Top3=100*part.baseline_top3.mean(),Top3=100*part.new_top3.mean()))
     save_csv(out/'severity_results.csv',severity)
-    sys=pd.read_csv(root/'results/chapter3/predictions/validation_system.csv')
+    sys=pd.read_csv(root/'outputs/chapters/chapter3/predictions/validation_system.csv')
     severity_system=[]
     for method in ['RF','HBRB','Knowledge_after']:
         part=sys[sys.method==method].merge(manifest[['sample_id','severity']],on='sample_id',validate='one_to_one')
@@ -190,14 +190,14 @@ def supplemental(root, out):
     write_json(out/'source_isolation.json',dict(intersections=intersection,
         shared_rrs_and_envelope=True,source_pool_basis='Frozen generation protocol, not new raw-curve read',
         raw_curve_near_duplicates_newly_checked=False,independent_instrument_count_not_established=True,
-        reserved_test_opened=False,raw_curve_duplicate_evidence=read_json(root/'results/chapter2/data/archived_isolation.json')))
+        reserved_test_opened=False,raw_curve_duplicate_evidence=read_json(root/'outputs/simulation/reference/archived_isolation.json')))
     write_json(out/'protocol.json',dict(type='Archived-record supplementary analysis',parameter_selection_changes=False,
         scores_or_rankings_changed=False,new_searches=0,test_read=False,selected_pool_seed=20261104,
         selected_joint_seed=20261103,inference_tests='No inferential p-values reported because independent sampling units are not established',
         primary_comparison='Training-selected PoolOnly vs baseline; all predefined seeds retained',
         routing='Identical per-route temperature; AllCalibrated, HardCalibrated, CalibratedNoLift'))
-    sources=[p for directory in ['results/chapter2/data','results/chapter3/predictions',
-        'results/chapter3/tables','results/archived_runs','data/training','data/development']
+    sources=[p for directory in ['outputs/simulation/reference','outputs/chapters/chapter3/predictions',
+        'outputs/chapters/chapter3/tables','outputs/validation/pool_baseline','data/training','data/development']
         for p in (root/directory).rglob('*') if p.is_file() and p.suffix in {'.csv','.json','.jsonl'}]
     sources += [root/'configs/simulation_source.json',Path(__file__).resolve()]
     write_json(out/'input_hashes.json',[

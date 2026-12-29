@@ -19,7 +19,7 @@ def render(root,output):
     rows,initials,sources=[],[],[]
     for group,folder,_ in GROUPS:
         for seed in SEEDS:
-            path=root/'results/archived_runs'/folder/str(seed)/'candidates.jsonl'
+            path=root/'outputs/validation/pool_baseline'/folder/str(seed)/'candidates.jsonl'
             records=read_jsonl(path)
             assert len(records)==961
             initials.append(records[0]['objective'])
@@ -32,7 +32,7 @@ def render(root,output):
     data=pd.DataFrame(rows)
     summary=data.groupby(['group','generation']).population_mean.agg(['mean','std','count']).reset_index()
     assert len(data)==480 and len(summary)==160 and (summary['count']==3).all()
-    source=root/'results/chapter4/figures/search_population_mean_sd.csv'
+    source=root/'outputs/chapters/chapter4/figures/search_population_mean_sd.csv'
     expected=pd.read_csv(source)
     pd.testing.assert_frame_equal(summary,expected,check_exact=False,atol=1e-14,rtol=1e-12)
     data.to_csv(output/'search_population_seed_means.csv',index=False,encoding='utf-8-sig')

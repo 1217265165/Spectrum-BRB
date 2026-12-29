@@ -54,7 +54,7 @@ def render_chapter(root,out,chapter,figure='all',baseline=None):
                          'axes.spines.top':False,'axes.spines.right':False,'axes.linewidth':.7,
                          'axes.unicode_minus':False,'svg.fonttype':'none','pdf.fonttype':42,'legend.frameon':False})
     if chapter=='chapter2':
-        data=root/'results/chapter2/data'
+        data=root/'outputs/simulation/reference'
         if 'quality' in selected:
             source=data/'training_quality_metrics.csv';df=pd.read_csv(source)
             fig,axes=plt.subplots(2,2,figsize=(6.3,5.2));fig.subplots_adjust(left=.12,right=.98,bottom=.10,top=.96,wspace=.44,hspace=.46)
@@ -97,7 +97,7 @@ def render_chapter(root,out,chapter,figure='all',baseline=None):
                 ax.legend(fontsize=7,loc='lower left',bbox_to_anchor=(0,1.02),ncol=2)
             export(fig,list(axes),out,'healthy',[source,baseline])
     else:
-        folder=root/'results/chapter3';source=folder/'tables/comprehensive_final.csv'
+        folder=root/'outputs/chapters/chapter3';source=folder/'tables/comprehensive_final.csv'
         d=pd.read_csv(source).set_index('method').loc[METHODS]
         for key,column,title in [('system-accuracy','Accuracy','System accuracy (%)'),('system-macro-f1','Macro_F1','Macro-F1 (%)')]:
             if key not in selected:continue

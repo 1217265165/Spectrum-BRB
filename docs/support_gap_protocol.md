@@ -56,8 +56,8 @@ rho=eta=0严格退化到原模型。目标为原联合目标J加
 ## 入口
 
 ```powershell
-.\.venv\Scripts\python.exe scripts/prepare_gap_study.py --out outputs/gap_preflight
-.\.venv\Scripts\python.exe scripts/run_gap_study.py --prepared outputs/gap_preflight --out outputs/gap_run
+.\.venv\Scripts\python.exe -m scripts.validation.prepare_gap_study --out outputs/validation/runs/gap_preflight_new
+.\.venv\Scripts\python.exe -m scripts.validation.run_gap_study --prepared outputs/validation/runs/gap_preflight_new --out outputs/validation/runs/gap_run_new
 ```
 
 上述为显式启动新实验的入口，不作为复核现有结果的默认命令。
