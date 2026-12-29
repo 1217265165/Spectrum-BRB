@@ -1,0 +1,59 @@
+{
+  "sources": [
+    {
+      "path": "results/archived_runs/controls/20261103/candidates.jsonl",
+      "sha256": "f883263850e9ec484883af0486428f0c0ea77a75ce89f1d16cc13c8693ec37d3"
+    },
+    {
+      "path": "results/archived_runs/controls/20261103/selected.json",
+      "sha256": "20d8a5fabf4fa74595052b84014888f6423ca16ab7bef7c9c8e0fa91bd14a10d"
+    },
+    {
+      "path": "results/archived_runs/controls/20261104/candidates.jsonl",
+      "sha256": "62e60822f643f254e445c17fa7dfc98f4c46a67a16934a8f94461e1f9b6d090e"
+    },
+    {
+      "path": "results/archived_runs/controls/20261104/selected.json",
+      "sha256": "1756ff565ba84266e154ad251049dd6a7adea1357682df227d73267c47af76c2"
+    },
+    {
+      "path": "results/archived_runs/controls/20261105/candidates.jsonl",
+      "sha256": "bb3ff9c3ae3b1eb49fcbc2be13c12ef45595aa92aebc2bb057014dd023740da6"
+    },
+    {
+      "path": "results/archived_runs/controls/20261105/selected.json",
+      "sha256": "e7c6089a1009dbe371eca50de3bddbfd8880d96c283311da292f9afd9f51c687"
+    },
+    {
+      "path": "results/archived_runs/runs/20261103/candidates.jsonl",
+      "sha256": "574a85ce3219b7db3a2d5b1975eb2fafe05001875c8b2bba0b7f0569452ad830"
+    },
+    {
+      "path": "results/archived_runs/runs/20261103/selected.json",
+      "sha256": "1d9ca48d21bda3bfe8712825832b04526152ca84a78e237d6e3703ad889a8f4c"
+    },
+    {
+      "path": "results/archived_runs/runs/20261104/candidates.jsonl",
+      "sha256": "e726ac310eed78633cdfab3d47aab2fc2aa9a3b3e522dbe4184bce3b7db95d6a"
+    },
+    {
+      "path": "results/archived_runs/runs/20261104/selected.json",
+      "sha256": "07314bcf62c96048e7c85cee4aac3827da5ccd3e59c15501819289c2d1ac5f05"
+    },
+    {
+      "path": "results/archived_runs/runs/20261105/candidates.jsonl",
+      "sha256": "712a72e7fc94947d789b6f70a5a04fa665e91884eca460a7c970524d0f68d4a3"
+    },
+    {
+      "path": "results/archived_runs/runs/20261105/selected.json",
+      "sha256": "276e110a219e4215507bcdae9ee481391b246a56c4f85a885ff726cd4a56281b"
+    }
+  ],
+  "training_records": 5760,
+  "training_samples": 480,
+  "search_started": false,
+  "parameter_reselection": false,
+  "development_prediction_read": false,
+  "test_read": false,
+  "interpretation": "Observed training frontier only; not a global optimum or a development guarantee"
+}

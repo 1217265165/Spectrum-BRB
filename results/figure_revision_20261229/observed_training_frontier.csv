@@ -1,0 +1,4 @@
+﻿group,Top1_hits,Top3_hits,Top1_pct,Top3_pct,candidate_records
+PoolOnly,288,410,60.0,85.41666666666667,1
+PoolOnly,283,411,58.958333333333336,85.625,2
+PoolSensitivity,290,412,60.416666666666664,85.83333333333333,566

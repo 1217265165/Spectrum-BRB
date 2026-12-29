@@ -42,18 +42,21 @@ data/development/      # 已有开发划分特征与来源清单，不含预留�
 results/chapter2/      # 训练质量统计、代表性频响与原稿图件
 results/chapter3/      # 逐样本预测、对照表及原稿图件
 results/supplementary_20261229/ # 全种子、配对、同温度门控和来源核对
-results/chapter4/      # 最新第四章 HTML/Markdown、图件与绘图数据
+results/chapter4/      # 第四章归档 HTML/Markdown、图件与绘图数据
+results/figure_revision_20261229/ # 图2-11、图4-6的论文排版新版
 results/archived_runs/ # 两组各三种子的全部候选、更新记录和既有预测
 archive/               # 历史入口源码及研究源码清单，不作为默认入口
 docs/                  # 架构、复现、结果来源、补充实验待办
 tests/                 # 参数、门控、聚合、迁移与完整入口测试
 ```
 
-[第四章 Markdown](results/chapter4/chapter4_revised.md) · [带图 HTML](results/chapter4/chapter4_revised.html) · [附录](results/chapter4/appendix.md) · [架构与代码定位](docs/architecture.md) · [复现说明](docs/reproducibility.md) · [整理清单](docs/migration.md)
+[第四章归档 Markdown](results/chapter4/chapter4_revised.md) · [归档带图 HTML](results/chapter4/chapter4_revised.html) · [附录](results/chapter4/appendix.md) · [架构与代码定位](docs/architecture.md) · [复现说明](docs/reproducibility.md) · [整理清单](docs/migration.md)
 
 下载或克隆后在浏览器直接打开第四章 HTML。GitHub 文件页展示 HTML 源码；本次没有启用网站托管。
 
 [第二章独立运行](docs/chapter2.md) · [第三章独立运行](docs/chapter3.md) · [单图重绘索引](docs/figures.md) · [补充证据](docs/supplementary_analysis.md)
+
+**2026-12-29图件更新：** [图2-11与图4-6新版及原始数据](results/figure_revision_20261229/README.md) · [第四章提升空间核查](docs/chapter4_improvement_diagnosis.md)。两图已写入本地另存的论文Word；此处保留旧HTML快照，避免将历史稿混称为本次Word修订。
 
 ## 常用入口
 
@@ -66,6 +69,9 @@ spectrum-brb infer --parameters configs/inference_pool.json --input examples/obs
 
 # 从全部六次既有候选日志重绘搜索图，输出 SVG/PDF/600 dpi PNG/CSV
 spectrum-brb plot --output outputs/figures
+
+# 重绘论文新版图2-11、图4-6；用 --figure 2-11 或 4-6 可单独生成
+spectrum-brb paper-figures --output outputs/paper_figures
 
 # 第二、三章独立复核和绘图，不启动第四章寻优
 spectrum-brb chapter2 --action verify --output outputs/ch2_check

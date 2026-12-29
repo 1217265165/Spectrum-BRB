@@ -12,9 +12,20 @@
 | 第三章 | 模块混淆矩阵、Top-K | `chapter3 --action plot --figure module-cm` / `module-performance` |
 | 第三章 | 同温度门控比较、耗时 | `chapter3 --action plot --figure routing` / `efficiency` |
 | 第四章 | 全部真实候选逐代平均目标 | `plot` |
+| 第二章新版 | 图2-11，16模块独立面板 | `paper-figures --figure 2-11` |
+| 第四章新版 | 图4-6，采样与历史选定配置 | `paper-figures --figure 4-6` |
 
 以上命令均以 `spectrum-brb` 开头，并加 `--output outputs/新目录`。第四章其余冻结图及源数据见 `results/chapter4/` 和[第四章正文](../results/chapter4/chapter4_revised.md)。流程示意图不属于实验绘图命令。
 
 输出SVG、PDF、600 dpi PNG，不插值补造曲线、不平滑替换原记录。`.source.json` 说明来源；同组面板尺寸检查在 `.alignment.json`。仅健康图依赖私有实测基准。
 
 新图和旧稿图分目录保存。论文改用同温度门控表时，应使用 `routing` 新图，而不是旧未校准对照。
+
+## 2026-12-29论文图修订
+
+运行 `spectrum-brb paper-figures --output outputs/paper_figures_new` 可同时生成两张新版图，或用上表的 `--figure` 独立绘制。[修订图与数据](../results/figure_revision_20261229/README.md)另存，旧图不覆盖。
+
+- 图2-11沿用16条原代表曲线，每条保留原绘图区间的816个频点。改为4×4模块面板，频率轴一致，各面板残差轴明确标注实际刻度且包含零，不进行幅值归一化。
+- 图4-6左侧为各代12候选的平均目标再跨三种子平均；右侧为每代结束时按冻结规则保留配置的目标再跨三种子平均。不是任意候选的最小值，也不是跨种子最终选中的那一条曲线。
+- 主图不叠加离散度阴影，三种子完整曲线与标准差均在CSV中保留。每条曲线80代，无平滑、插值、补点；初值为单独参考线。
+- 按约156毫米论文插图宽度检查；中文宋体，英文及数字Times New Roman。SVG/PDF保留文字，PNG为600 dpi。

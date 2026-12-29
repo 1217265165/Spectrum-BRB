@@ -1,0 +1,16 @@
+{
+  "sources": [
+    {
+      "file": "figure_response_source_data.csv",
+      "sha256": "b248b6ec0501ba53e60a2ac7b5cfb01ffb6f1047e4313239c55d6a43e2d80ffc"
+    },
+    {
+      "file": "module_name_index.csv",
+      "sha256": "c2ad63be3d8468464e626b1865c2310d0a930d2d9355eefbe137d49255a5b74b"
+    }
+  ],
+  "selection": "All rows in the stated training or development scope",
+  "smoothing": false,
+  "claim": "Descriptive archived comparison; not a new experiment",
+  "backend": "Python matplotlib"
+}

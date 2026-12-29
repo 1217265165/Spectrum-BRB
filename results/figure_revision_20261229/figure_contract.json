@@ -1,0 +1,36 @@
+{
+  "backend": "Python matplotlib",
+  "width_mm": 160,
+  "dpi": 600,
+  "font": "SimSun Chinese; Times New Roman Latin and numerals",
+  "source_code_sha256": "79597ff6c0b52550f667c6b11fb3a31557fd5599f50f1f379c48fbf0270ebf03",
+  "new_experiments": false,
+  "figure2_11": {
+    "raw_points_per_module": 820,
+    "displayed_points_per_module": 816,
+    "modules": 16,
+    "selection": "Existing representative traces; exclude first/last two points exactly as archived",
+    "transformation": "response_dbm minus rrs_dbm; no offset, normalization or smoothing",
+    "axes": "Common frequency axis; explicitly labelled individual residual scales; zero included",
+    "claim": "Representative shapes, not classification accuracy or independent repeated experiments"
+  },
+  "figure4_6": {
+    "new_candidates": 5760,
+    "seeds": [
+      20261103,
+      20261104,
+      20261105
+    ],
+    "generations": 80,
+    "population": 12,
+    "initial_objective": 0.4293304034580071,
+    "history": "Archived feasibility-first selection, NOT unfiltered minimum",
+    "lines": "Mean across all three seed-wise values",
+    "dispersion": "Individual seeds and SD exported as CSV; omitted from both main panels for clarity; no stability claim",
+    "left_panel": "Mean objective of all 12 new sampled candidates; generation 0 not inserted",
+    "right_panel": "End-of-generation selected configuration; comparison rule checked candidate by candidate",
+    "smoothing": false,
+    "interpolation": false,
+    "claim": "Training search and retention only; not evidence of development accuracy gain"
+  }
+}

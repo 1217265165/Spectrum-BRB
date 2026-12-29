@@ -1,0 +1,32 @@
+{
+  "sources": [
+    {
+      "file": "candidates.jsonl",
+      "sha256": "f883263850e9ec484883af0486428f0c0ea77a75ce89f1d16cc13c8693ec37d3"
+    },
+    {
+      "file": "candidates.jsonl",
+      "sha256": "62e60822f643f254e445c17fa7dfc98f4c46a67a16934a8f94461e1f9b6d090e"
+    },
+    {
+      "file": "candidates.jsonl",
+      "sha256": "bb3ff9c3ae3b1eb49fcbc2be13c12ef45595aa92aebc2bb057014dd023740da6"
+    },
+    {
+      "file": "candidates.jsonl",
+      "sha256": "574a85ce3219b7db3a2d5b1975eb2fafe05001875c8b2bba0b7f0569452ad830"
+    },
+    {
+      "file": "candidates.jsonl",
+      "sha256": "e726ac310eed78633cdfab3d47aab2fc2aa9a3b3e522dbe4184bce3b7db95d6a"
+    },
+    {
+      "file": "candidates.jsonl",
+      "sha256": "712a72e7fc94947d789b6f70a5a04fa665e91884eca460a7c970524d0f68d4a3"
+    }
+  ],
+  "selection": "All rows in the stated training or development scope",
+  "smoothing": false,
+  "claim": "Descriptive archived comparison; not a new experiment",
+  "backend": "Python matplotlib"
+}

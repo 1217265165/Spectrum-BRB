@@ -24,6 +24,10 @@ def main(argv=None):
     p=sub.add_parser('plot',help='Reproduce the archived generation-mean training figure')
     p.add_argument('--root',type=Path,default=Path('.'))
     p.add_argument('--output',type=Path,default=Path('outputs/figures'))
+    p=sub.add_parser('paper-figures',help='Paper-size figures 2-11 and 4-6 from archived data only')
+    p.add_argument('--root',type=Path,default=Path('.'))
+    p.add_argument('--figure',choices=['all','2-11','4-6'],default='all')
+    p.add_argument('--output',type=Path,required=True)
     p=sub.add_parser('simulate',help='Generate one explicit training simulation split from a local healthy baseline')
     p.add_argument('--baseline',type=Path,required=True)
     p.add_argument('--protocol',type=Path,default=Path('configs/simulation_source.json'))
@@ -64,6 +68,9 @@ def main(argv=None):
     elif args.command=='plot':
         from spectrum_brb.visualization.training import render
         render(args.root.resolve(),args.output.resolve())
+    elif args.command=='paper-figures':
+        from spectrum_brb.visualization.paper_revision import render
+        render(args.root.resolve(),args.output.resolve(),args.figure)
     elif args.command=='simulate':
         from spectrum_brb.simulation.runner import generate_training
         generate_training(args.baseline,args.protocol,args.output)
