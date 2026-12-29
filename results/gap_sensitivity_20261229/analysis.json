@@ -1,0 +1,14 @@
+{
+  "new_candidates": 2880,
+  "new_feasible": 1,
+  "feasible_strict_objective_improvements": 0,
+  "initial_objective": 0.39602993195997943,
+  "best_feasible_new_objective": 0.39619723486099223,
+  "feasible_risk_delta": 0.0,
+  "feasible_weighted_rank_delta": 5.842379573732341e-05,
+  "feasible_weighted_gamma_delta": 0.00010887910527553112,
+  "sampled_max_Top3_hits": 411,
+  "max_Top1_hits_at_sampled_max_Top3": 287,
+  "selected_initial_all_seeds": true,
+  "development_evaluated": false
+}

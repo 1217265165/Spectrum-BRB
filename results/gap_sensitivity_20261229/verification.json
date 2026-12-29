@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "recomputed_records": 2883,
+  "new_searches": 0,
+  "selected_seed": 20261103,
+  "selected_initial": true,
+  "prediction_sets": [
+    {
+      "file": "training_Sensitivity_20261103_predictions.jsonl",
+      "n": 480,
+      "Top1_hits": 294,
+      "Top3_hits": 406
+    },
+    {
+      "file": "training_Sensitivity_20261104_predictions.jsonl",
+      "n": 480,
+      "Top1_hits": 294,
+      "Top3_hits": 406
+    },
+    {
+      "file": "training_Sensitivity_20261105_predictions.jsonl",
+      "n": 480,
+      "Top1_hits": 294,
+      "Top3_hits": 406
+    },
+    {
+      "file": "training_SupportInitial_0_predictions.jsonl",
+      "n": 480,
+      "Top1_hits": 294,
+      "Top3_hits": 406
+    }
+  ],
+  "noninitial_full_entry": {
+    "seed": 20261104,
+    "evaluation": 42,
+    "n": 480,
+    "max_score_error": 4.440892098500626e-16,
+    "rankings_equal": true
+  },
+  "inherited_reference_isolation": [
+    {
+      "fold": 0,
+      "fit_n": 400,
+      "holdout_n": 200,
+      "intersection_n": 0
+    },
+    {
+      "fold": 1,
+      "fit_n": 400,
+      "holdout_n": 200,
+      "intersection_n": 0
+    },
+    {
+      "fold": 2,
+      "fit_n": 400,
+      "holdout_n": 200,
+      "intersection_n": 0
+    }
+  ],
+  "development_read": false,
+  "test_read": false
+}

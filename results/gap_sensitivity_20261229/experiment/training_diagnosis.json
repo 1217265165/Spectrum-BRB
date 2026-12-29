@@ -1,0 +1,15 @@
+{
+  "n": 480,
+  "Top1_hits": 294,
+  "Top3_hits": 406,
+  "local_failures": 18,
+  "cross_failures": 56,
+  "source_seed": 20261105,
+  "archived_initial_regression": true,
+  "minimum_possible_raw_score": 0.1111111111111111,
+  "floor": 0.005,
+  "derivation": "pi=1/K, E>=1, gamma>0 implies raw>=1/K>.005; no floor activation",
+  "shared_01_08": true,
+  "evidence_min": 1.37267663203013,
+  "evidence_max": 4.0
+}

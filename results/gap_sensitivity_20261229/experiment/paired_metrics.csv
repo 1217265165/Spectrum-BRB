@@ -1,0 +1,7 @@
+scope,seed,comparison,metric,n,both_hit,recovered,new_error,both_fail,net,delta_pp
+training,20261103,Sensitivity,Top1,480,294,0,0,186,0,0.0
+training,20261103,Sensitivity,Top3,480,406,0,0,74,0,0.0
+training,20261104,Sensitivity,Top1,480,294,0,0,186,0,0.0
+training,20261104,Sensitivity,Top3,480,406,0,0,74,0,0.0
+training,20261105,Sensitivity,Top1,480,294,0,0,186,0,0.0
+training,20261105,Sensitivity,Top3,480,406,0,0,74,0,0.0

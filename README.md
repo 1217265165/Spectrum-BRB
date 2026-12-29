@@ -63,6 +63,8 @@ tests/                 # 参数、门控、聚合、迁移与完整入口测试
 
 **最新受控研究与论文修订：** [区间内支持修正实验](results/support_gap_study_20261229/README.md) · [结果HTML](results/support_gap_study_20261229/report.html) · [图2-11残差与形状新版](results/figure211_revision_20261229_final/README.md)。训练规则选定配置的开发Top-1为65.42%、Top-3为86.25%，均高于第三章基线；未达到90%。未改动仿真样本，默认推理仍保持原版本。该研究为新增证据修正，不冒称原模型等价实现。
 
+**后续小调整验证：** [冻结支持模型后的原灵敏度学习](results/gap_sensitivity_20261229/README.md) · [结果HTML](results/gap_sensitivity_20261229/report.html)。只开放三个原灵敏度，三种子共2880个新候选均未带来可采用更新，未再次评价开发集。保留上条65.42%/86.25%结果；本地论文仅补充不采用这一调整的依据，未替换图表或模型。
+
 ## 常用入口
 
 ```bash
