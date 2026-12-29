@@ -1,0 +1,10 @@
+﻿severity,strength,max_abs_difference_db
+light,0.9,0.0
+light,1.0,0.0
+light,1.1,0.0
+mid,0.9,0.0
+mid,1.0,0.0
+mid,1.1,0.0
+severe,0.9,0.0
+severe,1.0,0.0
+severe,1.1,1.7763568394002505e-15

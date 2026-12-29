@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Paper-size replacements for two figures, using archived observations only."""
+"""Paper-size replacements using archived observations and frozen selections."""
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -7,7 +7,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.ticker import FuncFormatter
-from spectrum_brb.io import read_jsonl, digest, write_json
+from spectrum_brb.io import read_json, read_jsonl, digest, write_json
 from spectrum_brb.visualization.chapters import export
 from spectrum_brb.visualization.training import GROUPS, SEEDS
 from spectrum_brb.optimization.pool_parameters import comparison_key
@@ -138,6 +138,85 @@ def render_training(root, out):
         claim='Training search and retention only; not evidence of development accuracy gain')
 
 
+def localization_series(root):
+    """Verify frozen seed selection, then recount archived rankings, without inference."""
+    source = root/'results/chapter4/figures/performance_data.csv'
+    archived = pd.read_csv(source)
+    groups = [('Baseline', '固定参数模型'), ('PoolOnly', '聚合参数优化'),
+              ('PoolSensitivity', '聚合与灵敏度联合优化')]
+    assert archived.group.tolist() == [g for g, _ in groups]
+    sources, rows, identities = [source], [], None
+    for group, label in groups:
+        expected = archived[archived.group == group].iloc[0]
+        seed = int(expected.seed)
+        if group != 'Baseline':
+            folder = 'controls' if group == 'PoolOnly' else 'runs'
+            paths = [root/'results/archived_runs'/folder/str(s)/'selected.json' for s in SEEDS]
+            selections = [read_json(p) for p in paths]
+            selected = min(selections, key=lambda r: (r['objective'], r['seed']))
+            assert selected['seed'] == seed, 'Archived choice differs from training-only selection'
+            sources.extend(paths)
+        path = root/'results/archived_runs/predictions'/f'development_{group}_{seed}_predictions.jsonl'
+        records = read_jsonl(path)
+        pairs = {r['sample_id']: r['truth'] for r in records}
+        assert len(records) == len(pairs) == 240
+        assert all(sum(t == f'SA16_{m:02d}' for t in pairs.values()) == 15 for m in range(1, 17))
+        if identities is None:
+            identities = pairs
+        assert pairs == identities, 'Comparison samples or labels changed'
+        hits = [sum(r['truth'] in r['ranking'][:k] for r in records) for k in (1, 3)]
+        for record in records:
+            assert len(record['ranking']) == len(set(record['ranking']))
+            for k in (1, 3):
+                assert bool(record[f'Top{k}']) == (record['truth'] in record['ranking'][:k])
+        mrr = np.mean([1/(r['ranking'].index(r['truth'])+1) if r['truth'] in r['ranking'] else 0
+                       for r in records])
+        assert hits == [int(expected.Top1_hits), int(expected.Top3_hits)]
+        np.testing.assert_allclose([h/240*100 for h in hits],
+                                   [expected.Top1_percent, expected.Top3_percent], atol=1e-12, rtol=0)
+        np.testing.assert_allclose(mrr, expected.MRR, atol=1e-14, rtol=0)
+        rows.append(dict(group=group, method=label, seed=seed, n=240, Top1_hits=hits[0], Top3_hits=hits[1],
+                         Top1_percent=hits[0]/240*100, Top3_percent=hits[1]/240*100, MRR=mrr))
+        sources.append(path)
+    return pd.DataFrame(rows), sources
+
+
+def render_localization(root, out):
+    data, sources = localization_series(root)
+    style_sources = [root/'results/chapter3/figures'/f'{name}.svg'
+                     for name in ('system_accuracy', 'system_macro_f1')]
+    colors = ['#7594be', '#dc936d']
+    for path, color in zip(style_sources, colors):
+        assert f'fill: {color}' in path.read_text(encoding='utf-8')
+    fig, axes = plt.subplots(1, 2, figsize=(160/25.4, 55/25.4))
+    fig.subplots_adjust(left=.085, right=.985, bottom=.28, top=.97, wspace=.31)
+    labels = ['固定参数\n模型', '聚合参数\n优化', '聚合与灵敏度\n联合优化']
+    for i, (ax, key, color) in enumerate(zip(axes, ['Top1_percent', 'Top3_percent'], colors)):
+        values = data[key].to_numpy()
+        ax.bar(np.arange(3), values, width=.48, color=color, edgecolor='none', zorder=3)
+        for x, value in enumerate(values):
+            ax.annotate(f'{value:.2f}%', (x, value), xytext=(0, 4), textcoords='offset points',
+                        ha='center', va='bottom', fontsize=9.2, fontweight='bold')
+        ax.set(xlim=(-.55, 2.55), ylim=(0, 105), yticks=np.arange(0, 101, 20), xticks=np.arange(3))
+        ax.set_xticklabels(labels, fontsize=8.2, linespacing=1.15)
+        ax.set_ylabel(f'Top-{1 if i == 0 else 3} (%)', fontsize=9.5, fontweight='bold', labelpad=4)
+        ax.tick_params(axis='both', length=3, width=.65, pad=3)
+        ax.grid(axis='y', color='#d4dae2', linewidth=.5, linestyle=(0, (1.5, 1)))
+        ax.set_axisbelow(True)
+        ax.text(.5, -.31, ['(a) 首位定位准确率', '(b) 前三候选覆盖率'][i],
+                transform=ax.transAxes, ha='center', va='top', fontsize=9)
+    data.to_csv(out/'figure4_7_data.csv', index=False, encoding='utf-8-sig')
+    export(fig, list(axes), out, 'figure4_7', sources+style_sources)
+    return dict(archetype='quantitative grid', n=240, same_samples=True,
+        selection='Frozen training-selected configurations, not selected by development accuracy',
+        statistic='Top-k hit percentage recounted from all archived rankings; no new inference',
+        left_panel='Top-1: first diagnosis', right_panel='Top-3: candidate coverage',
+        axes='Both start at zero with identical 0-105 limits; no inset or broken scale',
+        style='Chapter 3 Figure 3-8 blue/orange, SimSun and Times New Roman, light horizontal grid',
+        uncertainty='Single fixed development set per frozen configuration; no unsupported error bars',
+        claim='Pooling improves Top-3 by 2.50 percentage points with Top-1 lower by 0.42 points; joint learning does not improve both')
+
+
 def render(root, out, figure='all'):
     out.mkdir(parents=True, exist_ok=False)
     plt.rcParams.update({'font.family':['Times New Roman','SimSun','DejaVu Sans'],
@@ -150,4 +229,5 @@ def render(root, out, figure='all'):
                     source_code_sha256=digest(Path(__file__)), new_experiments=False)
     if figure in ('all','2-11'): contract['figure2_11'] = render_responses(root,out)
     if figure in ('all','4-6'): contract['figure4_6'] = render_training(root,out)
+    if figure in ('all','4-7'): contract['figure4_7'] = render_localization(root,out)
     write_json(out/'figure_contract.json', contract)

@@ -1,12 +1,22 @@
 from pathlib import Path
 import unittest
 import numpy as np
-from spectrum_brb.visualization.paper_revision import response_series, training_series
+from spectrum_brb.visualization.paper_revision import response_series, training_series, localization_series
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 class PaperFigureTests(unittest.TestCase):
+    def test_localization_uses_frozen_choices_and_all_rankings(self):
+        data, sources = localization_series(ROOT)
+        self.assertEqual(data.seed.tolist(), [0, 20261104, 20261103])
+        self.assertEqual(data.n.tolist(), [240, 240, 240])
+        self.assertEqual(data.Top1_hits.tolist(), [155, 154, 153])
+        self.assertEqual(data.Top3_hits.tolist(), [200, 206, 204])
+        self.assertEqual(len(sources), 10)
+        self.assertGreater(data.Top3_percent.iloc[1], data.Top3_percent.iloc[0])
+        self.assertLess(data.Top1_percent.iloc[1], data.Top1_percent.iloc[0])
+
     def test_all_responses_retained(self):
         data, _ = response_series(ROOT)
         self.assertEqual(data.shape, (816,17))

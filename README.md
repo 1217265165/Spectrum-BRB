@@ -44,6 +44,7 @@ results/chapter3/      # 逐样本预测、对照表及原稿图件
 results/supplementary_20261229/ # 全种子、配对、同温度门控和来源核对
 results/chapter4/      # 第四章归档 HTML/Markdown、图件与绘图数据
 results/figure_revision_20261229/ # 图2-11、图4-6的论文排版新版
+results/figure47_revision_20261229/ # 图4-7与第三章同风格，附生成核检查
 results/archived_runs/ # 两组各三种子的全部候选、更新记录和既有预测
 archive/               # 历史入口源码及研究源码清单，不作为默认入口
 docs/                  # 架构、复现、结果来源、补充实验待办
@@ -58,6 +59,8 @@ tests/                 # 参数、门控、聚合、迁移与完整入口测试
 
 **2026-12-29图件更新：** [图2-11与图4-6新版及原始数据](results/figure_revision_20261229/README.md) · [第四章提升空间核查](docs/chapter4_improvement_diagnosis.md)。两图已写入本地另存的论文Word；此处保留旧HTML快照，避免将历史稿混称为本次Word修订。
 
+**图4-7追加修订：** [与第三章一致的双面板图、复算数据及生成核检查](results/figure47_revision_20261229/README.md)。第三章原图、样本、模型及选定参数不变；新图不代表新增定位收益。
+
 ## 常用入口
 
 ```bash
@@ -70,7 +73,7 @@ spectrum-brb infer --parameters configs/inference_pool.json --input examples/obs
 # 从全部六次既有候选日志重绘搜索图，输出 SVG/PDF/600 dpi PNG/CSV
 spectrum-brb plot --output outputs/figures
 
-# 重绘论文新版图2-11、图4-6；用 --figure 2-11 或 4-6 可单独生成
+# 重绘论文新版图2-11、图4-6、图4-7；用 --figure 指定编号可单独生成
 spectrum-brb paper-figures --output outputs/paper_figures
 
 # 第二、三章独立复核和绘图，不启动第四章寻优

@@ -1,0 +1,56 @@
+{
+  "sources": [
+    {
+      "file": "performance_data.csv",
+      "sha256": "fd2e977aab1bf0f25b969404b32cf29bfe6b0d60a4e1e3605d12094441449f76"
+    },
+    {
+      "file": "development_Baseline_0_predictions.jsonl",
+      "sha256": "96c598804091e99f3ba900eabcec783b1b462be527c8c62c8f9153803425a200"
+    },
+    {
+      "file": "selected.json",
+      "sha256": "20d8a5fabf4fa74595052b84014888f6423ca16ab7bef7c9c8e0fa91bd14a10d"
+    },
+    {
+      "file": "selected.json",
+      "sha256": "1756ff565ba84266e154ad251049dd6a7adea1357682df227d73267c47af76c2"
+    },
+    {
+      "file": "selected.json",
+      "sha256": "e7c6089a1009dbe371eca50de3bddbfd8880d96c283311da292f9afd9f51c687"
+    },
+    {
+      "file": "development_PoolOnly_20261104_predictions.jsonl",
+      "sha256": "c54f1b7a5dad868b28e619836326a5410a7a0e3e0dd8481a445797e3697c8579"
+    },
+    {
+      "file": "selected.json",
+      "sha256": "1d9ca48d21bda3bfe8712825832b04526152ca84a78e237d6e3703ad889a8f4c"
+    },
+    {
+      "file": "selected.json",
+      "sha256": "07314bcf62c96048e7c85cee4aac3827da5ccd3e59c15501819289c2d1ac5f05"
+    },
+    {
+      "file": "selected.json",
+      "sha256": "276e110a219e4215507bcdae9ee481391b246a56c4f85a885ff726cd4a56281b"
+    },
+    {
+      "file": "development_PoolSensitivity_20261103_predictions.jsonl",
+      "sha256": "cdca2b22d7a5eccf99890e2cb6eca4fab00b7bbdd35ae3de61a03610532df6e9"
+    },
+    {
+      "file": "system_accuracy.svg",
+      "sha256": "7d5b687d8738bb720bf4b7da472c71a516c439f97b744d0d82f771f0f11ef8b7"
+    },
+    {
+      "file": "system_macro_f1.svg",
+      "sha256": "e0fd76b2cb7a8a5ef99f4decd255e9e048b3a3d46e3209e50ae25325b7126ead"
+    }
+  ],
+  "selection": "All rows in the stated training or development scope",
+  "smoothing": false,
+  "claim": "Descriptive archived comparison; not a new experiment",
+  "backend": "Python matplotlib"
+}

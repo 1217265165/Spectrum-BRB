@@ -1,0 +1,21 @@
+{
+  "backend": "Python matplotlib",
+  "width_mm": 160,
+  "dpi": 600,
+  "font": "SimSun Chinese; Times New Roman Latin and numerals",
+  "source_code_sha256": "d78553d5602d47aacb954ccb4a06fd636add43065e3033eedc7edf948b2425a1",
+  "new_experiments": false,
+  "figure4_7": {
+    "archetype": "quantitative grid",
+    "n": 240,
+    "same_samples": true,
+    "selection": "Frozen training-selected configurations, not selected by development accuracy",
+    "statistic": "Top-k hit percentage recounted from all archived rankings; no new inference",
+    "left_panel": "Top-1: first diagnosis",
+    "right_panel": "Top-3: candidate coverage",
+    "axes": "Both start at zero with identical 0-105 limits; no inset or broken scale",
+    "style": "Chapter 3 Figure 3-8 blue/orange, SimSun and Times New Roman, light horizontal grid",
+    "uncertainty": "Single fixed development set per frozen configuration; no unsupported error bars",
+    "claim": "Pooling improves Top-3 by 2.50 percentage points with Top-1 lower by 0.42 points; joint learning does not improve both"
+  }
+}

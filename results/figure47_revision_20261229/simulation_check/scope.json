@@ -1,0 +1,45 @@
+{
+  "kind": "Deterministic kernel consistency probes, not a new accuracy experiment",
+  "probes": 144,
+  "parameter_selection": "Three predefined severities and lower/mid/upper frozen strength",
+  "nuisance_seed": 0,
+  "measurement_noise": false,
+  "scale_source": "Frozen healthy scale; no fitting",
+  "constant_offset_modules": [
+    "SA16_01",
+    "SA16_07",
+    "SA16_08",
+    "SA16_13",
+    "SA16_14",
+    "SA16_15"
+  ],
+  "matched_attenuator_calibrator_checks": 9,
+  "prediction_or_optimization_run": false,
+  "training_dataset_replaced": false,
+  "development_read": false,
+  "reserved_evaluation_read": false,
+  "conclusion": "No response constraint mismatch found in these probes; not an exhaustive proof of simulator validity",
+  "limitation": "Identical shape does not imply identical amplitude distributions or a bound on achievable Top-k accuracy",
+  "sources": [
+    {
+      "path": "configs\\simulation_source.json",
+      "sha256": "9f313763036fb5bd57aab23c553ad66dbdd5a76945e678493b92aabdc616e4ee"
+    },
+    {
+      "path": "results\\chapter2\\data\\figure_response_source_data.csv",
+      "sha256": "b248b6ec0501ba53e60a2ac7b5cfb01ffb6f1047e4313239c55d6a43e2d80ffc"
+    },
+    {
+      "path": "src\\spectrum_brb\\simulation\\kernels.py",
+      "sha256": "93e3dbbf884a05eb5a0274d958f2b7da2e0ca618185884bf159a9d8798bd19aa"
+    },
+    {
+      "path": "src\\spectrum_brb\\simulation\\generation.py",
+      "sha256": "c637b9c8af23c6aa1339f07f92bbb039a7bd420863d8b89812c86af62df3f3f7"
+    },
+    {
+      "path": "scripts\\check_simulation_information.py",
+      "sha256": "1584b440b5b7e19464f982833a2ae8c864169473c3306838d71ecce18a8bf61e"
+    }
+  ]
+}
