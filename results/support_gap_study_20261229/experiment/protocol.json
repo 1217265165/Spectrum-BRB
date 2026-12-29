@@ -1,0 +1,212 @@
+{
+  "frozen_utc": "2026-12-29T04:19:59.524545+00:00",
+  "config": {
+    "x0": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.5,
+      1.5,
+      1.5
+    ],
+    "seeds": [
+      20261103,
+      20261104,
+      20261105
+    ],
+    "sigma0": 0.3,
+    "CMA_diagonal": true,
+    "coefficients": {
+      "Full": {
+        "rank_mu": 0.1,
+        "alpha_lambda": 0.05,
+        "gamma_lambda": 0.001,
+        "margin": 0.1
+      },
+      "w/o-Rank": {
+        "rank_mu": 0.0,
+        "alpha_lambda": 0.05,
+        "gamma_lambda": 0.001,
+        "margin": 0.1
+      },
+      "w/o-Reg": {
+        "rank_mu": 0.1,
+        "alpha_lambda": 0.0,
+        "gamma_lambda": 0.0,
+        "margin": 0.1
+      },
+      "w/o-Proj": {
+        "rank_mu": 0.1,
+        "alpha_lambda": 0.05,
+        "gamma_lambda": 0.001,
+        "margin": 0.1
+      }
+    },
+    "generations": 80,
+    "population": 12,
+    "pool_penalty": 0.001,
+    "pool_stds": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "joint_stds": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "baseline_hits": [
+      278,
+      395
+    ],
+    "source_run": "sa16_pool_sensitivity_fulltrain_20261213_200009"
+  },
+  "parameterization": "rho[3], eta[3]; prior=1 and gamma=1.5 fixed",
+  "gap_rule": "Adjacent gap > 3*s, endpoints within original P10/P90; at most 2, each cluster >=5",
+  "scale": "max(normal P90-P10, .1*route P90-P10, 1e-12), fold-training only",
+  "correction": "log(mu_new)=log(mu_old)-eta*.5*min(distance_to_nearest_gap_endpoint/s,40)^2 inside gaps only",
+  "objective": "Original J + .001*mean(rho^2) + .001*mean(eta^2)",
+  "comparison": "Feasible Top1>=278 and Top3>=395; deficit; J; evaluation index",
+  "initial": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "fixed_control": [
+    0.0,
+    0.0,
+    0.0,
+    0.5,
+    0.5,
+    0.5
+  ],
+  "bounds": [
+    0,
+    1
+  ],
+  "sigma": 0.3,
+  "CMA_stds": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "marginal_std": [
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1
+  ],
+  "population": 12,
+  "generations": 80,
+  "seeds": [
+    20261103,
+    20261104,
+    20261105
+  ],
+  "new_candidates": 2880,
+  "projection": "Evaluate clipped coordinates; tell raw coordinates and ordinal ranks",
+  "development_gate": "Training winner is feasible, improves J and at least one baseline hit count; otherwise stop",
+  "cross_seed_selection": "Minimum training objective, then ascending seed; never development",
+  "interpretation": "New empirical support correction, not an expert calibrated number or original model reproduction",
+  "input_hashes": {
+    "data\\training\\manifest.csv": "ffc741e781bf771780701bd011edca5d9d5baac41dae983015b678a63f6921ef",
+    "data\\training\\features.csv": "a5f94e8dec573eec66487a811292de3a4944a0cdc732986d01b759481a4ed7a2",
+    "data\\training_oof\\cache.npz": "bb7c50ec389a0bbb00349008c9a24161f4d0e43a2d700aa18e0320f4c13f81bd",
+    "data\\training_oof\\rows.jsonl": "46639f7f1389cc918e71d39b2d4f5ce400c9e8870c900e2215d9704921d117a4",
+    "data\\training_oof\\isolation.json": "93e7b427178df3653a88c4a2f034ce595c094d4144e8e8baa61aec9cf1254d54",
+    "models\\training_folds\\fold0\\upstream.json": "71df7b22faf3600e5f89f282ca50b4087bc71596a7f1e45106a55bb82cb0f878",
+    "models\\training_folds\\fold1\\upstream.json": "283d3990feab11793c35b70a5c7c142a7b46fd5659e994d1a8a09abdacae8f13",
+    "models\\training_folds\\fold2\\upstream.json": "a36af840603f39af93e171776112830a8b764c68861855fe98feb1adac60fe38"
+  },
+  "prepared_hashes": {
+    "fold0_gaps.json": "3d1d6e8e11a4d0f8c5566a53e33e37c8a7ee651e88669ff72f11681505dd9651",
+    "fold1_gaps.json": "cb64c4d00d646230927ce5a09de74634ba69a0b5e8dcc6d5949f5e1f2b7fe01c",
+    "fold2_gaps.json": "e2d2063f7eb0e928268d1f00583857b5320a24ff0a9e0659b78a8187619d12ba",
+    "gap_inventory.csv": "4dc18c1480baff10975d5cc9f27477f77b52d05f1114e6778ceb19c60dc38bea",
+    "isolation_regression.json": "e0d62099382acac8aaa9ac199f540166963359e20826134ad1934c4f1354dc54",
+    "penalties.npz": "592a1721e0b9ac10aa6c5a255d7a0b3d36698adea4acee248f4e52730c2f5a89",
+    "preflight.json": "3d5f93a1a98b2ed2eac08d957ae84ed50358a0431bc11fe82930ac799cd1b9f6"
+  },
+  "code_hashes": {
+    "src\\spectrum_brb\\cli.py": "54daaddb11012c90cd839f84424b97eeb788eb2b6abcf278002d6129aca2bda2",
+    "src\\spectrum_brb\\io.py": "f0f71d1e4c81314b3f4db5651f4078155ce9af49ef2398fa583c5de6269f4162",
+    "src\\spectrum_brb\\__init__.py": "fa6970215ce192ff3a0023307616e995a09b33a10310d57bceca6f38ad1a5938",
+    "src\\spectrum_brb\\__main__.py": "7330c822da9a9ed356fd4040a6320146d6b8e348fbebac84064815e417671479",
+    "src\\spectrum_brb\\comparisons\\a_ibrb.py": "925da8e7d3dd1dde0566264a69dede9c08b45358de8eabe96d28c2cabbd8a52f",
+    "src\\spectrum_brb\\comparisons\\base.py": "8b87639a5c125f25917f68414b47dc55b54400d2b11ff88c84523c2c93f6d138",
+    "src\\spectrum_brb\\comparisons\\brb_mu.py": "25cadf373630096e1eb55023b59af5d1ddbb48794461166b41a62f57e924c3f2",
+    "src\\spectrum_brb\\comparisons\\brb_p.py": "ea87cdee66448154d89ea1c61bf86d6094f6fd50d7471c3eb73d98cec2c159fc",
+    "src\\spectrum_brb\\comparisons\\dbrb.py": "8af025df79986f46ef61b1767d9a9628b4f32607b9242dfe74b55c06e024cb08",
+    "src\\spectrum_brb\\comparisons\\hcf.py": "f7f71fb47b7ff280b57a652e8e68edf61a23b4ffb80a67604ae948dd1469129f",
+    "src\\spectrum_brb\\comparisons\\runner.py": "8159fb7e34aea62306f162ea41df11260440c11095728ecff9bb648753829ee4",
+    "src\\spectrum_brb\\comparisons\\training_cache.py": "46ecb96c2ab1d0955d022ffcedceb35172f354c6d1c08819f6bffff272233a4e",
+    "src\\spectrum_brb\\comparisons\\__init__.py": "fa6970215ce192ff3a0023307616e995a09b33a10310d57bceca6f38ad1a5938",
+    "src\\spectrum_brb\\evaluation\\canonicalize.py": "af49464e78156df51fa56d0536c05e0955e7d7c391d5f79f80b38c028e021c25",
+    "src\\spectrum_brb\\evaluation\\chapters.py": "a19b7668b418adb17316e1e1c3f26d09b449e3bd242eab37bd8f295881b1f3ea",
+    "src\\spectrum_brb\\evaluation\\confidence_metrics.py": "b135f0f02740f60688617bec458e8c32ec156d0bb7e0b0b269e01d30270a553c",
+    "src\\spectrum_brb\\evaluation\\module_localization_metrics.py": "6614bb1cd00f79b29611f2aa58dd7095dd410a9c069b59fd1f9ccb2f6194afc0",
+    "src\\spectrum_brb\\evaluation\\ranking.py": "06628e8138776f278943df9858e32a5672e3ba6ab0baa5ddb4c2993111654ea8",
+    "src\\spectrum_brb\\evaluation\\verify.py": "9bac9e1d8008e68606c6d61ecd8f25f89abd44dc885f990666f754c820f8d5f4",
+    "src\\spectrum_brb\\evaluation\\__init__.py": "fa6970215ce192ff3a0023307616e995a09b33a10310d57bceca6f38ad1a5938",
+    "src\\spectrum_brb\\features\\extraction.py": "d892817e075994daabc565f024f285816fdb80adf2fd252f8c6892998a0a2923",
+    "src\\spectrum_brb\\features\\__init__.py": "fa6970215ce192ff3a0023307616e995a09b33a10310d57bceca6f38ad1a5938",
+    "src\\spectrum_brb\\inference\\expert_scoring.py": "b78941a752ef8af82d3785ab4081ce309c9993cc69d76973c37e3ab930cf28df",
+    "src\\spectrum_brb\\inference\\pooling.py": "8504126b125302e3141ed899f494b863c52ee8a8f98cb60acab7af63ab5d0d2b",
+    "src\\spectrum_brb\\inference\\reference.py": "c308d9848a82ce2d63d44bb2ec8e9a03eb12baccc43713e7fb0e479256d1dd2e",
+    "src\\spectrum_brb\\inference\\routing.py": "87aaf9ab8ae56a65472930003c1c99030b5f1eabe389c0ac1ccf43ff91d902f2",
+    "src\\spectrum_brb\\inference\\runtime.py": "369697139c1ab5449ba61218f63938bc6741e3cde7d4bb2d951228323ef89881",
+    "src\\spectrum_brb\\inference\\support_gaps.py": "55a18cc1d462c09d7647a1b276d356559a8af1389f0b9ba6c8558f12b7f269bb",
+    "src\\spectrum_brb\\inference\\system.py": "45232fb50b636bec9cb71b30227e01b2c85eadeca3f1d7f9736dbea9ad82e094",
+    "src\\spectrum_brb\\inference\\taxonomy.py": "6cfdd8ca82ab3e8525b7e7a6f663bdb4fc0b0e9400253655bacd0c03a1e95ae5",
+    "src\\spectrum_brb\\inference\\__init__.py": "fa6970215ce192ff3a0023307616e995a09b33a10310d57bceca6f38ad1a5938",
+    "src\\spectrum_brb\\inference\\knowledge\\aggregator.py": "796ca87d2e556e158ac4ac7031831362d2337beb8eef60dfa1eda45a6080b815",
+    "src\\spectrum_brb\\inference\\knowledge\\gating_prior.py": "b814f0e8179a5a54451152ac7f497f280eb873951072b4c883f00c6cd504cc31",
+    "src\\spectrum_brb\\inference\\knowledge\\layered_engine.py": "559428d1220603b3e8735acaa3a73ebb8af13f4ab57284e415af154a1bf7d507",
+    "src\\spectrum_brb\\inference\\knowledge\\normal_anchor.py": "48bf6a417325f4d92cc4d8ddbac96dd25d3b12cb1dc2b102f975ff1508b6eb0a",
+    "src\\spectrum_brb\\inference\\knowledge\\__init__.py": "fa6970215ce192ff3a0023307616e995a09b33a10310d57bceca6f38ad1a5938",
+    "src\\spectrum_brb\\optimization\\cached.py": "2eeb201011912005758ff4a3557971d8329f917ab2d431eca35aef3246e9a1cc",
+    "src\\spectrum_brb\\optimization\\parameters.py": "bb08eb1bac33a6199ac3e3c313a261e3dd63cefe8968287d1dece85a4ea66a3a",
+    "src\\spectrum_brb\\optimization\\pcmaes.py": "e77016c30b3378491769083273fb792c4458b4a6c8e5e16cac7544ca053e9712",
+    "src\\spectrum_brb\\optimization\\pool_parameters.py": "afc694756b7d1b213db8a99237084b2608bb63e58f70d6b3fd750484879c3020",
+    "src\\spectrum_brb\\optimization\\__init__.py": "fa6970215ce192ff3a0023307616e995a09b33a10310d57bceca6f38ad1a5938",
+    "src\\spectrum_brb\\simulation\\generation.py": "c637b9c8af23c6aa1339f07f92bbb039a7bd420863d8b89812c86af62df3f3f7",
+    "src\\spectrum_brb\\simulation\\kernels.py": "93e3dbbf884a05eb5a0274d958f2b7da2e0ca618185884bf159a9d8798bd19aa",
+    "src\\spectrum_brb\\simulation\\runner.py": "4759fa6cb39eb8e5a85e54c0d93e7c14ab6fb97692ed8e7e11741dc41aa2c4e5",
+    "src\\spectrum_brb\\simulation\\__init__.py": "fa6970215ce192ff3a0023307616e995a09b33a10310d57bceca6f38ad1a5938",
+    "src\\spectrum_brb\\simulation\\baseline\\baseline.py": "1029694652a6cdfab3902720bba025105f17e98c168c768348233202753d93b4",
+    "src\\spectrum_brb\\simulation\\baseline\\config.py": "d43fe71e1c580d738b13ac587631c602979c41c5a9d3ede1593ed253427a0b5c",
+    "src\\spectrum_brb\\simulation\\baseline\\rrs_envelope.py": "23e504e02aa14d424fd25274c61ba7d20fda880b23659d926e4ed5d6c3ba404e",
+    "src\\spectrum_brb\\simulation\\baseline\\__init__.py": "fa6970215ce192ff3a0023307616e995a09b33a10310d57bceca6f38ad1a5938",
+    "src\\spectrum_brb\\visualization\\chapters.py": "4edf77c4d3f0f06476692aaf1969a990a2a8bfbfc770aa65370ac5d1ed885a64",
+    "src\\spectrum_brb\\visualization\\paper_revision.py": "80b11d213bd5e30c6e15772e56ac755f05990846d6b1dc599917aa6929219a05",
+    "src\\spectrum_brb\\visualization\\training.py": "e0a2ebd516089af9a7d9db8d1e2ad5a678f306c206f35e61344375878a41f873",
+    "src\\spectrum_brb\\visualization\\__init__.py": "8c97ed07a244e277db0f2df8f3d1ed2e7d7e26e887d18285281bf505f3eac996",
+    "scripts\\run_gap_study.py": "68b5776c861c083caa81b36e1ea193c8fd15ec09b20e5ddb5896048d53a5fae5"
+  },
+  "cma_version": "4.0.0",
+  "test_read": false
+}

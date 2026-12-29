@@ -7,6 +7,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.ticker import FuncFormatter
+from matplotlib.colors import LinearSegmentedColormap, TwoSlopeNorm
 from spectrum_brb.io import read_json, read_jsonl, digest, write_json
 from spectrum_brb.visualization.chapters import export
 from spectrum_brb.visualization.training import GROUPS, SEEDS
@@ -62,39 +63,57 @@ def render_responses(root, out):
     data, source = response_series(root)
     names_path = root/'results/chapter3/tables/module_name_index.csv'
     names = pd.read_csv(names_path).set_index('module_id').module_name.to_dict()
-    display = dict(names)
-    display.update(SA16_02='低频段前置\n低通滤波器', SA16_03='低频段\n第一混频器',
-                   SA16_05='时钟合成与\n同步网络', SA16_06='本振源\n（谐波发生器）')
-    limits = [(-.12,.02),(-.18,.02),(-.12,.02),(-.05,.03),
-              (-.01,.01),(-.05,.03),(-.12,.02),(-.12,.02),
-              (-.01,.05),(-.02,.12),(-.12,.02),(-.01,.01),
-              (-.05,.01),(-.12,.02),(-.12,.02),(-.02,.02)]
-    ticks = [[-.10,0],[-.15,0],[-.10,0],[-.04,0,.02],
-             [-.01,0,.01],[-.04,0,.02],[-.10,0],[-.10,0],
-             [0,.04],[0,.10],[-.10,0],[-.01,0,.01],
-             [-.04,0],[-.10,0],[-.10,0],[-.02,0,.02]]
-    fig, axes = plt.subplots(4, 4, figsize=(160/25.4, 130/25.4))
-    fig.subplots_adjust(left=.11, right=.985, bottom=.09, top=.90, wspace=.57, hspace=1.02)
-    for index, (ax, mid) in enumerate(zip(axes.flat, names)):
-        y = data[mid].to_numpy()
-        low, high = limits[index]
-        assert y.min() > low and y.max() < high
-        ax.axhline(0, color='#a6a6a6', ls=(0,(2,2)), lw=.55, zorder=0)
-        ax.plot(data.frequency_ghz, y, color='#34678c', lw=.68)
-        ax.set(xlim=(0,8.2), ylim=(low,high), xticks=[0,4,8], yticks=ticks[index])
-        ax.yaxis.set_major_formatter(FuncFormatter(lambda v, pos: '0' if v == 0 else f'{v:.2f}'))
-        ax.tick_params(length=2.5, width=.55, pad=2, labelsize=7.8)
-        title = f'{index+1:02d}  {display[mid]}'
-        ax.text(0, 1.12, title, transform=ax.transAxes, ha='left', va='bottom',
-                fontsize=8.2, linespacing=1.4)
-    fig.supylabel('残差 / dB', x=.008, fontsize=9)
-    fig.supxlabel('频率 / GHz', y=.013, fontsize=9)
+    ids = list(names)
+    values = data[ids].to_numpy().T
+    offsets = values.mean(axis=1)
+    shape_rms = np.sqrt(np.mean((values-offsets[:,None])**2, axis=1))
+    fig = plt.figure(figsize=(160/25.4, 116/25.4))
+    heat = fig.add_axes([.265,.225,.345,.715])
+    mean = fig.add_axes([.655,.225,.14,.715])
+    shape = fig.add_axes([.845,.225,.14,.715])
+    cmap = LinearSegmentedColormap.from_list('residual', ['#285f8c','#fafafa','#cb7950'])
+    norm = TwoSlopeNorm(vmin=-.18,vcenter=0,vmax=.10)
+    assert values.min() >= norm.vmin and values.max() <= norm.vmax
+    image = heat.imshow(values,aspect='auto',interpolation='none',cmap=cmap,norm=norm,
+        extent=[data.frequency_ghz.iloc[0],data.frequency_ghz.iloc[-1],15.5,-.5],rasterized=True)
+    heat.set(yticks=np.arange(16), xticks=[0,2,4,6,8], xlim=(0,8.2))
+    heat.set_yticklabels([f'{i+1:02d}  {names[mid]}' for i,mid in enumerate(ids)],fontsize=8)
+    heat.tick_params(axis='y',length=0,pad=5)
+    heat.set_xlabel('频率 / GHz',labelpad=4)
+    mean.scatter(offsets,np.arange(16),s=17,color='#47749d',zorder=3)
+    mean.axvline(0,color='#aaaaaa',lw=.6,ls=(0,(2,2)))
+    mean.set(xlim=(-.12,.045),xticks=[-.10,0,.04],xlabel='均值 / dB')
+    mean.xaxis.set_major_formatter(FuncFormatter(lambda v,p:'0' if v==0 else f'{v:.2f}'))
+    shape.scatter(shape_rms,np.arange(16),s=17,color='#cb7950',zorder=3)
+    assert np.all((shape_rms > .0003) & (shape_rms < .07))
+    shape.set(xscale='log',xlim=(.0003,.07),xticks=[.001,.01],xlabel='RMS / dB\n（对数坐标）')
+    shape.set_xticklabels(['0.001','0.01'])
+    shape.minorticks_off()
+    for ax in (mean,shape):
+        ax.set(ylim=(15.5,-.5),yticks=np.arange(16))
+        ax.tick_params(axis='y',left=False,labelleft=False)
+        ax.grid(axis='x',color='#dddddd',lw=.45,ls=':')
+    for ax in (heat,mean,shape):
+        ax.tick_params(axis='x',length=2.5,pad=3,width=.55,labelsize=8)
+        for y in np.arange(.5,16,1):
+            ax.axhline(y,color='#e0e0e0',lw=.35,zorder=2)
+    for ax,title in zip((heat,mean,shape),['(a) 残差响应','(b) 幅度偏移','(c) 形状变化']):
+        ax.set_title(title,fontsize=9,pad=9)
+    cbax = fig.add_axes([.265,.085,.345,.024])
+    cb = fig.colorbar(image,cax=cbax,orientation='horizontal',ticks=[-.18,-.09,0,.05,.10])
+    cb.ax.tick_params(labelsize=8,length=2.5,width=.5,pad=2)
+    cb.set_label('相对参考响应的残差 / dB',fontsize=8.5,labelpad=3)
+    cb.outline.set_linewidth(.5)
+    pd.DataFrame(dict(module_id=ids,module_name=[names[m] for m in ids],
+                     mean_offset_db=offsets,centered_shape_rms_db=shape_rms)).to_csv(
+                         out/'figure2_11_summary.csv',index=False,encoding='utf-8-sig')
     data.to_csv(out/'figure2_11_data.csv', index=False, encoding='utf-8-sig')
-    export(fig, list(axes.flat), out, 'figure2_11', [source, names_path])
+    export(fig, [heat], out, 'figure2_11', [source, names_path])
     return dict(raw_points_per_module=820, displayed_points_per_module=816, modules=16,
         selection='Existing representative traces; exclude first/last two points exactly as archived',
-        transformation='response_dbm minus rrs_dbm; no offset, normalization or smoothing',
-        axes='Common frequency axis; explicitly labelled individual residual scales; zero included',
+        transformation='Raw residual heatmap; mean offset; RMS after subtracting each trace mean; no smoothing',
+        axes='All modules share frequency and linear signed color scale; shape RMS uses an explicitly labelled log axis',
+        panel_widths='Heatmap and two deliberately narrower summaries; identical row heights and module ordering',
         claim='Representative shapes, not classification accuracy or independent repeated experiments')
 
 

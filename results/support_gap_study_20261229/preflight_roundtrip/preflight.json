@@ -1,0 +1,18 @@
+{
+  "training_rows": 480,
+  "gap_count": 94,
+  "affected_rows": 258,
+  "source_hashes": {
+    "data\\training\\manifest.csv": "ffc741e781bf771780701bd011edca5d9d5baac41dae983015b678a63f6921ef",
+    "data\\training\\features.csv": "a5f94e8dec573eec66487a811292de3a4944a0cdc732986d01b759481a4ed7a2",
+    "data\\training_oof\\cache.npz": "bb7c50ec389a0bbb00349008c9a24161f4d0e43a2d700aa18e0320f4c13f81bd",
+    "data\\training_oof\\rows.jsonl": "46639f7f1389cc918e71d39b2d4f5ce400c9e8870c900e2215d9704921d117a4",
+    "data\\training_oof\\isolation.json": "93e7b427178df3653a88c4a2f034ce595c094d4144e8e8baa61aec9cf1254d54",
+    "models\\training_folds\\fold0\\upstream.json": "71df7b22faf3600e5f89f282ca50b4087bc71596a7f1e45106a55bb82cb0f878",
+    "models\\training_folds\\fold1\\upstream.json": "283d3990feab11793c35b70a5c7c142a7b46fd5659e994d1a8a09abdacae8f13",
+    "models\\training_folds\\fold2\\upstream.json": "a36af840603f39af93e171776112830a8b764c68861855fe98feb1adac60fe38"
+  },
+  "development_read": false,
+  "test_read": false,
+  "searched_candidates": 0
+}

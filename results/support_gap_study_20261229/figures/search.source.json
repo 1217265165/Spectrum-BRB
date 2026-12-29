@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "file": "search_updates.jsonl",
+      "sha256": "eb6e928bc9887a08a0ecf80f5d67ac013a634be3c996bbadac6abc14fcc48f9d"
+    },
+    {
+      "file": "search_updates.jsonl",
+      "sha256": "78cc636e912dc02b0b626983f2bdd87f1d5472320cb6f72b1de461199304ca49"
+    },
+    {
+      "file": "search_updates.jsonl",
+      "sha256": "926eebd2f3f8ab13f1236e21d99ad2d2e43b7a0ba21e4e78f8a185470bdd2f0a"
+    }
+  ],
+  "selection": "All rows in the stated training or development scope",
+  "smoothing": false,
+  "claim": "Completed support-gap experiment; original comparison groups retained; not independent test evidence",
+  "backend": "Python matplotlib",
+  "training_selected_seed": 20261105,
+  "development_used_for_selection": false
+}

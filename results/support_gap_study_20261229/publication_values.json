@@ -1,0 +1,8 @@
+{
+  "selected_seed": 20261105,
+  "Top1_percent": 65.41666666666667,
+  "Top3_percent": 86.25,
+  "MRR": 0.7692212301587301,
+  "best_development_seed_not_selected": 20261103,
+  "formal_model_replaced": false
+}

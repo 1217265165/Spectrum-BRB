@@ -1,0 +1,3 @@
+comparison,metric,n,both_hit,recovered,new_error,both_fail,net,delta_pp
+learned vs fixed gap,Top1,240,157,0,3,80,-3,-1.2499999999999956
+learned vs fixed gap,Top3,240,201,6,2,31,4,1.6666666666666718

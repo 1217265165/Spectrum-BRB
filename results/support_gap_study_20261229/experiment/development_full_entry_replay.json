@@ -1,0 +1,32 @@
+{
+  "Baseline_0": {
+    "n": 240,
+    "max_score_error": 4.440892098500626e-16,
+    "rankings_equal": true
+  },
+  "FixedGap_0": {
+    "n": 240,
+    "max_score_error": 5.551115123125783e-16,
+    "rankings_equal": true
+  },
+  "GapLearned_20261103": {
+    "n": 240,
+    "max_score_error": 4.440892098500626e-16,
+    "rankings_equal": true
+  },
+  "GapLearned_20261104": {
+    "n": 240,
+    "max_score_error": 3.885780586188048e-16,
+    "rankings_equal": true
+  },
+  "GapLearned_20261105": {
+    "n": 240,
+    "max_score_error": 3.885780586188048e-16,
+    "rankings_equal": true
+  },
+  "ArchivedPool_20261104": {
+    "n": 240,
+    "max_score_error": 3.3306690738754696e-16,
+    "rankings_equal": true
+  }
+}

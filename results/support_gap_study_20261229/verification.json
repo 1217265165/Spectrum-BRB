@@ -1,0 +1,82 @@
+{
+  "status": "passed",
+  "recomputed_candidates": 2883,
+  "new_searches": 0,
+  "selected_seed": 20261105,
+  "selection_uses_development": false,
+  "prediction_sets": [
+    {
+      "file": "development_ArchivedPool_20261104_predictions.jsonl",
+      "n": 240,
+      "Top1_hits": 154,
+      "Top3_hits": 206
+    },
+    {
+      "file": "development_Baseline_0_predictions.jsonl",
+      "n": 240,
+      "Top1_hits": 155,
+      "Top3_hits": 200
+    },
+    {
+      "file": "development_FixedGap_0_predictions.jsonl",
+      "n": 240,
+      "Top1_hits": 160,
+      "Top3_hits": 203
+    },
+    {
+      "file": "development_GapLearned_20261103_predictions.jsonl",
+      "n": 240,
+      "Top1_hits": 158,
+      "Top3_hits": 211
+    },
+    {
+      "file": "development_GapLearned_20261104_predictions.jsonl",
+      "n": 240,
+      "Top1_hits": 160,
+      "Top3_hits": 204
+    },
+    {
+      "file": "development_GapLearned_20261105_predictions.jsonl",
+      "n": 240,
+      "Top1_hits": 157,
+      "Top3_hits": 207
+    },
+    {
+      "file": "training_ArchivedPool_20261104_predictions.jsonl",
+      "n": 480,
+      "Top1_hits": 288,
+      "Top3_hits": 406
+    },
+    {
+      "file": "training_Baseline_0_predictions.jsonl",
+      "n": 480,
+      "Top1_hits": 278,
+      "Top3_hits": 395
+    },
+    {
+      "file": "training_FixedGap_0_predictions.jsonl",
+      "n": 480,
+      "Top1_hits": 285,
+      "Top3_hits": 400
+    },
+    {
+      "file": "training_GapLearned_20261103_predictions.jsonl",
+      "n": 480,
+      "Top1_hits": 294,
+      "Top3_hits": 411
+    },
+    {
+      "file": "training_GapLearned_20261104_predictions.jsonl",
+      "n": 480,
+      "Top1_hits": 288,
+      "Top3_hits": 399
+    },
+    {
+      "file": "training_GapLearned_20261105_predictions.jsonl",
+      "n": 480,
+      "Top1_hits": 294,
+      "Top3_hits": 406
+    }
+  ],
+  "test_read": false
+}

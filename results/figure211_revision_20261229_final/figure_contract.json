@@ -1,0 +1,18 @@
+{
+  "backend": "Python matplotlib",
+  "width_mm": 160,
+  "dpi": 600,
+  "font": "SimSun Chinese; Times New Roman Latin and numerals",
+  "source_code_sha256": "40f0e7b863b21e9d0e840869a7de8697415996a7aea3d0491db4db7fe6f27f40",
+  "new_experiments": false,
+  "figure2_11": {
+    "raw_points_per_module": 820,
+    "displayed_points_per_module": 816,
+    "modules": 16,
+    "selection": "Existing representative traces; exclude first/last two points exactly as archived",
+    "transformation": "Raw residual heatmap; mean offset; RMS after subtracting each trace mean; no smoothing",
+    "axes": "All modules share frequency and linear signed color scale; shape RMS uses an explicitly labelled log axis",
+    "panel_widths": "Heatmap and two deliberately narrower summaries; identical row heights and module ordering",
+    "claim": "Representative shapes, not classification accuracy or independent repeated experiments"
+  }
+}
