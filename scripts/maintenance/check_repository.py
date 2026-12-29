@@ -56,6 +56,8 @@ def main():
                     if parsed.scheme or not parsed.path or value.startswith('#'):continue
                     target=(path.parent/unquote(parsed.path)).resolve()
                     links_checked+=1
+                    if target.is_relative_to(ROOT) and private_thesis_path(target.relative_to(ROOT)):
+                        issues.append([relative,'public link to local-only thesis file: '+value])
                     if not target.exists():issues.append([relative,'missing link: '+value])
     manifest=json.loads((ROOT/'docs/source_manifest.json').read_text(encoding='utf-8'))
     for entry in manifest:

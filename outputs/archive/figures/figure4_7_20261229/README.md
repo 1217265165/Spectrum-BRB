@@ -21,7 +21,7 @@
 - [SVG](figure4_7.svg)、[PDF](figure4_7.pdf)、[600 dpi PNG](figure4_7.png)、[预览](figure4_7_preview.png)。
 - [复算数据](figure4_7_data.csv)、[来源哈希](figure4_7.source.json)、[图件定义](figure_contract.json)。
 - [绘图代码](../../../../src/spectrum_brb/visualization/paper_revision.py)中的 `localization_series` 与 `render_localization`。
-- [Word单图替换脚本](../../../../scripts/figures/prepare_localization_figure.py)：输出精确关系与图片部件校验的补丁，调用已有 `revise_docx.ps1` 另存新稿。
+- Word单图替换脚本仅在本机保留，不公开上传；公开科学绘图代码见上一项。
 
 ```bash
 spectrum-brb paper-figures --figure 4-7 --output outputs/figure47_new
